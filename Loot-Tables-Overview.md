@@ -52,4 +52,4 @@ pools:
 ```
 In addition to having conditions at the top of the file, you may also provide them for each pool and loot entry as well.  Having conditions on a pool or loot entry will require all those conditions to be met in order to include that pool or entry in the loot generation.  As you can see, the conditions are what makes this plugin so powerful.  There are dozens of different conditions for you to pick from to really fine-tune the plugin to do exactly what you want.  
 
-To go into more detail about what you can do with each type of loot table, or to see the different options available to use as loot, consult the sidebar on the right side of the page. 
+To go into more detail about what you can do with each type of loot table, or to see the different options available to use as loot, consult the sidebar at the top right of this page. 

@@ -12,7 +12,7 @@ There are currently 6 different loot table types which can be found in the table
 | [PIGLIN_BARTER](#) | Used to edit the items that piglins can trade gold for. |
 | [LOOT_TABLE](#) | An advanced type that allows putting loot tables inside of other loot tables. |
 
-## Configuration
+## Basic Configuration
 The following sections will be about how to configure your very own loot table.  If you would rather learn by practical example, you can find some located in the `/plugins/RoseLoot/loottables/examples` directory.
 
 To make a new loot table, create a new `.yml` file in the `/plugins/RoseLoot/loottables` directory named whatever you want.  You can (and should) create multiple loot table files in order to stay organized.  The following is the most simplistic type of loot table you can create.  Each of the pieces will be explained in more detail below.

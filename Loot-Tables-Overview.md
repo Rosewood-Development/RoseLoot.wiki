@@ -32,7 +32,7 @@ pools:
 ```
 As you can see, this loot table is extremely bare bones and does not contain any of the optional values.  Let's go over the values which are required.
 
-The first is `type` which defines which type of loot table the file will use.  The possible values of this setting can be found in the table listed at the top of this page.
+The first is `type`, which defines which type of loot table the file will use.  The possible values of this setting can be found in the table listed at the top of this page.
 
 The next setting is `overwrite-existing` which determines if this loot table will overwrite the vanilla loot that generates.  If left as false, the loot table will instead be additive to the vanilla loot.  All loot table types require this setting, other than LOOT_TABLE which doesn't use it at all.  The top level `conditions` setting determines when the loot file will be executed.
 

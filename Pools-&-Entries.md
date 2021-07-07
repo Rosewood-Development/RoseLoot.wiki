@@ -52,7 +52,7 @@ A loot table may contain any number of pools.  Each pool will be executed as lon
 
 The first pool contains entries named `rolls` and `bonus-rolls`.  Both of these have to do with randomly picking entries from the `entries` value.  The `rolls` value determines how many entries will be picked in total.  Rolls do not exclude the entry once it picks one, so it is possible to pick the same entry multiple times over.
 
-`Bonus-rolls` is how many extra rolls to add per each level of the player's luck value.  The luck value is determined by either the Luck potion effect, Luck attribute, or Luck of the Sea enchantment (for FISHING loot tables only).  You will likely not need to take advantage of the `bonus-rolls` setting, but it exists if you want to use it.
+`bonus-rolls` is how many extra rolls to add per each level of the player's luck value.  The luck value is determined by either the Luck potion effect, Luck attribute, or Luck of the Sea enchantment (for FISHING loot tables only).  You will likely not need to take advantage of the `bonus-rolls` setting, but it exists if you want to use it.
 
 To determine which entries to pull from, each entry may contain a `weight` value.  Entries with a higher weight have a higher chance of being chosen from the pool.  An entry's chance of being picked is calculated by adding up all total weights and dividing the entry's weight by the total.  In the first pool example given, the first entry has a 19/20 chance of being picked, with the second entry having a 1/20 chance.  If an entry does not contain a weight, it will always be executed a single time regardless of the number of rolls specified on the pool.  If an entry's conditions are not met, the entry will be excluded from the roll entirely.
 

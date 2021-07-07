@@ -30,9 +30,13 @@ pools:
             item: emerald
             amount: 1
 ```
-As you can see, this loot table is extremely bare bones and does not contain any of the optional values.  Let's go over the values which are required. The first is `type` which defines which type of loot table the file will use.  The possible values of this setting can be found in the table listed at the top of this page.  The next setting is `overwrite-existing` which determines if this loot table will overwrite the vanilla loot that generates.  If left as false, the loot table will instead be additive to the vanilla loot.  All loot table types require this setting other than LOOT_TABLE, which doesn't use it at all.  The top level `conditions` setting determines if the loot file when be executed.
+As you can see, this loot table is extremely bare bones and does not contain any of the optional values.  Let's go over the values which are required.
 
-Let's continue with the example.  In its current state it isn't very useful and will drop an emerald for every mob that dies.  We can fix that by adding a condition to make it only drop emeralds for villagers.
+The first is `type` which defines which type of loot table the file will use.  The possible values of this setting can be found in the table listed at the top of this page.
+
+The next setting is `overwrite-existing` which determines if this loot table will overwrite the vanilla loot that generates.  If left as false, the loot table will instead be additive to the vanilla loot.  All loot table types require this setting, other than LOOT_TABLE which doesn't use it at all.  The top level `conditions` setting determines when the loot file will be executed.
+
+Let's continue with the example.  In its current state, it isn't very useful and will drop an emerald for every mob that dies.  We can fix that by adding a condition to make it only drop emeralds for villagers.
 ```yml
 type: ENTITY
 overwrite-existing: false
@@ -50,6 +54,6 @@ pools:
             item: emerald
             amount: 1
 ```
-In addition to having conditions at the top of the file, you may also provide them for each pool and loot entry as well.  Having conditions on a pool or loot entry will require all those conditions to be met in order to include that pool or entry in the loot generation.  As you can see, the conditions are what makes this plugin so powerful.  There are dozens of different conditions for you to pick from to really fine-tune the plugin to do exactly what you want.  
+In addition to having conditions at the top of the file, you may also provide them for each pool and loot entry as well.  Having conditions on a pool or loot entry will require all those conditions to be met in order to include that pool or entry in the loot generation.  As you can see, the conditions are what makes this plugin so powerful.  There are dozens of different conditions for you to pick from to really fine-tune the plugin to do exactly what you want.
 
-To go into more detail about what you can do with each type of loot table, or to see the different options available to use as loot, consult the sidebar at the top right of this page. 
+To go into more detail about what you can do with each type of loot table, or to see the different options available to use as loot, consult the sidebar at the top right of this page.

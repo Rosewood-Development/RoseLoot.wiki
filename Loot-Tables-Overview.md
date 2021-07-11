@@ -2,7 +2,7 @@
 Custom loot is entirely handled through the use of Loot Tables.  You can find some pre-installed loot tables located in the `/plugins/RoseLoot/loottables/examples` directory.  Any loot tables in this examples directory will not be parsed by the plugin.
 
 ## Loot Table Types
-There are currently 6 different loot table types which can be found in the table below.  Each loot table type has its own description page which you can visit for more details.
+There are currently 6 different loot table types which can be found in the table below.  Each loot table type has its own separate description section which you can visit for more details.
 | Loot Table Type | Description |
 | --- | --- |
 | [ENTITY](#) | Used to edit mob drops and do things when mobs die. |

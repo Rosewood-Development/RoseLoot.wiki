@@ -31,5 +31,6 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `required-tool-type` | The tool type must match | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `required-tool-type:bow,apple,golden_pickaxe` |
 | `spawner-type` | The required type of spawner broken | BLOCK | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html), requires 1 or more | `spawner-type:skeleton` |
 | `spawn-reason` | The required spawn reason of the entity | ENTITY | [Spawn Reason](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html), requires 1 or more | `spawn-reason:spawner` |
+| `tamed` | The entity must be tamed by a player | ENTITY | None | `tamed` |
 | `vanilla-loot-table` | The vanilla loot table to add loot to | CONTAINER | [Loot Table](https://mcreator.net/wiki/minecraft-vanilla-loot-tables-list#wiki-index-1), requires 1 or more | `vanilla-loot-table:chests/simple_dungeon` |
 | `world` | The name of the world the loot must be generated in | ALL | World name, requires 1 or more | `world:world_nether` |

@@ -95,7 +95,7 @@ pools:
 As you can see you are able to add multiple attribute modifiers.  To add more, just add another number entry.  `name` is the name of the attribute, valid names can be found [here](https://minecraft.fandom.com/wiki/Attribute).  `amount` is the value of the attribute.  In the case of `generic.max_health` here, it is the amount of health to increase by.  The value of `20` means 20 health which is 10 additional hearts.  `operation` is a bit complicated to understand.  The valid values are `add_number`, `add_scalar`, and `multiply_scalar_1`.  `add_number` will add to the existing value.  `add_scalar` will multiply all other modifiers by the amount.  `multiply_scalar_1` will add the base value multiplied by the amount specified. 
 
 ## Axolotl Bucket Meta
-Applicable to `axolotl_bucket` items.  The additional values are `variant` which is an [Axolotl Variant](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Axolotl.Variant.html) and `copy-looted` which is `true` or `false`.  If `copy-looted` is true and the loot table type is `ENTITY` and the killed entity was an axolotl, the axolotl type will be copied into the bucket. 
+Applicable to `axolotl_bucket` items.  `variant` allows changing what color of axolotl will spawn from the bucket, valid values can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Axolotl.Variant.html).  `copy-looted` can be `true` or `false`, if `ture` and the loot table type is `ENTITY` and the killed entity was an axolotl, the axolotl type will be copied into the bucket. 
 ```yaml
 type: ENTITY
 overwrite-existing: false
@@ -243,4 +243,129 @@ pools:
               - 'beacon'
               - 'bone_meal_from_bone_block'
               - 'white_dye_from_lily_of_the_valley'
+```
+
+## Leather Armor Meta
+Applicable to leather armor items (`leather_helmet`, `leather_chestplate`, `leather_leggings`, `leather_boots`).  Allows the ability to `color` the armor using hex codes.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:pig'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: item
+            item: leather_chestplate
+            amount: 1
+            color: '#C0FFEE'
+```
+
+## Potion Meta
+Applicable to `potion`, `splash_potion`, and `lingering_potion` items.  This is by far the most complex item meta type, be warned.  `color` determines the color of the potion, this must be a hex code.  `potion-type` is the main effect of the potion, values can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html).  `upgraded` can be `true` or `false` and determines if the potion has had glowstone added to it in a brewing stand, setting it to `true` makes it level 2.  `extended` can be `true` or `false` and determines if the potion has had redstone added to it in a brewing stand, setting it to `true` makes it have a longer effect duration.  `custom-effects` allows you to configure additional effects for the potion.  `effect` is the potion effect type.  `duration` is the duration in seconds.  `amplifier` is the level of the effect plus 1.  If the amplifier is 1, the effect level will be 2.  `ambient` can be `true` or `false`, if `true` the particles given off by this effect will be transparent.  `particles` can be `true` or `false`, if `false` no particles be will given off by this effect.  `icon` can be `true` or `false`, if `true` an icon for the effect will appear in the corner of the player's screen.  `overwrite` can be `true` or `false`, if `true` it will overwrite any existing effects of the same type on the player when applied.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:pig'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: item
+            item: splash_potion
+            amount: 1
+            color: '#FF0000'
+            potion-type: instant_damage
+            upgraded: true
+            extended: false
+            custom-effects:
+              0:
+                effect: regeneration
+                duration: 100
+                amplifier: 1
+                ambient: false
+                particles: true
+                icon: true
+                overwrite: true
+              1:
+                effect: luck
+                duration: 100
+                amplifier: 0
+                ambient: true
+                particles: true
+                icon: true
+                overwrite: true
+```
+
+## Player Head Meta
+Applicable to `player_head` items.  Only one value out of all the ones listed here can be used.  If you use multiple only one will be applied.  `texture` is the Base64 texture string for the head to use, you can find an example value [here](https://minecraft-heads.com/custom-heads/miscellaneous/43868-rose#UUID-Value).  `owner` can be a player UUID or name.  `hdb-id` uses a head ID and will only work when the plugin [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/) is installed.  There are two additional values of `copy-looted` and `copy-looter`, both of which accept either `true` or `false` values.  If `true`, they will copy the player's head for the looted entity (if a player) and looter (if a player) respectively.  `copy-looted` only works for loot tables with a type of `ENTITY`.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:pig'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: item
+            item: player_head
+            amount: 1
+            owner: '27f49f81-0a43-445b-8d82-246badecf358'
+```
+
+## Suspicious Stew Meta
+Applicable to `suspicious_stew` items.  This functions almost identically to the additional effects in the [Potion Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#potion-meta). 
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:pig'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: item
+            item: suspicious_stew
+            amount: 1
+            custom-effects:
+              0:
+                effect: regeneration
+                duration: 100
+                amplifier: 1
+                ambient: false
+                particles: true
+                icon: true
+                overwrite: true
+```
+
+## Tropical Fish Bucket Meta
+Applicable to `tropical_fish_bucket` items.  `body-color` allows changing the body color of the fish, valid values can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html).  `pattern-color` allows changing the color of the pattern of the fish, the same values are allowed as `body-color`.  `pattern` determines the pattern on the fish, valid values can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/TropicalFish.Pattern.html).  The value of `copy-looted` can be `true` or `false`, if true and the loot table type is `ENTITY` and the looted entity is a tropical fish, the properties of the fish will be copied into the bucket. 
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:pig'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: item
+            item: tropical_fish_bucket
+            amount: 1
+            body-color: white
+            pattern: stripey
+            pattern-color: orange
 ```

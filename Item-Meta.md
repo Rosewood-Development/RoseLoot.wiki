@@ -1,7 +1,7 @@
 ## Introduction
 This is a continuation of the items section, please read that first if you haven't. 
 
-## Key
+### Key
 Below you can find links to each type of item meta on this page:
 * [Normal Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#normal-meta)
 * [Axolotl Bucket Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#axolotl-bucket-meta)

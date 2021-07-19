@@ -1,0 +1,87 @@
+## Introduction
+Items determine what things will drop from the loot tables, though it is not limited to only item drops.  Each type of item has its own special kind of syntax and parameters and will be listed below.
+
+## Items
+This is probably the most common type of item that you will be wanting to drop, actual items!  Making basic items is very simple, but you can do so much more than that.  Below is the most simple example of how to drop an item.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: item
+            item: emerald
+            amount: 1
+```
+Items have so many settings that they are going to be put onto a separate page which can be found [here](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta).
+
+## Experience
+Just as it says in the name, this will allow you to drop experience.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: experience
+            amount: 10
+```
+You can replace `amount` with two values of `min` and `max` to instead drop a random amount of experience.
+
+## Commands
+You can also drop commands for those more exotic actions you want to perform from loot tables.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: command
+            value: 'say %player% killed a villager at %x% %y% %z% in %world%!'
+```
+The valid placeholders for commands are as follows:
+* `%player%` - The name of the player that caused the loot event. If a player was not involved in the loot event and the command contains `%player%`, it will simply not be run.
+* `%world%` - The world that the loot event happened in.
+* `%x%`, `%y%`, and `%z%` - The x, y, and z coordinates that the loot event occurred at.
+
+## Explosions
+Want to have some fun?  Cause an explosion!  You can configure the explosion power and whether or not the explosion damages blocks or creates fire.  The `fire` and `break-blocks` parameters are optional and will default to `false` and `true` respectively.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: explosion
+            power: 5
+            fire: false
+            break-blocks: true
+```

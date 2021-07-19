@@ -1,6 +1,22 @@
 ## Introduction
 This is a continuation of the items section, please read that first if you haven't. 
 
+## Key
+Below you can find links to each type of item meta on this page:
+* [Normal Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#normal-meta)
+* [Axolotl Bucket Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#axolotl-bucket-meta)
+* [Banner Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#banner-meta)
+* [Written Book Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#written-book-meta)
+* [Enchantment Storage Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#enchantment-storage-meta)
+* [Firework Effect Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#firework-effect-meta)
+* [Firework Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#firework-meta)
+* [Knowledge Book Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#knowledge-book-meta)
+* [Leather Armor Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#leather-armor-meta)
+* [Potion Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#potion-meta)
+* [Player Head Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#player-head-meta)
+* [Suspicious Stew Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#suspicious-stew-meta)
+* [Tropical Fish Bucket Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#tropical-fish-bucket-meta)
+
 ## Normal Meta
 These values will apply to every item that can be dropped.
 | Value Name | Type | Description |

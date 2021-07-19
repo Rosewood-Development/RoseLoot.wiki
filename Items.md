@@ -40,7 +40,7 @@ pools:
             type: experience
             amount: 10
 ```
-You can replace `amount` with two values of `min` and `max` to instead drop a random amount of experience.
+You can replace `amount` with two values of `min` and `max` to instead drop a random amount of experience between those two numbers.
 
 ## Commands
 You can also drop commands for those more exotic actions you want to perform from loot tables.
@@ -66,7 +66,7 @@ The valid placeholders for commands are as follows:
 * `%x%`, `%y%`, and `%z%` - The x, y, and z coordinates that the loot event occurred at.
 
 ## Explosions
-Want to have some fun?  Cause an explosion!  You can configure the explosion power and whether or not the explosion damages blocks or creates fire.  The `fire` and `break-blocks` parameters are optional and will default to `false` and `true` respectively.
+Want to have some fun?  Cause an explosion!  You can configure the explosion power and whether or not the explosion damages blocks or creates fire.  The `fire` and `break-blocks` parameters are optional and will default to `false` and `true` respectively, while `power` indicates the strength of the explosion.
 ```yaml
 type: ENTITY
 overwrite-existing: false

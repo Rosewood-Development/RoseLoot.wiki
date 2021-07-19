@@ -2,7 +2,7 @@
 Items determine what things will drop from the loot tables, though it is not limited to only item drops.  Each type of item has its own special kind of syntax and parameters and will be listed below.
 
 ## Items
-This is probably the most common type of item that you will be wanting to drop, actual items!  Making basic items is very simple, but you can do so much more than that.  Below is the most simple example of how to drop an item.
+This is probably the most common type of item that you will be wanting to drop: actual items!  Making basic items is very simple, but you can do way more than that.  Below is the most simple example of how to drop an item.
 ```yaml
 type: ENTITY
 overwrite-existing: false

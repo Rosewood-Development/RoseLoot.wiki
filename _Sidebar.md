@@ -5,5 +5,6 @@
 * **[Pools & Entries](https://github.com/Rosewood-Development/RoseLoot/wiki/Pools-&-Entries)**
 * **[Conditions](https://github.com/Rosewood-Development/RoseLoot/wiki/Conditions)**
 * **[Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items)**
+  * **[Item Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta)**
 ## Support
 **[Join our Discord Server!](https://discord.gg/MgUsTBK)**

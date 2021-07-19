@@ -2,15 +2,15 @@
 Custom loot is entirely handled through the use of Loot Tables.  You can find some pre-installed loot tables located in the `/plugins/RoseLoot/loottables/examples` directory.  Any loot tables in this examples directory will not be parsed by the plugin.
 
 ## Loot Table Types
-There are currently 6 different loot table types which can be found in the table below.  Each loot table type has its own separate description section which you can visit for more details.
+There are currently 6 different loot table types which can be found in the table below.
 | Loot Table Type | Description |
 | --- | --- |
-| [ENTITY](#) | Used to edit mob drops and do things when mobs die. |
-| [BLOCK](#) | Used to edit block drops and do things when blocks break. |
-| [FISHING](#) | Used to edit items that can be acquired through fishing. |
-| [CONTAINER](#) | Used to edit the items that generate from chests generated throughout the world. |
-| [PIGLIN_BARTER](#) | Used to edit the items that piglins can trade gold for. |
-| [LOOT_TABLE](#) | An advanced type that allows putting loot tables inside of other loot tables. |
+| ENTITY | Used to edit mob drops and do things when mobs die. |
+| BLOCK | Used to edit block drops and do things when blocks break. |
+| FISHING | Used to edit items that can be acquired through fishing. |
+| CONTAINER | Used to edit the items that generate from chests generated throughout the world. |
+| PIGLIN_BARTER | Used to edit the items that piglins can trade gold for. |
+| LOOT_TABLE | An advanced type that allows putting loot tables inside of other loot tables. |
 
 ## Basic Configuration
 The following sections will be about how to configure your very own loot table.  If you would rather learn by practical example, you can find some located in the `/plugins/RoseLoot/loottables/examples` directory.

@@ -7,6 +7,8 @@ There are *several* conditions for you to choose from to allow extreme fine tuni
 ### Format
 Conditions follow the format of `condition-name:value1,value2,value3` and also allow you to invert them by putting an exclamation point `!` at the beginning like so: `!condition-name:value1,value2,value3`.  Not all conditions require or use values, and not all of them allow multiple values. 
 
+## Values
+
 | Condition | Description | Types | Values | Example |
 | --- | --- | --- | --- | --- |
 | `baby` | The entity must be a baby, works for both animals and monsters | ENTITY | None | `baby` |
@@ -41,3 +43,19 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `trading` | Merchant must be in the middle of trading with a player | ENTITY | None | `trading` |
 | `vanilla-loot-table` | The vanilla loot table to add loot to | CONTAINER | [Loot Table](https://mcreator.net/wiki/minecraft-vanilla-loot-tables-list#wiki-index-1), requires 1 or more | `vanilla-loot-table:chests/simple_dungeon` |
 | `world` | The name of the world the loot must be generated in | ALL | World name, requires 1 or more | `world:world_nether` |
+
+## Entity-Specific Values
+
+| Entity Type | Condition | Description | Values | Example |
+| --- | --- | --- | --- | --- |
+| **Axolotl** | `axolotl-playing-dead` | Axolotl must be playing dead | None | `axolotl-playing-dead` |
+|  | `axolotl-variant` | Axolotl must be a specific variant | [Axolotl Variant](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Axolotl.Variant.html), requires 1 or more | `axolotl-variant:blue` |
+| **Bat** | `bat-sleeping` | Bat must be asleep hanging on a block | None | `bat-sleeping` |
+| **Bee** | `bee-angry` | Bee must be angry and trying to sting you | None | `bee-angry` |
+|  | `bee-has-hive` | Bee must have a hive it calls home | None | `bee-has-hive` |
+|  | `bee-has-stung` | Bee must be suffering the loss of its stinger | None | `bee-has-stung` |
+|  | `bee-has-flower` | Bee must be *bee*-lining towards a flower or actively pollinating it | None | `bee-has-flower` |
+|  | `bee-has-nectar` | Bee must be happily covered in pollen | None | `bee-has-nectar` |
+| **Blaze** |  |  |  |  |
+| **Cat** | `cat-type` | Cat must be a specific type | [Cat Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Cat.Type.html), requires 1 or more | `cat-type:siamese` |
+|  | `cat-collar-color` | Cat must have a certain color of collar | [Dye Color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html), requires 1 or more | `cat-collar-color:pink` |

@@ -124,7 +124,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | **Strider** | `strider-shivering` | Strider must be outside of lava and shivering | None | `strider-shivering` |
 | **Trader Llama** | `trader-llama-decor` | Trader Llama must have a specific decor equipped | [Carpet Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `llama-decor:red_carpet` |
 |  | `llama-color` | Trader Llama must be a specific color | [Llama Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Llama.Color.html), requires 1 or more | `llama-color:creamy` |
-| **Tropical Fish** | `tropical-fish-body-color` | Tropical Fish must have a specific body color | [Dye Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html) | `tropical-fish-body-color:red` |
+| **Tropical Fish** | `tropical-fish-body-color` | Tropical Fish must have a specific body color | [Dye Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html), requires 1 or more | `tropical-fish-body-color:red` |
 |  | `tropical-fish-pattern` | Tropical Fish must have a specific pattern | [Tropical Fish Pattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/TropicalFish.Pattern.html), requires 1 or more | `tropical-fish:sunstreak` |
 |  | `tropical-fish-pattern-color` | Tropical Fish must have a specific pattern color | [Dye Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html), requires 1 or more | `tropical-fish:blue` |
 | **Turtle** |  |  |  |  |

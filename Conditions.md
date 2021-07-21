@@ -92,3 +92,17 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 |  | `llama-color` | Llama must be a specific color | [Llama Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Llama.Color.html), requires 1 or more | `llama-color:creamy` |
 | **Magma Cube** | `magma-cube-size` | Magma Cube must be a specific size | Positive Number, requires 1 or more | `magma-cube-size:3` |
 | **Mule** |  |  |  |  |
+| **Mooshroom** | `mooshroom-variant` | Mooshroom must be of a specific variant | [Mooshroom Variant](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/MushroomCow.Variant.html), requires 1 or more | `mooshroom-variant:brown` |
+| **Ocelot** |  |  |  |  |
+| **Panda** | `panda-main-gene` | Panda must have a specific main gene | [Panda Gene](https://helpch.at/docs/1.16.1/org/bukkit/entity/Panda.Gene.html), requires 1 or more | `panda-main-gene:weak` |
+|  | `panda-hidden-gene` | Panda must have a specific hidden gene | [Panda Gene](https://helpch.at/docs/1.16.1/org/bukkit/entity/Panda.Gene.html), requires 1 or more | `panda-hidden-gene:playful` |
+| **Parrot** | `parrot-variant` | Parrot must be a specific variant | [Parrot Variant](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Parrot.Variant.html) | `parrot-variant:blue` |
+| **Phantom** | `phantom-size` | Phantom must be a specific size | Positive Number, requires 1 or more | `phantom:2` |
+| **Pig** |  |  |  |  |
+| **Piglin Brute** | `piglin-brute-converting` | Piglin Brute must be converting to a zombified piglin | None | `piglin-brute-converting` |
+|  | `piglin-brute-immune-to-zombification` | Piglin Brute must be unable to turn into a zombified piglin | None | `piglin-brute-immune-to-zombification` |
+| **Piglin** | `piglin-converting` | Piglin must be converting to a zombified piglin | None | `piglin-converting` |
+|  | `piglin-immune-to-zombification` | Piglin must be unable to turn into a zombified piglin | None | `piglin-immune-to-zombification` |
+|  | `piglin-unable-to-hunt` | Piglin must be unable to hunt for hoglins | None | `piglin-unable-to-hunt` |
+| **Pillager** |  |  |  |  |
+| **Polar Bear** |  |  |  |  |

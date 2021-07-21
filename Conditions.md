@@ -70,7 +70,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | **Donkey** |  |  |  |  |
 | **Drowned** |  |  |  |  |
 | **Elder Guardian** |  |  |  |  |
-| **Ender Dragon** |  |  |  |  |
+| **Ender Dragon** | `ender-dragon-phase` | Ender Dragon must be in a specific fight phase | [Ender Dragon Phase](), requires 1 or more | `ender-dragon-phase:land_on_portal` |
 | **Enderman** | `enderman-holding-block` | Enderman must be holding a block or a specific block | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 0 or more. If 0, matches against any material. | `enderman-holding-block:grass_block` |
 | **Endermite** |  |  |  |  |
 | **Evoker** |  |  |  |  | 
@@ -106,3 +106,42 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 |  | `piglin-unable-to-hunt` | Piglin must be unable to hunt for hoglins | None | `piglin-unable-to-hunt` |
 | **Pillager** |  |  |  |  |
 | **Polar Bear** |  |  |  |  |
+| **Pufferfish** | `pufferfish-puff-state` | Pufferfish must be inflated to a certain amount | An integer between 0 and 2, 0 being uninflated and 2 being fully inflated. Requires 1 or more. | `pufferfish-puff-state:2` |
+| **Rabbit** | `rabbit-type` | Rabbit must be a specific type | [Rabbit Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Rabbit.Type.html), requires 1 or more | `rabbit-type:the_killer_bunny` |
+| **Ravager** |  |  |  |  |
+| **Salmon** |  |  |  |  |
+| **Sheep** | `sheep-sheared` | Sheep must be sheared | None | `sheep-sheared` |
+|  | `sheep-color` | Sheep must be a specific color | [Dye Color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html), requires 1 or more | `sheep-color:pink` |
+| **Shulker** |  |  |  |  |
+| **Silverfish** |  |  |  |  |
+| **Skeleton** | `skeleton-converting` | Skeleton must be freezing and converting to a stray | None | `skeleton-converting` |
+| **Skeleton Horse** |  |  |  |  |
+| **Slime** | `slime-size` | Slime must be a specific size | Positive Number, requires 1 or more | `slime-size:3` |
+| **Snowman** | `snowman-no-pumpkin` | Snowman must not have its pumpkin | None | `snowman-no-pumpkin` |
+| **Spider** |  |  |  |  |
+| **Squid** |  |  |  |  |
+| **Stray** |  |  |  |  |
+| **Strider** | `strider-shivering` | Strider must be outside of lava and shivering | None | `strider-shivering` |
+| **Trader Llama** | `trader-llama-decor` | Trader Llama must have a specific decor equipped | [Carpet Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `llama-decor:red_carpet` |
+|  | `llama-color` | Trader Llama must be a specific color | [Llama Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Llama.Color.html), requires 1 or more | `llama-color:creamy` |
+| **Tropical Fish** | `tropical-fish-body-color` | Tropical Fish must have a specific body color | [Dye Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html) | `tropical-fish-body-color:red` |
+|  | `tropical-fish-pattern` | Tropical Fish must have a specific pattern | [Tropical Fish Pattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/TropicalFish.Pattern.html), requires 1 or more | `tropical-fish:sunstreak` |
+|  | `tropical-fish-pattern-color` | Tropical Fish must have a specific pattern color | [Dye Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html), requires 1 or more | `tropical-fish:blue` |
+| **Turtle** |  |  |  |  |
+| **Vex** | `vex-charging` | Vex must be charging towards its target | None | `vex-charging` |
+| **Villager** | `villager-profession` | Villager must have a specific profession | [Villager Profession](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Villager.Profession.html), requires 1 or more | `villager-profession:librarian` |
+|  | `villager-type` | Villager must be a specific type | [Villager Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Villager.Type.html), requires 1 or more | `villager-type:snow` |
+|  | `villager-level` | Villager must have a level greater than or equal to the given value | Positive Number, requires 1 or more | `villager-level:3` |
+| **Vindicator** |  |  |  |  |
+| **Wandering Trader** |  |  |  |  |
+| **Witch** |  |  |  |  |
+| **Wither** |  |  |  |  |
+| **Wither Skeleton** |  |  |  |  |
+| **Wolf** | `wolf-angry` | Wolf must be angry and attacking a target | None | `wolf-angry` |
+|  | `wolf-color` | Wolf must have a specific collar color | [Dye Color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html), requires 1 or more | `wolf-color:magenta` |
+| **Zoglin** |  |  |  |  |
+| **Zombie** | `zombie-converting` | Zombie must be converting to a drowned | None | `zombie-converting` |
+| **Zombie Horse** |  |  |  |  |
+| **Zombie Villager** | `zombie-villager-converting` | Zombie Villager must be getting cured | None | `zombie-villager-converting` |
+|  | `zombie-villager-profession` | Zombie Villager must have a specific profession | [Villager Profession](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Villager.Profession.html), requires 1 or more | `zombie-villager-profession:cleric` |
+| **Zombified Piglin** | `zombified-piglin-angry` | Zombified Piglin must be angry at a player | None | `zombified-piglin-angry` |

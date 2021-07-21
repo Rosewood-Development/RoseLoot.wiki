@@ -70,7 +70,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | **Donkey** |  |  |  |  |
 | **Drowned** |  |  |  |  |
 | **Elder Guardian** |  |  |  |  |
-| **Ender Dragon** | `ender-dragon-phase` | Ender Dragon must be in a specific fight phase | [Ender Dragon Phase](), requires 1 or more | `ender-dragon-phase:land_on_portal` |
+| **Ender Dragon** | `ender-dragon-phase` | Ender Dragon must be in a specific fight phase | [Ender Dragon Phase](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EnderDragon.Phase.html), requires 1 or more | `ender-dragon-phase:land_on_portal` |
 | **Enderman** | `enderman-holding-block` | Enderman must be holding a block or a specific block | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 0 or more. If 0, matches against any material. | `enderman-holding-block:grass_block` |
 | **Endermite** |  |  |  |  |
 | **Evoker** |  |  |  |  | 
@@ -97,7 +97,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | **Panda** | `panda-main-gene` | Panda must have a specific main gene | [Panda Gene](https://helpch.at/docs/1.16.1/org/bukkit/entity/Panda.Gene.html), requires 1 or more | `panda-main-gene:weak` |
 |  | `panda-hidden-gene` | Panda must have a specific hidden gene | [Panda Gene](https://helpch.at/docs/1.16.1/org/bukkit/entity/Panda.Gene.html), requires 1 or more | `panda-hidden-gene:playful` |
 | **Parrot** | `parrot-variant` | Parrot must be a specific variant | [Parrot Variant](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Parrot.Variant.html) | `parrot-variant:blue` |
-| **Phantom** | `phantom-size` | Phantom must be a specific size | Positive Number, requires 1 or more | `phantom:2` |
+| **Phantom** | `phantom-size` | Phantom must be a specific size | Positive Number, requires 1 or more | `phantom-size:2` |
 | **Pig** |  |  |  |  |
 | **Piglin Brute** | `piglin-brute-converting` | Piglin Brute must be converting to a zombified piglin | None | `piglin-brute-converting` |
 |  | `piglin-brute-immune-to-zombification` | Piglin Brute must be unable to turn into a zombified piglin | None | `piglin-brute-immune-to-zombification` |
@@ -125,8 +125,8 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | **Trader Llama** | `trader-llama-decor` | Trader Llama must have a specific decor equipped | [Carpet Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `llama-decor:red_carpet` |
 |  | `llama-color` | Trader Llama must be a specific color | [Llama Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Llama.Color.html), requires 1 or more | `llama-color:creamy` |
 | **Tropical Fish** | `tropical-fish-body-color` | Tropical Fish must have a specific body color | [Dye Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html), requires 1 or more | `tropical-fish-body-color:red` |
-|  | `tropical-fish-pattern` | Tropical Fish must have a specific pattern | [Tropical Fish Pattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/TropicalFish.Pattern.html), requires 1 or more | `tropical-fish:sunstreak` |
-|  | `tropical-fish-pattern-color` | Tropical Fish must have a specific pattern color | [Dye Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html), requires 1 or more | `tropical-fish:blue` |
+|  | `tropical-fish-pattern` | Tropical Fish must have a specific pattern | [Tropical Fish Pattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/TropicalFish.Pattern.html), requires 1 or more | `tropical-fish-pattern:sunstreak` |
+|  | `tropical-fish-pattern-color` | Tropical Fish must have a specific pattern color | [Dye Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html), requires 1 or more | `tropical-fish-pattern-color:blue` |
 | **Turtle** |  |  |  |  |
 | **Vex** | `vex-charging` | Vex must be charging towards its target | None | `vex-charging` |
 | **Villager** | `villager-profession` | Villager must have a specific profession | [Villager Profession](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Villager.Profession.html), requires 1 or more | `villager-profession:librarian` |

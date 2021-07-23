@@ -10,6 +10,7 @@ There are currently 6 different loot table types which can be found in the table
 | `FISHING` | Used to edit items that can be acquired through fishing. |
 | `CONTAINER` | Used to edit the items that generate from chests generated throughout the world. |
 | `PIGLIN_BARTER` | Used to edit the items that piglins can trade gold for. |
+| `ENTITY_DROP_ITEM` | Used to edit items that entities drop, such as chickens laying eggs. Not to be confused with `ENTITY`. |
 | `LOOT_TABLE` | An advanced type that allows putting loot tables inside of other loot tables. |
 
 ## Basic Configuration

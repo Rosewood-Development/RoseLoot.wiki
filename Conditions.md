@@ -36,7 +36,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `open-water` | Fishing bobber must be in a large body of water | FISHING | None | `open-water` |
 | `patrol-leader` | Raider must be a patrol leader, aka has a pillager banner | ENTITY | None | `patrol-leader` |
 | `permission` | Looter must have a permission | ALL | A permission, requires 1 or more | `permission:roseloot.example.permission` |
-| `placeholder` | Parsed placeholder must match with operation | ALL | [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) required, and any necessary expansions.  Operation is required and one of the following: `!=`, `<=`, `>=`, `=`, `<`, `>`, `^` (contains) | `placeholder:%player_biome%^hills` |
+| `placeholder` | Parsed placeholder must match given value with given operation | ALL | [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) required, and any necessary expansions.  Operation is required and one of the following: `!=`, `<=`, `>=`, `=`, `<`, `>`, `^` (contains) | `placeholder:%player_biome%^hills` |
 | `required-tool` | The tool type and quality required | ALL | First value is required and one of the following: `shovel, pickaxe, axe, hoe, sword, shears`. Second value is optional and one of the following: `wood, stone, gold, iron, diamond, netherite` | `required-tool:pickaxe,stone` |
 | `required-tool-type` | The tool type must match | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `required-tool-type:bow,apple,golden_pickaxe` |
 | `sitting` | Animal must be sitting, applies to tamed animals | ENTITY | None | `sitting` |

@@ -43,7 +43,7 @@ pools:
 You can replace `amount` with two values of `min` and `max` to instead drop a random amount of experience between those two numbers.
 
 ## Commands
-You can also drop commands for those more exotic actions you want to perform from loot tables.
+You can drop commands for those more exotic actions you want to perform from loot tables.
 ```yaml
 type: ENTITY
 overwrite-existing: false
@@ -61,9 +61,28 @@ pools:
             value: 'say %player% killed a villager at %x% %y% %z% in %world%!'
 ```
 The valid placeholders for commands are as follows:
-* `%player%` - The name of the player that caused the loot event. If a player was not involved in the loot event and the command contains `%player%`, it will simply not be run.
+* `%player%` - The name of the player that caused the loot event.  If a player was not involved in the loot event and the command contains `%player%`, it will simply not be run.
 * `%world%` - The world that the loot event happened in.
 * `%x%`, `%y%`, and `%z%` - The x, y, and z coordinates that the loot event occurred at.
+
+## Loot Tables
+Yes, it is possible to run a loot table within another loot table.  If you're interested, the vanilla loot table for fishing uses nested loot tables like this.  You can find the vanilla loot table in RoseLoot's format in the default examples.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: loot_table
+            value: 'fishing/treasure'
+```
 
 ## Explosions
 Want to have some fun?  Cause an explosion!  You can configure the explosion power and whether or not the explosion damages blocks or creates fire.  The `fire` and `break-blocks` parameters are optional and will default to `false` and `true` respectively, while `power` indicates the strength of the explosion.
@@ -84,4 +103,26 @@ pools:
             power: 5
             fire: false
             break-blocks: true
+```
+
+## Sounds
+Notify players of special loot being generated!  This item type is capable of playing sounds of any volume, pitch, category, and can even play custom sounds from resource packs!  The sound names use the same names as vanilla.  `volume` and `pitch` will default to `1`, `category` will default to `master`, and `player-only` will default to `true` if not provided.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: sound
+            sound: 'entity.firework_rocket.twinkle'
+            volume: 1.0
+            pitch: 1.0
+            player-only: true
 ```

@@ -44,8 +44,10 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `spawner-type` | The required type of spawner broken | BLOCK | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html), requires 1 or more | `spawner-type:skeleton` |
 | `spawn-reason` | The required spawn reason of the entity | ENTITY | [Spawn Reason](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html), requires 1 or more | `spawn-reason:spawner` |
 | `tamed` | The entity must be tamed by a player | ENTITY | None | `tamed` |
+| `temperature` | Temperature level of the location must be at least this value or higher. You can find info on temperatures [here](https://minecraft.fandom.com/wiki/Biome#Temperature). | ALL | Number, supports decimals | `temperature:0.15`
 | `trading` | Merchant must be in the middle of trading with a player | ENTITY | None | `trading` |
 | `vanilla-loot-table` | The vanilla loot table to add loot to | CONTAINER | [Loot Table](https://mcreator.net/wiki/minecraft-vanilla-loot-tables-list#wiki-index-1), requires 1 or more | `vanilla-loot-table:chests/simple_dungeon` |
+| `weather` | The type of weather the world must have | ALL | `clear`, `rain`, or `storm`; requires 1 or more | `weather:clear` |
 | `world` | The name of the world the loot must be generated in | ALL | World name, requires 1 or more | `world:world_nether` |
 
 ## Entity-Specific Values

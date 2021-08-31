@@ -23,7 +23,7 @@ pools:
 Items have so many settings that they are going to be put onto a separate page which can be found [here](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta).
 
 ## Experience
-Just as it says in the name, this will allow you to drop experience.  Bonus experience can be dropped based on how much equipment the mob that was killed has.  To do this, create an `equipment-bonus` section with the value of `amount` to specify a fixed amount to add, or `min` and `max` for a range to add. 
+Just as it says in the name, this will allow you to drop experience.  You can optionally drop bonus experience based on how much equipment the mob that was killed has.  To do this, create an `equipment-bonus` section with the value of `amount` to specify a fixed amount to add, or `min` and `max` for a range to add. 
 ```yaml
 type: ENTITY
 overwrite-existing: false

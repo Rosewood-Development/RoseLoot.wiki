@@ -126,3 +126,24 @@ pools:
             pitch: 1.0
             player-only: true
 ```
+
+## Economy
+Want to reward players with money for killing mobs or mining blocks?  Supported economy types are currently `vault` and `playerpoints`.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: economy
+            economy: vault
+            amount: 12.5
+```
+You can replace `amount` with two values of `min` and `max` to instead for a random amount of currency between those two numbers.

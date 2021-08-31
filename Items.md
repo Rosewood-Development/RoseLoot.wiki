@@ -109,7 +109,7 @@ pools:
 ```
 
 ## Sounds
-Notify players of special loot being generated!  This item type is capable of playing sounds of any volume, pitch, category, and can even play custom sounds from resource packs!  The sound names use the same names as vanilla.  `volume` and `pitch` will default to `1`, `category` will default to `master`, and `player-only` will default to `true` if not provided.
+Notify players of special loot being generated!  This item type is capable of playing sounds of any volume, pitch, category, and can even play custom sounds from resource packs!  You can find a list of valid sound values [here](https://www.digminecraft.com/lists/sound_list_pc.php).  `volume` and `pitch` will default to `1`, `category` will default to `master` (values can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/SoundCategory.html)), and `player-only` will default to `true` if not provided.
 ```yaml
 type: ENTITY
 overwrite-existing: false

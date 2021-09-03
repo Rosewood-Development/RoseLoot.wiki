@@ -133,7 +133,7 @@ pools:
                 operation: add_number
                 slot: hand
 ```
-As you can see, you are able to add multiple attribute modifiers.  To add more, just add another entry under attributes.
+As you can see, you are able to add multiple attribute modifiers.  To add more, just add another entry under attributes.  You can replace `amount` with two values of `min` and `max` to instead drop a random amount of experience between those two numbers.
 
 `name` is the name of the attribute; valid names can be found [here](https://minecraft.fandom.com/wiki/Attribute).  `amount` is the value of the attribute.  In the case of `generic.max_health` here, it is the amount of health to increase by.  The value of `20` means 20 health, which is 10 additional hearts.
 

@@ -16,6 +16,7 @@ Below you can find links to each type of item meta on this page:
 * [Player Head Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#player-head-meta)
 * [Suspicious Stew Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#suspicious-stew-meta)
 * [Tropical Fish Bucket Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#tropical-fish-bucket-meta)
+* [Bundle Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#bundle-meta)
 
 ## Normal Meta
 These values will apply to every item that can be dropped.
@@ -429,4 +430,32 @@ pools:
             body-color: white
             pattern: stripey
             pattern-color: orange
+```
+
+## Bundle Meta
+As of 1.17, bundles now exist in the game and can be filled with pretty much anything, even other bundles.  You can use a list of valid loot items as the contents of the bundle.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:pig'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: item
+            item: bundle
+            amount: 1
+            display-name: '&dLoot Bag'
+            contents:
+              0:
+                item: diamond
+                min: 1
+                max: 3
+              1:
+                item: emerald
+                min: 1
+                max: 3
 ```

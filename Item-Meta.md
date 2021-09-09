@@ -22,8 +22,7 @@ Below you can find links to each type of item meta on this page:
 These values will apply to every item that can be dropped.
 | Value Name | Type | Description |
 | --- | --- | --- |
-| `amount` | Positive whole number | The amount of items that will drop, a fixed value.  Should not be included if `min` and `max` are used. |
-| `min` and `max` | Whole number | The amount of items that will drop, randomized between the given range.  Must include both values.  Should not be included if `amount` is used. |
+| `amount` | Whole number | The amount of items that will drop.  See [Number Providers](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) for more info. |
 | `display-name` | Text | The name of the item, supports color codes. |
 | `lore` | List of text | The lore of the item, supports color codes and multiple values. |
 | `custom-model-data` | Whole number | The custom model data of an item.  Used for resource packs.  If you don't know what this is, you probably don't need it. |

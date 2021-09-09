@@ -23,7 +23,7 @@ pools:
 Items have so many settings that they are going to be put onto a separate page which can be found [here](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta).
 
 ## Experience
-Just as it says in the name, this will allow you to drop experience.  You can optionally drop bonus experience based on how much equipment the mob that was killed has.  To do this, create an `equipment-bonus` section with the value of `amount` to specify a fixed amount to add, or `min` and `max` for a range to add. 
+Just as it says in the name, this will allow you to drop experience.  You can optionally drop bonus experience based on how much equipment the mob that was killed has.  To do this, create an `equipment-bonus` section with a numerical value of how much experience to add per piece of equipment.
 ```yaml
 type: ENTITY
 overwrite-existing: false
@@ -43,7 +43,6 @@ pools:
               min: 1
               max: 3
 ```
-You can replace `amount` with two values of `min` and `max` to instead drop a random amount of experience between those two numbers.
 
 ## Commands
 You can drop commands for those more exotic actions you want to perform from loot tables.
@@ -149,4 +148,3 @@ pools:
             economy: vault
             amount: 12.5
 ```
-You can replace `amount` with two values of `min` and `max` to instead for a random amount of currency between those two numbers.

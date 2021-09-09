@@ -2,8 +2,8 @@
 * **[Home](https://github.com/Rosewood-Development/RoseLoot/wiki)**
 ## Loot Tables
 * **[Overview](https://github.com/Rosewood-Development/RoseLoot/wiki/Loot-Tables-Overview)**
-* **[Pools & Entries](https://github.com/Rosewood-Development/RoseLoot/wiki/Pools-&-Entries)**
 * **[Number Providers](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers)**
+* **[Pools & Entries](https://github.com/Rosewood-Development/RoseLoot/wiki/Pools-&-Entries)**
 * **[Conditions](https://github.com/Rosewood-Development/RoseLoot/wiki/Conditions)**
 * **[Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items)**
   * **[Item Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta)**

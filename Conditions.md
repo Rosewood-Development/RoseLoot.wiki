@@ -2,10 +2,12 @@
 Conditions determine the control flow of the loot table.  All conditions for a section must pass in order to continue to the next section.  If there are conditions listed at the top of the loot table file, they must all pass in order for the `overwrite-existing` setting to do anything.
 
 ## Conditions
-There are *several* conditions for you to choose from to allow extreme fine tuning of loot tables.  Not all conditions are treated equally, some will only apply to specific loot table types.  Conditions that are not used by all loot table types will specify which types they will work with.  All loot tables with a type of LOOT_TABLE may use any conditions, though it will be dependent on what loot table type is using the separate loot table.  Any conditions that are not valid for a loot table type will always evaluate to false and will prevent the loot from executing. 
+There are *several* (100+) conditions for you to choose from to allow extreme fine tuning of loot tables.  Not all conditions are treated equally, some will only apply to specific loot table types.  Conditions that are not used by all loot table types will specify which types they will work with.  All loot tables with a type of LOOT_TABLE may use any conditions, though it will be dependent on what loot table type is using the separate loot table.
+
+Any conditions that are not valid for a loot table type will always evaluate to false and will prevent the loot table from executing.  In order for the loot table to continue processing, all conditions listed must pass.  If you want to require one condition OR another to pass, you can make a condition with the following format: `biome:forest||dimension:nether`.  With this format, only a single condition within it has to pass for it to be evaluated to true.  You may provide as many conditions as you want using this format.
 
 ### Format
-Conditions follow the format of `condition-name:value1,value2,value3` and also allow you to invert them by putting an exclamation point `!` at the beginning like so: `!condition-name:value1,value2,value3`.  Not all conditions require or use values, and not all of them allow multiple values. 
+Conditions follow the format of `condition-name:value1,value2,value3` and also allow you to invert them by putting an exclamation point `!` at the beginning like so: `!condition-name:value1,value2,value3`.  Not all conditions require or use values, and not all of them allow multiple values.  
 
 ## Values
 

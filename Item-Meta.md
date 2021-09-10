@@ -104,8 +104,9 @@ pools:
             enchantment-bonus:
               enchantment: looting
               bonus-per-level: 1
+              max-bonus-levels: 3
 ```
-`enchantment` is which enchantment type that will increase the drop chance.  You can find a list of all enchantments [here](https://www.digminecraft.com/lists/enchantment_list_pc.php).  `bonus-per-level` is the amount to increase the max item drop amount by for each level of the enchantment.  In the example above, using a sword with Looting III on it will drop between 1-4 emeralds.
+`enchantment` is which enchantment type that will increase the drop chance.  You can find a list of all enchantments [here](https://www.digminecraft.com/lists/enchantment_list_pc.php).  `bonus-per-level` is the amount to increase the max item drop amount by for each level of the enchantment.  In the example above, using a sword with Looting III on it will drop between 1-4 emeralds.  `max-bonus-levels` is optional and the maximum number of levels to use when applying the bonus, it defaults to unlimited.
 
 #### Attribute Modifiers
 If you want to make the dropped items do some crazy stuff, you can add attribute modifiers to them.  This is a fairly complex feature, so just be warned.

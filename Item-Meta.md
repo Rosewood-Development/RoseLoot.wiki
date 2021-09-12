@@ -19,10 +19,11 @@ Below you can find links to each type of item meta on this page:
 * [Bundle Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#bundle-meta)
 
 ## Normal Meta
-These values will apply to every item that can be dropped.
+These values will apply to every item that can be dropped.  All values are optional.
 | Value Name | Type | Description |
 | --- | --- | --- |
 | `amount` | Whole number | The amount of items that will drop.  See [Number Providers](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) for more info. |
+| `max-amount` | Whole number | If `amount` is higher than this value, it will be set to this value. |
 | `display-name` | Text | The name of the item, supports color codes. |
 | `lore` | List of text | The lore of the item, supports color codes and multiple values. |
 | `custom-model-data` | Whole number | The custom model data of an item.  Used for resource packs.  If you don't know what this is, you probably don't need it. |
@@ -30,7 +31,7 @@ These values will apply to every item that can be dropped.
 | `repair-cost` | Positive whole number | The cost in levels of the next repair in an anvil.  Mainly only applies to items that can be repaired. |
 | `durability` | A whole number or percentage | The durability of the item.  Mainly only applies to items that have durability.  Should not be included if `min-durability` and `max-durability` are used. |
 | `min-durability` and `max-durability` | A whole number or percentage | Same as `durability`, must include both values.  Should not be included if `durability` is used. |
-| `hide-flags` | List of [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) | Allows hiding certain text in the item description. |
+| `hide-flags` | List of [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) or `true` | Allows hiding certain text in the item description.  If set to `true`, all item flags will be hidden. |
 | `copy-block-state` | `true` or `false` | Only applies to loot tables of type `BLOCK`.  Allows copying the tile entity state of the block that was broken into the item. |
 | `copy-block-data` | `true` or `false` | Only applies to loot tables of type `BLOCK`.  Allows copying the block data of the block that was broken into the item. |
 

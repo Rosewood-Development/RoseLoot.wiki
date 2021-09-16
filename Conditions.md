@@ -13,6 +13,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 
 | Condition | Description | Types | Values | Example |
 | --- | --- | --- | --- | --- |
+| `advancement` | The advancement must have a specific key | ADVANCEMENT | [Advancement](https://minecraft.fandom.com/wiki/Advancement#List_of_advancements) | `advancement:story/upgrade_tools` |
 | `baby` | The entity must be a baby, works for both animals and monsters | ENTITY | None | `baby` |
 | `biome` | The biome the loot must be generated in | ALL | [Biome Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html), requires 1 or more | `biome:flower_forest` |
 | `block-data` | Block must have a block data value | BLOCK, CONTAINER | Values can be found in the F3 menu when hovering over a block, requires 1 or more | `block-data:inverted=true` |

@@ -34,6 +34,7 @@ These values will apply to every item that can be dropped.  All values are optio
 | `hide-flags` | List of [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) or `true` | Allows hiding certain text in the item description.  If set to `true`, all item flags will be hidden. |
 | `copy-block-state` | `true` or `false` | Only applies to loot tables of type `BLOCK`.  Allows copying the tile entity state of the block that was broken into the item. |
 | `copy-block-data` | `true` or `false` | Only applies to loot tables of type `BLOCK`.  Allows copying the block data of the block that was broken into the item. |
+| `copy-name` | `true` or `false` | Only applies to loot tables of type `BLOCK`.  Allows copying the name of the block container that was broken onto the item. |
 
 #### Randomly Applied Enchantments
 An item can have random enchantments applied.  The following is an example.

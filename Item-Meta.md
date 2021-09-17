@@ -35,7 +35,7 @@ These values will apply to every item that can be dropped.  All values are optio
 | `copy-block-state` | `true` or `false` | Only applies to loot tables of type `BLOCK`.  Allows copying the tile entity state of the block that was broken into the item. |
 | `copy-block-data` | `true` or `false` | Only applies to loot tables of type `BLOCK`.  Allows copying the block data of the block that was broken into the item. |
 
-#### Random Enchantments
+#### Randomly Applied Enchantments
 An item can have random enchantments applied.  The following is an example.
 ```yaml
 type: ENTITY
@@ -59,6 +59,30 @@ pools:
               uncapped: false
 ```
 The `level` value is the enchantment table equivalent of the enchantments that will be put onto the item.  `treasure` determines if enchantments such as `mending` can be applied to the item.  `uncapped` is a for-fun value that allows the enchantments to exceed the vanilla limits of the enchantment table.
+
+#### Random Enchantment
+This differs from the above section as this only applies a single enchantment with a randomly chosen level.  If you set `random-enchantments: []` it will pick from every applicable enchantment for the item.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: item
+            item: diamond_sword
+            amount: 1
+            random-enchantments:
+              - sharpness
+              - smite
+              - bane_of_arthropods
+```
 
 #### Enchantments
 If you don't want random enchantments, you can specify the exact enchantments you want instead.

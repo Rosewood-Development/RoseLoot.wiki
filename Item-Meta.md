@@ -55,7 +55,7 @@ pools:
             type: item
             item: diamond_sword
             amount: 1
-            randomly-enchant:
+            enchant-randomly:
               level: 30
               treasure: true
               uncapped: false

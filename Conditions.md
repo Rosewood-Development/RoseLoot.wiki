@@ -13,8 +13,10 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 
 | Condition | Description | Types | Values | Example |
 | --- | --- | --- | --- | --- |
+| `above-block-type` | The block above must be of a certain type | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `above-block-type:stone` |
 | `advancement` | The advancement must have a specific key | ADVANCEMENT | [Advancement](https://minecraft.fandom.com/wiki/Advancement#List_of_advancements) | `advancement:story/upgrade_tools` |
 | `baby` | The entity must be a baby, works for both animals and monsters | ENTITY | None | `baby` |
+| `below-block-type` | The block below must be of a certain type | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `below-block-type:grass_block` |
 | `biome` | The biome the loot must be generated in | ALL | [Biome Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html), requires 1 or more | `biome:flower_forest` |
 | `block-data` | Block must have a block data value | BLOCK, CONTAINER | Values can be found in the F3 menu when hovering over a block, requires 1 or more | `block-data:inverted=true` |
 | `block-tag` | Block must have a block tag | BLOCK, CONTAINER | [Tags](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Tag.html), requires 1 or more | `block-tag:leaves` |
@@ -42,7 +44,6 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `killed-by` | Entity must be killed by a certain entity type, will detect a projectile's shooter | ENTITY | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html), requires 1 or more | `killed-by:player` |
 | `light-level` | The light level the loot must be generated at must be this value or higher | ALL | Whole number between 0 to 15 | `light-level:7` |
 | `looter-entity-type` | Entity must be killed by a certain entity type, uses the actual entity |  ENTITY | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html), requires 1 or more | `looter-entity-type:spectral_arrow` |
-| `on-block-type` | Loot must be generated on a specific block type | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `on-block-type:grass_block` |
 | `open-water` | Fishing bobber must be in a large body of water | FISHING | None | `open-water` |
 | `patrol-leader` | Raider must be a patrol leader, aka has a pillager banner | ENTITY | None | `patrol-leader` |
 | `permission` | Looter must have a permission | ALL | A permission, requires 1 or more | `permission:roseloot.example.permission` |

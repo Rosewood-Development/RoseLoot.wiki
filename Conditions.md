@@ -19,7 +19,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `below-block-type` | The block below must be of a certain type | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `below-block-type:grass_block` |
 | `biome` | The biome the loot must be generated in | ALL | [Biome Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html), requires 1 or more | `biome:flower_forest` |
 | `block-data` | Block must have a block data value | BLOCK, CONTAINER | Values can be found in the F3 menu when hovering over a block, requires 1 or more | `block-data:inverted=true` |
-| `block-tag` | Block must have a block tag | BLOCK, CONTAINER | [Tags](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Tag.html), requires 1 or more | `block-tag:leaves` |
+| `block-tag` | Block must have a block tag | BLOCK, CONTAINER | [Tags](https://minecraft.fandom.com/wiki/Tag#List_of_tags), requires 1 or more | `block-tag:leaves` |
 | `block-type` | The required type of block that was broken | BLOCK | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `block-type:coal_ore`
 | `burning` | Entity must be on fire | ENTITY | None | `burning` |
 | `can-breed` | Animal must be able to breed when fed preferred food | ENTITY | None | `can-breed` |
@@ -57,7 +57,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `spawn-reason` | The required spawn reason of the entity | ENTITY | [Spawn Reason](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html), requires 1 or more | `spawn-reason:spawner` |
 | `tamed` | The entity must be tamed by a player | ENTITY | None | `tamed` |
 | `temperature` | Temperature level of the location must be at least this value or higher. You can find info on temperatures [here](https://minecraft.fandom.com/wiki/Biome#Temperature). | ALL | Number, supports decimals | `temperature:0.15` |
-| `tool-tag` | Tool used must have an item tag | ALL | [Tags](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Tag.html), requires 1 or more | `tool-tag:cluster_max_harvestables` |
+| `tool-tag` | Tool used must have an item tag | ALL | [Tags](https://minecraft.fandom.com/wiki/Tag#Items), requires 1 or more | `tool-tag:cluster_max_harvestables` |
 | `trading` | Merchant must be in the middle of trading with a player | ENTITY | None | `trading` |
 | `vanilla-loot-table` | The vanilla loot table to add loot to | CONTAINER | [Loot Table](https://mcreator.net/wiki/minecraft-vanilla-loot-tables-list#wiki-index-1), requires 1 or more | `vanilla-loot-table:chests/simple_dungeon` |
 | `weather` | The type of weather the world must have | ALL | `clear`, `rain`, or `storm`; requires 1 or more | `weather:clear` |

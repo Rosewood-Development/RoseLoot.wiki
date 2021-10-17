@@ -411,7 +411,7 @@ pools:
 ```
 
 ## Suspicious Stew Meta
-Applicable to `suspicious_stew` items.  This functions almost identically to the additional effects in the [Potion Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#potion-meta). 
+Applicable to `suspicious_stew` items.  This functions almost identically to the additional effects in the [Potion Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#potion-meta).  If `pick-random-effect` is optionally set to `true`, it will pick a single random effect from the `custom-effects` list.
 ```yaml
 type: ENTITY
 overwrite-existing: false
@@ -426,6 +426,7 @@ pools:
             type: item
             item: suspicious_stew
             amount: 1
+            pick-random-effect: false
             custom-effects:
               0:
                 effect: regeneration

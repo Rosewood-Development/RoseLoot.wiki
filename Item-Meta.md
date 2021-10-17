@@ -461,7 +461,7 @@ pools:
 ```
 
 ## Bundle Meta
-As of 1.17, bundles now exist in the game and can be filled with pretty much anything, even other bundles.  You can use a list of valid loot items as the contents of the bundle.
+Applicable to `bundle` items.  As of 1.17, bundles now exist in the game and can be filled with pretty much anything, even other bundles.  You can use a list of valid loot items as the contents of the bundle.
 ```yaml
 type: ENTITY
 overwrite-existing: false

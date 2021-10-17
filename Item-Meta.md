@@ -17,6 +17,7 @@ Below you can find links to each type of item meta on this page:
 * [Suspicious Stew Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#suspicious-stew-meta)
 * [Tropical Fish Bucket Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#tropical-fish-bucket-meta)
 * [Bundle Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#bundle-meta)
+* [Exploration Map Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#exploration-map-meta)
 
 ## Normal Meta
 These values will apply to every item that can be dropped.  All values are optional.
@@ -487,4 +488,25 @@ pools:
                 amount:
                   min: 1
                   max: 3
+```
+
+## Exploration Map Meta
+Applicable to `map` items.  `destination` determines what feature the map will navigate towards; valid values can be found . [here](https://minecraft.fandom.com/wiki/Commands/locate#Arguments) `scale` allows the zoom of the map to be changed; valid values can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/map/MapView.Scale.html).  `search-radius` determines how many chunks away from the loot generation location to check for a structure with the same type as the `destination`, must be whole number greater than or equal to 0.  `skip-known-structures` determines if additional chunks can be generated to locate the desired destination type and can be `true` or `false`.
+```yaml
+type: ENTITY
+overwrite-existing: false
+conditions:
+  - 'entity-type:pig'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: item
+            item: tropical_fish_bucket
+            amount: 1
+            body-color: white
+            pattern: stripey
+            pattern-color: orange
 ```

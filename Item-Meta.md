@@ -130,11 +130,25 @@ pools:
             item: emerald
             amount: 1
             enchantment-bonus:
+              formula: uniform
               enchantment: looting
               bonus-per-level: 1
-              max-bonus-levels: 3
 ```
-`enchantment` is which enchantment type that will increase the drop chance.  You can find a list of all enchantments [here](https://www.digminecraft.com/lists/enchantment_list_pc.php).  `bonus-per-level` is the amount to increase the max item drop amount by for each level of the enchantment.  In the example above, using a sword with Looting III on it will drop between 1-4 emeralds.  `max-bonus-levels` is optional and the maximum number of levels to use when applying the bonus, it defaults to unlimited.
+`enchantment` is which enchantment type that will increase the drop chance.  You can find a list of all enchantments [here](https://www.digminecraft.com/lists/enchantment_list_pc.php).  `formula` determines which formula to use for calculating the item bonus.  Valid formula values are `uniform`, `binomial`, and `ore_drops`.  Information on each formula type and their individual options can be found below:
+
+<details>
+  <summary>Enchantment Bonus Formulas</summary>
+
+#### Uniform
+Requires a number parameter `bonus-per-level` which is the number of extra items possible per enchantment level.
+
+#### Binomial
+Requires a number parameter `bonus-per-level` which is the number of extra items possible for each passing chance, and `probability` between 0 and 1 which is the chance of the adding the `bonus-per-level` items per enchantment level.
+
+#### Ore Drops
+Requires no extra parameters.  This is the formula used for vanilla ore drops.  Extra items = `amount * (max(0; random(0..Level + 2) - 1) + 1)`
+
+</details>
 
 #### Attribute Modifiers
 If you want to make the dropped items do some crazy stuff, you can add attribute modifiers to them.  This is a fairly complex feature, so just be warned.

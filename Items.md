@@ -5,7 +5,7 @@ Items determine what things will drop from the loot tables, though it is not lim
 This is probably the most common type of item that you will be wanting to drop: actual items!  Making basic items is very simple, but you can do way more than that.  Below is the most simple example of how to drop an item.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: items
 conditions:
   - 'entity-type:villager'
 pools:
@@ -26,7 +26,7 @@ Items have so many settings that they are going to be put onto a separate page w
 Just as it says in the name, this will allow you to drop experience.  You can optionally drop bonus experience based on how much equipment the mob that was killed has.  To do this, create an `equipment-bonus` section with a numerical value of how much experience to add per piece of equipment.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: experience
 conditions:
   - 'entity-type:skeleton'
 pools:
@@ -48,7 +48,7 @@ pools:
 You can drop commands for those more exotic actions you want to perform from loot tables.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:villager'
 pools:
@@ -71,7 +71,6 @@ The valid placeholders for commands are as follows:
 Yes, it is possible to run a loot table within another loot table.  If you're interested, the vanilla loot table for fishing uses nested loot tables like this.  You can find the vanilla loot table in RoseLoot's format in the default examples.
 ```yaml
 type: ENTITY
-overwrite-existing: false
 conditions:
   - 'entity-type:villager'
 pools:
@@ -90,7 +89,7 @@ pools:
 Want to have some fun?  Cause an explosion!  You can configure the explosion power and whether or not the explosion damages blocks or creates fire.  The `fire` and `break-blocks` parameters are optional and will default to `false` and `true` respectively, while `power` indicates the strength of the explosion.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:villager'
 pools:
@@ -111,7 +110,7 @@ pools:
 Notify players of special loot being generated!  This item type is capable of playing sounds of any volume, pitch, category, and can even play custom sounds from resource packs!  You can find a list of valid sound values [here](https://www.digminecraft.com/lists/sound_list_pc.php).  `volume` and `pitch` will default to `1`, `category` will default to `master` (values can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/SoundCategory.html)), and `player-only` will default to `true` if not provided.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:villager'
 pools:
@@ -133,7 +132,7 @@ pools:
 Want to reward players with money for killing mobs or mining blocks?  Supported economy types are currently `vault` and `playerpoints`.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:villager'
 pools:

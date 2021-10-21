@@ -20,7 +20,7 @@ The following sections will be about how to configure your very own loot table. 
 To make a new loot table, create a new `.yml` file in the `/plugins/RoseLoot/loottables` directory named whatever you want.  You can (and should) create multiple loot table files in order to stay organized.  The following is the most simplistic type of loot table you can create.  Each of the pieces will be explained in more detail below.
 ```yml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: items
 conditions: []
 pools:
   0:
@@ -36,12 +36,12 @@ As you can see, this loot table is extremely bare bones and does not contain any
 
 The first is `type`, which defines which type of loot table the file will use.  The possible values of this setting can be found in the table listed at the top of this page.
 
-The next setting is `overwrite-existing` which determines if this loot table will overwrite the vanilla loot that generates.  If left as false, the loot table will instead be additive to the vanilla loot.  All loot table types require this setting, other than LOOT_TABLE which doesn't use it at all.  The top level `conditions` setting determines when the loot file will be executed.
+The next setting is `overwrite-existing` which determines what type of default loot this table will overwrite.  Valid values include `all`, `items`, `experience`, and `none`.  All loot table types can use this setting, other than LOOT_TABLE which doesn't use it at all.  If left blank, `overwrite-existing` will default to `none.  The top level `conditions` setting determines when the loot file will be executed.
 
 Let's continue with the example.  In its current state, it isn't very useful and will drop an emerald for every mob that dies.  We can fix that by adding a condition to make it only drop emeralds for villagers.
 ```yml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: items
 conditions:
   - 'entity-type:villager'
 pools:

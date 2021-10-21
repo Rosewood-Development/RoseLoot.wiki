@@ -5,7 +5,7 @@ RoseLoot currently has three different ways of getting numerical input from a lo
 As simple as it gets, a constant number.  This value may or may not allow negative numbers or decimals, the value should specify what the valid numbers are.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: items
 conditions:
   - 'entity-type:villager'
 pools:
@@ -25,7 +25,7 @@ pools:
 If you want to pick a random number between a range with a uniform distribution, this is the number provider for you.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: items
 conditions:
   - 'entity-type:villager'
 pools:
@@ -47,7 +47,7 @@ pools:
 If you want to pick a random number but want it more weighted towards the center, this should help do what you want.  The value of `n` determines how many trials to run, and the value of `p` is the probability of a trial passing.  `p` should be a number between 0 and 1, 1 being a 100% chance of passing.  The example below will run 10 trials each with a 50% chance of passing.  The average will be the same value as the example in the uniform distribution (5) but will be more weighted towards the average.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: items
 conditions:
   - 'entity-type:villager'
 pools:

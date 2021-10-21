@@ -5,7 +5,7 @@
 Let's go over how to use all the different options that loot pools and entries offer.  The following is a loot table with all the available pool and entry settings; please note that every single one of them is optional.  
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: items
 conditions:
   - 'entity-type:villager'
 pools:

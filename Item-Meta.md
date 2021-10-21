@@ -42,7 +42,7 @@ These values will apply to every item that can be dropped.  All values are optio
 An item can have random enchantments applied.  The following is an example.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:villager'
 pools:
@@ -67,7 +67,7 @@ The `level` value is the enchantment table equivalent of the enchantments that w
 This differs from the above section as this only applies a single enchantment with a randomly chosen level.  If you set `random-enchantments: []` it will pick from every applicable enchantment for the item.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:villager'
 pools:
@@ -91,7 +91,7 @@ pools:
 If you don't want random enchantments, you can specify the exact enchantments you want instead.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:villager'
 pools:
@@ -115,7 +115,7 @@ You can find a list of all enchantments [here](https://www.digminecraft.com/list
 If you want to increase the number of a specific item that can drop when using an enchantment such as looting, you can do that with this section.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:villager'
 pools:
@@ -140,7 +140,7 @@ pools:
 If you want to make the dropped items do some crazy stuff, you can add attribute modifiers to them.  This is a fairly complex feature, so just be warned.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:villager'
 pools:
@@ -173,7 +173,7 @@ As you can see, you are able to add multiple attribute modifiers.  To add more, 
 Applicable to `axolotl_bucket` items.  `variant` allows changing what color of axolotl will spawn from the bucket.  Valid values can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Axolotl.Variant.html).  `copy-looted` can be `true` or `false`, if it's `true` and the loot table type is `ENTITY` and the killed entity was an axolotl, the axolotl type will be copied into the bucket. 
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:axolotl'
 pools:
@@ -193,7 +193,7 @@ pools:
 Applicable to all `banner` items.  You may specify a list of patterns and provide the `color` and `pattern` (type) for each pattern.  Valid colors can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) and valid pattern types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html).
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:
@@ -220,7 +220,7 @@ Applicable to `writable_book` items.  You may specify the book `title`, `author`
 `title` and `author` are both text values that do not support color codes, `pages` is a text list that supports color codes, and `generation` values can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/meta/BookMeta.Generation.html).
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:
@@ -249,7 +249,7 @@ Applicable to `firework_star` items.  This is not for the actual firework items,
 `flicker` can be `true` or `false` and determines if the firework will flicker.  `trail` can be `true` or `false` and determines if the firework particles will leave a trail behind them.  `type` determines the shape of the firework; valid types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html).  `colors` is a list of colors that the particles will be, and it can contain color names or hex codes.  `fade-colors` functions the same as `colors`, except it will be the color the particles fade to over their lifetime.  A list of valid firework color names can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Color.html).
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:
@@ -276,7 +276,7 @@ pools:
 Applicable to `firework_rocket` items.  Determines what power and effects a firework rocket will have.  The `power` value will determine how far up the firework flies; the normal craftable range is between 1 and 3, but higher values can be used.  The `firework-effects` section functions identically to how it does in [Firework Effect Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#firework-effect-meta), but is provided as a list.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:
@@ -306,7 +306,7 @@ pools:
 Applicable to `knowledge_book` items.  Allows you to configure what recipes a knowledge book will unlock when used.  You may provide a `recipes` list using the [internal recipe IDs](https://mcreator.net/wiki/list-vanilla-recipe-registry-names), or you may leave the value off entirely.  If no `recipes` list is provided, the knowledge book will unlock all recipes. 
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:
@@ -328,7 +328,7 @@ pools:
 Applicable to leather armor items (`leather_helmet`, `leather_chestplate`, `leather_leggings`, `leather_boots`).  Allows the ability to `color` the armor using hex codes.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:
@@ -355,7 +355,7 @@ Applicable to `potion`, `splash_potion`, and `lingering_potion` items.  This is 
 `ambient` can be `true` or `false`; if `true`, the particles given off by this effect will be transparent.  `particles` can be `true` or `false`; if `false`, no particles be will given off by this effect.  `icon` can be `true` or `false`; if `true`, an icon for the effect will appear in the corner of the player's screen.  `overwrite` can be `true` or `false`; if `true`, it will overwrite any existing effects of the same type on the player when applied.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:
@@ -396,7 +396,7 @@ Applicable to `player_head` items.  Only one value out of all of the ones listed
 `texture` is the Base64 texture string for the head to use; you can find an example value [here](https://minecraft-heads.com/custom-heads/miscellaneous/43868-rose#UUID-Value).  `owner` can be a player UUID or name.  `hdb-id` uses a head ID and will only work when the plugin [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/) is installed.  There are two additional values of `copy-looted` and `copy-looter`, both of which accept either `true` or `false` values; if `true`, they will copy the player's head for the looted entity (if a player) and looter (if a player) respectively.  `copy-looted` only works for loot tables with a type of `ENTITY`.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:
@@ -415,7 +415,7 @@ pools:
 Applicable to `suspicious_stew` items.  This functions almost identically to the additional effects in the [Potion Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#potion-meta).  If `pick-random-effect` is optionally set to `true`, it will pick a single random effect from the `custom-effects` list.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:
@@ -443,7 +443,7 @@ pools:
 Applicable to `tropical_fish_bucket` items.  `body-color` allows changing the body color of the fish; valid values can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html).  `pattern-color` allows changing the color of the pattern of the fish; the same values are allowed as `body-color`.  `pattern` determines the pattern on the fish; valid values can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/TropicalFish.Pattern.html).  The value of `copy-looted` can be `true` or `false`; if true and the loot table type is `ENTITY` and the looted entity is a tropical fish, the properties of the fish will be copied into the bucket.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:
@@ -464,7 +464,7 @@ pools:
 Applicable to `bundle` items.  As of 1.17, bundles now exist in the game and can be filled with pretty much anything, even other bundles.  You can use a list of valid loot items as the `contents` of the bundle.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:
@@ -494,7 +494,7 @@ pools:
 Applicable to `map` items.  `destination` determines what feature the map will navigate towards; valid values can be found . [here](https://minecraft.fandom.com/wiki/Commands/locate#Arguments) `scale` allows the zoom of the map to be changed; valid values can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/map/MapView.Scale.html).  `search-radius` determines how many chunks away from the loot generation location to check for a structure with the same type as the `destination`, must be whole number greater than or equal to 0.  `skip-known-structures` determines if additional chunks can be generated to locate the desired destination type and can be `true` or `false`.
 ```yaml
 type: ENTITY
-overwrite-existing: false
+overwrite-existing: none
 conditions:
   - 'entity-type:pig'
 pools:

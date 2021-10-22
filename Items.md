@@ -22,6 +22,50 @@ pools:
 ```
 Items have so many settings that they are going to be put onto a separate page which can be found [here](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta).
 
+## Item Tags
+It is possible to drop a random item from a specific tag group.  A list of possible tags can be found [here](https://minecraft.fandom.com/wiki/Tag#List_of_tags).
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: tag
+            tag: creeper_music_disc_drops
+            amount: 1
+```
+Tags use the same parameters as [Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#items).
+
+## Entity Equipment
+If an entity is capable of holding equipment or has an inventory, you can use this to drop those items.  All armor chance parameters are optional and will default to their normal drop chances if not provided.  `drop-inventory` will default to false if not provided.
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:skeleton'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: entity_equipment
+            helmet-drop-chance: 0.15
+            chestplate-drop-chance: 0.07
+            leggings-drop-chance: 0.1
+            boots-drop-chance: 0.12
+            drop-inventory: false
+```
+
 ## Experience
 Just as it says in the name, this will allow you to drop experience.  You can optionally drop bonus experience based on how much equipment the mob that was killed has.  To do this, create an `equipment-bonus` section with a numerical value of how much experience to add per piece of equipment.
 ```yaml

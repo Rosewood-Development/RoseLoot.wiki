@@ -61,7 +61,7 @@ Similar to the `bonus-rolls` setting, the `quality` setting will change the `wei
 I know that was a lot of information to take in at once and it might sound a bit cryptic.  If you need more explanation on something feel free to [join our Discord server](https://discord.gg/MgUsTBK) and ask for additional help.  We will be glad to answer any questions you have. 
 
 ## Child Entries
-Entries are capable of containing child entries which can be executed using different strategies.  See below for an example that recreates the vanilla loot table for coal ore.
+Entries are capable of containing child entries which can be executed using different strategies.  See below for an example that recreates the vanilla loot table for coal ore:
 ```yaml
 type: BLOCK
 overwrite-existing: items

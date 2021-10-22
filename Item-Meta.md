@@ -150,6 +150,34 @@ Requires no extra parameters.  This is the formula used for vanilla ore drops.  
 
 </details>
 
+#### Amount Modifiers
+It is possible to alter the amount of items to drop based on a list of conditions.  `conditions` is the list of conditions which function identically to how other condition fields work.  `value` determines the amount of the modifier.  `add` determines how the `value` should be applied to the original amount; if `true` the `value` will be added to the amount, and if `false` the amount will be set to the `value`.  Below is the vanilla loot table for cocoa beans as an example:
+```yaml
+type: BLOCK
+overwrite-existing: items
+conditions:
+  - 'block-type:cocoa'
+pools:
+  0:
+    conditions: []
+    rolls: 1
+    bonus-rolls: 0
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: item
+            item: cocoa_beans
+            amount: 1
+            amount-modifiers:
+              0:
+                conditions:
+                  - 'block-data:age=2'
+                value: 3
+                add: false
+```
+
 #### Attribute Modifiers
 If you want to make the dropped items do some crazy stuff, you can add attribute modifiers to them.  This is a fairly complex feature, so just be warned.
 ```yaml

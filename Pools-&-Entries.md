@@ -59,3 +59,39 @@ To determine which entries to pull from, each entry may contain a `weight` value
 Similar to the `bonus-rolls` setting, the `quality` setting will change the `weight` of an entry based on the player's current luck value.  This setting is mostly used for fishing with the Luck of the Sea enchantment, but can also be used in other cases.  The weight will be offset by the following formula: `weight = weight + round(quality * luck)`.
 
 I know that was a lot of information to take in at once and it might sound a bit cryptic.  If you need more explanation on something feel free to [join our Discord server](https://discord.gg/MgUsTBK) and ask for additional help.  We will be glad to answer any questions you have. 
+
+## Child Entries
+Entries are capable of containing child entries which can be executed using different strategies.  See below for an example that recreates the vanilla loot table for coal ore.
+```yaml
+type: BLOCK
+overwrite-existing: items
+conditions:
+  - 'block-type:coal_ore'
+pools:
+  0:
+    conditions: []
+    rolls: 1
+    bonus-rolls: 0
+    entries:
+      0:
+        conditions: []
+        children-strategy: first_passing
+        children:
+          0:
+            conditions:
+              - 'enchantment:silk_touch,1'
+            items:
+              0:
+                type: item
+                item: coal_ore
+          1:
+            conditions: []
+            items:
+              0:
+                type: item
+                item: coal
+                enchantment-bonus:
+                  formula: ore_drops
+                  enchantment: fortune
+```
+Possible strategies include `normal`, `first_passing`, and `sequential`.  `normal` will execute all the children the same way that entries are normally handled.  `first_passing` will keep trying to execute each child entry until one of them passes all conditions, and then it stops.  `sequential` is the opposite of `first_passing`, it will continue executing each child entry until one of them does not pass, and then will stop.

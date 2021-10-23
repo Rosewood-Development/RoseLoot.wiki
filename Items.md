@@ -63,6 +63,8 @@ pools:
             chestplate-drop-chance: 0.07
             leggings-drop-chance: 0.1
             boots-drop-chance: 0.12
+            main-hand-drop-chance: 0.16
+            off-hand-drop-chance: 0.11
             drop-inventory: false
 ```
 

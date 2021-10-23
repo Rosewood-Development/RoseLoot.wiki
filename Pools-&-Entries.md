@@ -45,8 +45,9 @@ pools:
           0:
             type: item
             item: bone
-            min: 1
-            max: 3
+            amount:
+              min: 1
+              max: 3
 ```
 A loot table may contain any number of pools.  Each pool will be executed as long as the conditions at the top of the loot table are met along with the pool conditions.  This example contains two pools: one pool that runs when a villager is killed by a player, and another that runs when a villager is killed by something other than a player.
 

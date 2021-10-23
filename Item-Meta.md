@@ -134,7 +134,7 @@ pools:
               enchantment: looting
               bonus-per-level: 1
 ```
-`enchantment` is which enchantment type that will increase the drop chance.  You can find a list of all enchantments [here](https://www.digminecraft.com/lists/enchantment_list_pc.php).  `formula` determines which formula to use for calculating the item bonus.  Valid formula values are `uniform`, `binomial`, and `ore_drops`.  Information on each formula type and their individual options can be found below:
+`enchantment` is which enchantment type will increase the drop chance.  You can find a list of all enchantments [here](https://www.digminecraft.com/lists/enchantment_list_pc.php).  `formula` determines which formula to use for calculating the item bonus.  Valid formula values are `uniform`, `binomial`, and `ore_drops`.  Information on each formula type and their individual options can be found below:
 
 <details>
   <summary>Enchantment Bonus Formulas</summary>

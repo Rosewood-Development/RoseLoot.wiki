@@ -533,7 +533,7 @@ pools:
 ```
 
 ## Exploration Map Meta
-Applicable to `map` items.  `destination` determines what feature the map will navigate towards; valid values can be found . [here](https://minecraft.fandom.com/wiki/Commands/locate#Arguments) `scale` allows the zoom of the map to be changed; valid values can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/map/MapView.Scale.html).  `search-radius` determines how many chunks away from the loot generation location to check for a structure with the same type as the `destination`, must be whole number greater than or equal to 0.  `skip-known-structures` determines if additional chunks can be generated to locate the desired destination type and can be `true` or `false`.
+Applicable to `map` items.  `destination` determines what feature the map will navigate towards; valid values can be found [here](https://minecraft.fandom.com/wiki/Commands/locate#Arguments).  `scale` allows the zoom of the map to be changed; valid values can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/map/MapView.Scale.html).  `search-radius` determines how many chunks away from the loot generation location to check for a structure with the same type as the `destination`; must be whole number greater than or equal to 0.  `skip-known-structures` determines if additional chunks can be generated to locate the desired destination type and can be `true` or `false`.
 ```yaml
 type: ENTITY
 overwrite-existing: none

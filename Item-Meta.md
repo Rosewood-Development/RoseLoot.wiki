@@ -538,17 +538,20 @@ Applicable to `map` items.  `destination` determines what feature the map will n
 type: ENTITY
 overwrite-existing: none
 conditions:
-  - 'entity-type:pig'
+  - 'entity-type:villager'
 pools:
   0:
+    conditions: []
     entries:
       0:
+        conditions: []
         items:
           0:
             type: item
-            item: tropical_fish_bucket
+            item: map
+            destination: pillager_outpost
+            search-radius: 100
+            skip-known-structures: false
+            scale: farthest
             amount: 1
-            body-color: white
-            pattern: stripey
-            pattern-color: orange
 ```

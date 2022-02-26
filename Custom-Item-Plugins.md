@@ -5,6 +5,8 @@ The following custom item plugins are currently supported:
 * [EcoItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#ecoitems)
 * [MMOItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#mmoitems)
 * [CustomItems/ItemBridge](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customitemsitembridge)
+* [ExecutableItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableitems)
+
 
 ## EcoItems
 The `item` field supports any item ID that EcoItems normally would.  The general format for items created by EcoItems is `ecoitems:item_id`. 
@@ -71,5 +73,27 @@ pools:
             type: custom_item
             plugin: itembridge
             item: 'cui:emeraldHoe'
+            amount: 1
+```
+
+## ExecutableItems
+Simply use the item ID as defined in the ExecutableItems configs.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: executableitems
+            item: 'world_teleporter'
             amount: 1
 ```

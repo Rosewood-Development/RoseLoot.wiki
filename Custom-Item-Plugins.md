@@ -7,6 +7,7 @@ The following custom item plugins are currently supported:
 * [CustomItems/ItemBridge](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customitemsitembridge)
 * [ExecutableItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableitems)
 * [ItemsAdder](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsadder)
+* [ItemsXL](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsxl)
 
 ## EcoItems
 The `item` field supports any item ID that EcoItems normally would.  The general format for items created by EcoItems is `ecoitems:item_id`. 
@@ -117,5 +118,27 @@ pools:
             type: custom_item
             plugin: itemsadder
             item: 'ruby_ore'
+            amount: 1
+```
+
+## ItemsXL
+The item ID will be the .yml file name of the item.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: itemsxl
+            item: 'your_item'
             amount: 1
 ```

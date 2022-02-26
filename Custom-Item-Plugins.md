@@ -1,18 +1,18 @@
 ## Introduction
 Are you using a custom items plugin and want to drop some custom items?  If so, this is the place for you.  Custom items support the same parameters as [Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#items).  You can find examples of how to drop items from these plugins below.
 
-The following custom item plugins are currently supported:
-* [EcoItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#ecoitems)
-* [MMOItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#mmoitems)
-* [CustomItems/ItemBridge](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customitemsitembridge)
-* [ExecutableItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableitems)
-* [ItemsAdder](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsadder)
-* [ItemsXL](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsxl)
-* [Oraxen](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#oraxen)
-* [Knokko's CustomItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#knokkoscustomitems)
+The following custom item plugins are currently supported (Click the name to jump to the wiki section):
+* [CustomItems/ItemBridge](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customitemsitembridge) ([Link](https://www.spigotmc.org/resources/77578/)/[Link](https://www.spigotmc.org/resources/77080/))
+* [ItemsXL](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsxl) ([Link](https://www.spigotmc.org/resources/14472/))
+* [ItemsAdder](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsadder) ([Link](https://www.spigotmc.org/resources/73355/))
+* [MMOItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#mmoitems) ([Link](https://www.spigotmc.org/resources/39267/))
+* [Knokko's CustomItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#knokkos-customitems) ([Link](https://www.spigotmc.org/resources/88182/))
+* [Oraxen](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#oraxen) ([Link](https://www.spigotmc.org/resources/72448/))
+* [ExecutableItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableitems) ([Link](https://www.spigotmc.org/resources/63848/))
+* [EcoItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#ecoitems) ([Link](https://www.spigotmc.org/resources/94601/))
 
-## EcoItems
-The `item` field supports any item ID that EcoItems normally would.  The general format for items created by EcoItems is `ecoitems:item_id`. 
+## CustomItems/ItemBridge
+If you wish to drop items from the CustomItems plugin, you must also have [ItemBridge](https://polymart.org/resource/item-bridge.4) installed.  To drop an item from CustomItems, prefix the item ID with `cui:`.
 
 ```yaml
 type: ENTITY
@@ -28,8 +28,52 @@ pools:
         items:
           0:
             type: custom_item
-            plugin: ecoitems
-            item: 'ecoitems:enchanted_ender_eye'
+            plugin: itembridge
+            item: 'cui:emeraldHoe'
+            amount: 1
+```
+
+## ItemsXL
+The item ID will be the .yml file name of the item.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: itemsxl
+            item: 'your_item'
+            amount: 1
+```
+
+## ItemsAdder
+Simply use the item ID as defined in the ItemsAdder configs.  Some item IDs may require a prefix if they are added by an expansion.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: itemsadder
+            item: 'ruby_ore'
             amount: 1
 ```
 
@@ -57,8 +101,8 @@ pools:
             amount: 1
 ```
 
-## CustomItems/ItemBridge
-If you wish to drop items from the CustomItems plugin, you must also have [ItemBridge](https://polymart.org/resource/item-bridge.4) installed.  To drop an item from CustomItems, prefix the item ID with `cui:`.
+## Knokko's CustomItems
+The item ID will be the name of the item you defined in the editor.
 
 ```yaml
 type: ENTITY
@@ -74,73 +118,7 @@ pools:
         items:
           0:
             type: custom_item
-            plugin: itembridge
-            item: 'cui:emeraldHoe'
-            amount: 1
-```
-
-## ExecutableItems
-Simply use the item ID as defined in the ExecutableItems configs.
-
-```yaml
-type: ENTITY
-overwrite-existing: items
-conditions:
-  - 'entity-type:villager'
-pools:
-  0:
-    conditions: []
-    entries:
-      0:
-        conditions: []
-        items:
-          0:
-            type: custom_item
-            plugin: executableitems
-            item: 'world_teleporter'
-            amount: 1
-```
-
-## ItemsAdder
-Simply use the item ID as defined in the ItemsAdder configs.  Some item IDs may require a prefix if they are added by an expansion.
-
-```yaml
-type: ENTITY
-overwrite-existing: items
-conditions:
-  - 'entity-type:villager'
-pools:
-  0:
-    conditions: []
-    entries:
-      0:
-        conditions: []
-        items:
-          0:
-            type: custom_item
-            plugin: itemsadder
-            item: 'ruby_ore'
-            amount: 1
-```
-
-## ItemsXL
-The item ID will be the .yml file name of the item.
-
-```yaml
-type: ENTITY
-overwrite-existing: items
-conditions:
-  - 'entity-type:villager'
-pools:
-  0:
-    conditions: []
-    entries:
-      0:
-        conditions: []
-        items:
-          0:
-            type: custom_item
-            plugin: itemsxl
+            plugin: knokkocustomitems
             item: 'your_item'
             amount: 1
 ```
@@ -167,8 +145,8 @@ pools:
             amount: 1
 ```
 
-## Knokko's CustomItems
-The item ID will be the name of the item you defined in the editor.
+## ExecutableItems
+Simply use the item ID as defined in the ExecutableItems configs.
 
 ```yaml
 type: ENTITY
@@ -184,7 +162,29 @@ pools:
         items:
           0:
             type: custom_item
-            plugin: knokkocustomitems
-            item: 'your_item'
+            plugin: executableitems
+            item: 'world_teleporter'
+            amount: 1
+```
+
+## EcoItems
+The `item` field supports any item ID that EcoItems normally would.  The general format for items created by EcoItems is `ecoitems:item_id`. 
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: ecoitems
+            item: 'ecoitems:enchanted_ender_eye'
             amount: 1
 ```

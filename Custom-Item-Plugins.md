@@ -8,6 +8,7 @@ The following custom item plugins are currently supported:
 * [ExecutableItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableitems)
 * [ItemsAdder](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsadder)
 * [ItemsXL](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsxl)
+* [Oraxen](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#oraxen)
 
 ## EcoItems
 The `item` field supports any item ID that EcoItems normally would.  The general format for items created by EcoItems is `ecoitems:item_id`. 
@@ -140,5 +141,27 @@ pools:
             type: custom_item
             plugin: itemsxl
             item: 'your_item'
+            amount: 1
+```
+
+## Oraxen
+The item ID will be the name of the item in the .yml file.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: oraxen
+            item: 'bedrock_pickaxe'
             amount: 1
 ```

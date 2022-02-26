@@ -1,5 +1,5 @@
 ## Introduction
-Are you using a custom items plugin and want to drop some custom items?  If so, this is the place for you.  Custom items support the same parameters as [Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#items).  You can find examples of how to drop items from these plugins below.
+Are you using a custom items plugin and want to drop some custom items?  If so, this is the place for you.  Custom items support the same parameters as [Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#items).  If you would like direct support for another custom items plugin, please request it in our Discord server.  You can find examples of how to drop items from these plugins below.
 
 The following custom item plugins are currently supported (Click the name to jump to the wiki section):
 * [CustomItems/ItemBridge](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customitemsitembridge) ([Link](https://www.spigotmc.org/resources/77578/)/[Link](https://www.spigotmc.org/resources/77080/))

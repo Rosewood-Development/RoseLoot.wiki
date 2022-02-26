@@ -12,7 +12,7 @@ The following custom item plugins are currently supported (Click the name to jum
 * [EcoItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#ecoitems) ([Link](https://www.spigotmc.org/resources/94601/))
 
 ## CustomItems/ItemBridge
-If you wish to drop items from the CustomItems plugin, you must also have [ItemBridge](https://polymart.org/resource/item-bridge.4) installed.  To drop an item from CustomItems, prefix the item ID with `cui:`.
+If you wish to drop items from the CustomItems plugin, you must also have [ItemBridge](https://www.spigotmc.org/resources/77080/) installed.  To drop an item from CustomItems, prefix the item ID with `cui:`.
 
 ```yaml
 type: ENTITY

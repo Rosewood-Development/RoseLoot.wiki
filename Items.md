@@ -22,6 +22,9 @@ pools:
 ```
 Items have so many settings that they are going to be put onto a separate page which can be found [here](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta).
 
+## Custom Items
+Support for dropping items from custom item plugins can be found [here](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins).
+
 ## Item Tags
 It is possible to drop a random item from a specific tag group.  A list of possible tags can be found [here](https://minecraft.fandom.com/wiki/Tag#List_of_tags).
 ```yaml

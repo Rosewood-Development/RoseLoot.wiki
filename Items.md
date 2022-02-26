@@ -41,7 +41,7 @@ pools:
             tag: creeper_music_disc_drops
             amount: 1
 ```
-Tags use the same parameters as [Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#items).
+Tags support the same parameters as [Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#items).
 
 ## Entity Equipment
 If an entity is capable of holding equipment or has an inventory, you can use this to drop those items.  All armor chance parameters are optional and will default to their normal drop chances if not provided.  `drop-inventory` will default to false if not provided.

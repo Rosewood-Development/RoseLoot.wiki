@@ -5,6 +5,7 @@ The following custom item plugins are currently supported (Click the name to jum
 * [CustomItems/ItemBridge](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customitemsitembridge) ([Link](https://www.spigotmc.org/resources/77578/)/[Link](https://www.spigotmc.org/resources/77080/))
 * [ItemEdit](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemedit) ([Link](https://www.spigotmc.org/resources/40993/))
 * [ItemsXL](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsxl) ([Link](https://www.spigotmc.org/resources/14472/))
+* [UberItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#uberitems) ([Link](https://spigotmc.org/resources/64923/))
 * [ItemsAdder](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsadder) ([Link](https://www.spigotmc.org/resources/73355/))
 * [MMOItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#mmoitems) ([Link](https://www.spigotmc.org/resources/39267/))
 * [Knokko's CustomItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#knokkos-customitems) ([Link](https://www.spigotmc.org/resources/88182/))
@@ -74,6 +75,28 @@ pools:
           0:
             type: custom_item
             plugin: itemsxl
+            item: 'your_item'
+            amount: 1
+```
+
+## UberItems
+The item ID will be the ID as defined in UberItems.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: uberitems
             item: 'your_item'
             amount: 1
 ```

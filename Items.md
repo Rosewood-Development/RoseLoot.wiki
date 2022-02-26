@@ -178,7 +178,7 @@ pools:
 ```
 
 ## Economy
-Want to reward players with money for killing mobs or mining blocks?  Supported economy types are currently `vault` and `playerpoints`.
+Want to reward players with money for killing mobs or mining blocks?  Supported economy types are currently `vault`, `playerpoints`, and `tokenmanager`.
 ```yaml
 type: ENTITY
 overwrite-existing: none

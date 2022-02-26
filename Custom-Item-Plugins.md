@@ -80,7 +80,7 @@ pools:
 ```
 
 ## UberItems
-The item ID will be the ID as defined in UberItems.
+The item ID will be the ID of the UberItem or UberMaterial as defined in the plugin or addon.
 
 ```yaml
 type: ENTITY

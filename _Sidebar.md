@@ -7,5 +7,6 @@
 * **[Conditions](https://github.com/Rosewood-Development/RoseLoot/wiki/Conditions)**
 * **[Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items)**
   * **[Item Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta)**
+  * **[Custom Item Plugins](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins)**
 ## Support
 **[Join our Discord Server!](https://discord.gg/MgUsTBK)**

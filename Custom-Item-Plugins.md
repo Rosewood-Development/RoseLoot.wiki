@@ -4,6 +4,7 @@ Are you using a custom items plugin and want to drop some custom items?  If so, 
 The following custom item plugins are currently supported:
 * [EcoItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#ecoitems)
 * [MMOItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#mmoitems)
+* [CustomItems/ItemBridge](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customitemsitembridge)
 
 ## EcoItems
 The `item` field supports any item ID that EcoItems normally would.  The general format for items created by EcoItems is `ecoitems:item_id`. 
@@ -48,5 +49,27 @@ pools:
             type: custom_item
             plugin: mmoitems
             item: 'BOW:MARKING_BOW'
+            amount: 1
+```
+
+## CustomItems/ItemBridge
+If you wish to drop items from the CustomItems plugin, you must also have [ItemBridge](https://polymart.org/resource/item-bridge.4) installed.  To drop an item from CustomItems, prefix the item ID with `cui:`.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: itembridge
+            item: 'cui:emeraldHoe'
             amount: 1
 ```

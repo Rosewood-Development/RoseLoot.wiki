@@ -3,6 +3,7 @@ Are you using a custom items plugin and want to drop some custom items?  If so, 
 
 The following custom item plugins are currently supported (Click the name to jump to the wiki section):
 * [CustomItems/ItemBridge](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customitemsitembridge) ([Link](https://www.spigotmc.org/resources/77578/)/[Link](https://www.spigotmc.org/resources/77080/))
+* [ItemEdit](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemedit) ([Link](https://www.spigotmc.org/resources/40993/))
 * [ItemsXL](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsxl) ([Link](https://www.spigotmc.org/resources/14472/))
 * [ItemsAdder](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsadder) ([Link](https://www.spigotmc.org/resources/73355/))
 * [MMOItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#mmoitems) ([Link](https://www.spigotmc.org/resources/39267/))
@@ -30,6 +31,28 @@ pools:
             type: custom_item
             plugin: itembridge
             item: 'cui:emeraldHoe'
+            amount: 1
+```
+
+## ItemEdit
+Use the item ID that is saved in server storage.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: itemedit
+            item: 'youritem'
             amount: 1
 ```
 

@@ -178,7 +178,7 @@ pools:
 ```
 
 ## Economy
-Want to reward players with money for killing mobs or mining blocks?  Supported economy types are currently `vault`, `playerpoints`, and `tokenmanager`.  If you would like direct support for another economy plugin, please request it in our Discord server.
+Want to reward players with money for killing mobs or mining blocks?  Supported economy types are currently `vault`, `treasury`, `playerpoints`, and `tokenmanager`.  If you would like direct support for another economy plugin, please request it in our Discord server.
 ```yaml
 type: ENTITY
 overwrite-existing: none

@@ -10,9 +10,9 @@ There are currently 6 different loot table types which can be found in the table
 | `FISHING` | Used to edit items that can be acquired through fishing. |
 | `CONTAINER` | Used to edit the items that generate from chests generated throughout the world. |
 | `PIGLIN_BARTER` | Used to edit the items that piglins can trade gold for. |
-| `ENTITY_DROP_ITEM` | Used to edit items that entities drop, such as chickens laying eggs. Not to be confused with `ENTITY`.  Runs once per each item dropped. |
+| `ENTITY_DROP_ITEM` | Used to edit items that entities drop, such as chickens laying eggs or sheep being sheared.  Not to be confused with `ENTITY`.  Runs once per each item dropped. |
 | `ADVANCEMENT` | Used to give loot when a player completes an advancement. |
-| `LOOT_TABLE` | An advanced type that allows putting loot tables inside of other loot tables. |
+| `LOOT_TABLE` | An advanced type that allows putting loot tables inside of other loot tables.  Also useful for use with the `/loot generate` command. |
 
 ## Basic Configuration
 The following sections will be about how to configure your very own loot table.  If you would rather learn by practical example, you can find some located in the `/plugins/RoseLoot/loottables/examples` directory.
@@ -36,7 +36,7 @@ As you can see, this loot table is extremely bare bones and does not contain any
 
 The first is `type`, which defines which type of loot table the file will use.  The possible values of this setting can be found in the table listed at the top of this page.
 
-The next setting is `overwrite-existing` which determines what type of default loot this table will overwrite.  Valid values include `all`, `items`, `experience`, and `none`.  All loot table types can use this setting, other than LOOT_TABLE which doesn't use it at all.  If left blank, `overwrite-existing` will default to `none.  The top level `conditions` setting determines when the loot file will be executed.
+The next setting is `overwrite-existing` which determines what type of default loot this table will overwrite.  Valid values include `all`, `items`, `experience`, and `none`.  All loot table types can use this setting, other than `LOOT_TABLE` which doesn't use it at all.  If left blank, `overwrite-existing` will default to `none`.  The top level `conditions` setting determines when the loot file will be executed.
 
 Let's continue with the example.  In its current state, it isn't very useful and will drop an emerald for every mob that dies.  We can fix that by adding a condition to make it only drop emeralds for villagers.
 ```yml

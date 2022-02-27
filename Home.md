@@ -19,5 +19,5 @@ There are no hard dependencies to use RoseLoot, though there are a couple that a
 ### Alternative Download & Installation
 The latest available beta plugin jars can be downloaded from [our Discord server](https://discord.gg/MgUsTBK).  To be able to find them, visit the [#beta-opt-in](https://discord.com/channels/518259896400085012/872603570724274207) channel and react to the beta role on the embed.  This will make the [#beta-jars](https://discord.com/channels/518259896400085012/872603330281631754) channel visible so you can download the plugin jar file.
 
-In a more advanced method, you can compile the plugin yourself from the GitHub.
+In a more advanced method, you can compile the plugin yourself from GitHub.
 RoseLoot uses Gradle to compile and build the plugin.  To use this method, run `./gradlew build` in the project's root directory to build the jar.  The plugin jar should be located in `./build/libs` when finished.

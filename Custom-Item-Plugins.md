@@ -12,6 +12,7 @@ The following custom item plugins are currently supported (Click the name to jum
 * [Oraxen](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#oraxen) ([Link](https://www.spigotmc.org/resources/72448/))
 * [ExecutableItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableitems) ([Link](https://www.spigotmc.org/resources/63848/))
 * [EcoItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#ecoitems) ([Link](https://www.spigotmc.org/resources/94601/))
+* [Slimefun](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#slimefun) ([Link](https://github.com/Slimefun/Slimefun4))
 
 ## CustomItems/ItemBridge
 If you wish to drop items from the CustomItems plugin, you must also have [ItemBridge](https://www.spigotmc.org/resources/77080/) installed.  To drop an item from CustomItems, prefix the item ID with `cui:`.
@@ -232,5 +233,27 @@ pools:
             type: custom_item
             plugin: ecoitems
             item: 'ecoitems:enchanted_ender_eye'
+            amount: 1
+```
+
+## Slimefun
+Use the item ID as defined by Slimefun or an addon.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: slimefun
+            item: 'fortune_cookie'
             amount: 1
 ```

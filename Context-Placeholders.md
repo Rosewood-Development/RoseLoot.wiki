@@ -24,6 +24,9 @@ These placeholders will always be available and do not require any special condi
 | %vanilla_loot_table_name% | The vanilla loot table name | The loot type must be a container that is generating for a vanilla loot table |
 | %advancement_name% | The advancement name | The loot type must be an advancement |
 | %explosion_type% | The type of explosion that caused the loot | The loot generation must have been triggered by an explosion |
+| %item_amount% | The number of items that were generated | The loot generated must contain items |
+| %experience_amount% | The amount of experience that was generated | The loot generated must contain the type `experience` |
+| %economy_amount% | The amount of currency that was generated | The loot generated must contain the type `economy` |
 
 ## Example
 ```yaml

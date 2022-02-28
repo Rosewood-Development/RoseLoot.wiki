@@ -94,7 +94,7 @@ pools:
 ```
 
 ## Commands
-You can drop commands for those more exotic actions you want to perform from loot tables.
+You can run commands for those more exotic actions you want to perform from loot tables.
 ```yaml
 type: ENTITY
 overwrite-existing: none
@@ -111,10 +111,7 @@ pools:
             type: command
             value: 'say %player% killed a villager at %x% %y% %z% in %world%!'
 ```
-The valid placeholders for commands are as follows:
-* `%player%` - The name of the player that caused the loot event.  If a player was not involved in the loot event and the command contains `%player%`, it will simply not be run.
-* `%world%` - The world that the loot event happened in.
-* `%x%`, `%y%`, and `%z%` - The x, y, and z coordinates that the loot event occurred at.
+You can find valid placeholders to be used within commands on the [Context Placeholders](https://github.com/Rosewood-Development/RoseLoot/wiki/Context-Placeholders) page.
 
 ## Loot Tables
 Yes, it is possible to run a loot table within another loot table.  If you're interested, the vanilla loot table for fishing uses nested loot tables like this.  You can find the vanilla loot table in RoseLoot's format in the default examples.

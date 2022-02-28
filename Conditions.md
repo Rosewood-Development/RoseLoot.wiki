@@ -39,6 +39,8 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `feature` | Loot must be generated within a specific structure | ALL | [Feature](https://minecraft.fandom.com/wiki/Commands/locate#Arguments), requires 1 or more | `feature:fortress` |
 | `freezing` | Entity must be shivering from being submerged in powdered snow | ENTITY | None | `freezing` |
 | `grown-crop` | The crop must be fully grown | BLOCK | None | `grown-crop` |
+| `has-existing-drops` | The server loot generated must have created at least one item | ANY | None | `has-existing-drops` |
+| `has-saddle` | The looted entity must have a saddle | ANY | None | `has-saddle` |
 | `humidity` | Humidity level of the location must be at least this value or higher. This value ranges from 0 to ~1 (rarely higher), values less than 0.1 will never rain. | ALL | Number, supports decimals | `!humidity:0.1` |
 | `in-fluid` | Loot must be generated within a specific fluid | ALL | `water` or `lava`; requires 1 or more | `in-fluid:water` |
 | `killed-by` | Entity must be killed by a certain entity type, will detect a projectile's shooter | ENTITY | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#Entity_types) prefixed with #, requires 1 or more | `killed-by:skeleton,stray,wither_skeleton` or `killed-by:#skeletons` |

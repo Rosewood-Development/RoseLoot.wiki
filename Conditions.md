@@ -68,7 +68,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 ## Plugin Compatibility Values
 | Plugin | Condition | Description | Types | Values | Example |
 | --- | --- | --- | --- | --- | --- |
-| [MythicMobs](https://www.spigotmc.org/resources/5702/) | `mythicmobs-type` | Allows checking for a MythicMob type | ENTITY | A MythicMob type | `mythicmobs-type:SkeletonKing` |
+| [MythicMobs](https://www.spigotmc.org/resources/5702/) | `mythicmobs-type` | Allows checking for a MythicMob type.  You will need to set `PreventOtherDrops: false` for the MythicMob type to get the RoseLoot drops to appear properly.  You can prevent the drops by setting `overwrite-existing: items` in the loot table. | ENTITY | A MythicMob type | `mythicmobs-type:SkeletonKing` |
 
 ## Entity-Specific Values
 

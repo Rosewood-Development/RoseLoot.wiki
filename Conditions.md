@@ -65,6 +65,11 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `weather` | The type of weather the world must have | ALL | `clear`, `rain`, or `storm`; requires 1 or more | `weather:clear` |
 | `world` | The name of the world the loot must be generated in | ALL | World name, requires 1 or more | `world:world_nether` |
 
+## Plugin Compatibility Values
+| Plugin | Condition | Description | Types | Values | Example |
+| --- | --- | --- | --- | --- | --- |
+| [MythicMobs](https://www.spigotmc.org/resources/5702/) | `mythicmobs-type` | Allows checking for a MythicMob type | ENTITY | A MythicMob type | `mythicmobs-type:SkeletonKing` |
+
 ## Entity-Specific Values
 
 | Entity Type | Condition | Description | Values | Example |

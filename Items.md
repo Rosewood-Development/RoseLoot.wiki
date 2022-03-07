@@ -193,3 +193,44 @@ pools:
             economy: vault
             amount: 12.5
 ```
+
+## Messages
+It is possible to send messages to the player that caused the loot to be generated.  Chat message types include `chat_raw`, `chat`, `hotbar`, `title`, and `subtitle`.  The `title` and `subtitle` types can have 3 optional numerical values (measured in ticks) which all have defaults if not provided.  `fade-in` defaults to 20, `duration` defaults to 60, and `fade-out` defaults to 20.  Examples of all message types can be found below.
+```yaml
+type: LOOT_TABLE
+conditions: []
+pools:
+  0:
+    conditions: []
+    rolls: 1
+    bonus-rolls: 0
+    entries:
+      0:
+        items:
+          0:
+            type: message
+            message-type: chat_raw
+            value: '{"text":"Sample chat_raw message","color":"yellow"}'
+          1:
+            type: message
+            message-type: chat
+            value: '<r:0.5>Sample chat message. Hello %player%!'
+          2:
+            type: message
+            message-type: hotbar
+            value: '<r:0.5>Sample hotbar message'
+          3:
+            type: message
+            message-type: title
+            value: '<r:0.5>Sample title message'
+            fade-in: 20
+            duration: 60
+            fade-out: 20
+          4:
+            type: message
+            message-type: subtitle
+            value: '<r:0.5>Sample subtitle message'
+            fade-in: 20
+            duration: 60
+            fade-out: 20
+```

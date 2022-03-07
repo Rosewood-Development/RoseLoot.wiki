@@ -214,11 +214,11 @@ pools:
           1:
             type: message
             message-type: chat
-            value: '<r:0.5>Sample chat message. Hello %player%!'
+            value: '&eSample chat message. Hello %player%!'
           2:
             type: message
             message-type: hotbar
-            value: '<r:0.5>Sample hotbar message'
+            value: '&c&o&lSample hotbar message'
           3:
             type: message
             message-type: title
@@ -229,7 +229,7 @@ pools:
           4:
             type: message
             message-type: subtitle
-            value: '<r:0.5>Sample subtitle message'
+            value: '<g:#ff00ff:#00ffff>Sample subtitle message'
             fade-in: 20
             duration: 60
             fade-out: 20

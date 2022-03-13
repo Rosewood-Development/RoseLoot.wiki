@@ -234,3 +234,46 @@ pools:
             duration: 60
             fade-out: 20
 ```
+
+## Particles
+Make the loot generation a little special with particles!  All particle types are supported, you can find a list of them [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).  Since particles have so many settings depending on the particle type used, details can be found in a collapsed section below the example provided.
+```yaml
+type: ENTITY
+overwrite-existing: none
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: particle
+            particle: end_rod
+            amount: 20
+            offset-x: 1.0
+            offset-y: 1.0
+            offset-z: 1.0
+            player-only: false
+            long-distance: true
+```
+<details>
+  <summary>Particle Type Values</summary>
+  <br>
+
+| Particle Data Type | Value Name | Valid Values | Description |
+| --- | --- | --- | --- |
+| **All** | `particle` | [Particle](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | The type of particle to display |
+|  | `amount` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | The amount of particles to display |
+|  | `offset-x`, `offset-y`, `offset-z` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | The distance to randomly offset the particles between on each axis |
+|  | `player-only` | `true` or `false` | If the particles should only be displayed to the player who caused the loot generation |
+|  | `long-distance` | `true` or `false` | If the particles should be visible from any distance.  Only applies if `player-only` is `false` |
+| **DustOptions** | `red`, `green`, `blue` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) value between 0-255 | The display color values of the `REDSTONE` particles |
+|  | `size` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | How large the particles should be displayed.  The normal `REDSTONE` particle size is 1 |
+| **DustTransition** | All values from **DustOptions** plus `red-fade`, `green-fade`, and `blue-fade` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | The color values to fade `DUST_COLOR_TRANSITION` particles to |
+| **ItemStack** and **BlockData** | `material` | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) | The item/block to display as the particle texture |
+| **Vibration** | `time` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | How long to display the particles for |
+
+</details>

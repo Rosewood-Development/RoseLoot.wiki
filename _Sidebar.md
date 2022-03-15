@@ -3,7 +3,7 @@
 * **[Installation](https://github.com/Rosewood-Development/RoseLoot/wiki#download--installation)**
   * [Dependencies](https://github.com/Rosewood-Development/RoseLoot/wiki#dependencies)
 * **[Commands & Permissions](https://github.com/Rosewood-Development/RoseLoot/wiki/Commands-&-Permissions)**
-  * [How do I use this?](https://github.com/Rosewood-Development/RoseStacker/wiki/Commands-&-Permissions#how-do-i-use-this)
+  * [How do I use this?](https://github.com/Rosewood-Development/RoseLoot/wiki/Commands-&-Permissions#how-do-i-use-this)
 ## Loot Tables
 * **[Overview](https://github.com/Rosewood-Development/RoseLoot/wiki/Loot-Tables-Overview)**
 * **[Number Providers](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers)**

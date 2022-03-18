@@ -19,8 +19,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `below-block-type` | The block below must be of a certain type | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `below-block-type:grass_block` |
 | `biome` | The biome the loot must be generated in | ALL | [Biome Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html), requires 1 or more | `biome:flower_forest` |
 | `block-data` | Block must have a block data value | BLOCK, CONTAINER | Values can be found in the F3 menu when hovering over a block, requires 1 or more | `block-data:inverted=true` |
-| `block-tag` | Block must have a block tag | BLOCK, CONTAINER | [Tags](https://minecraft.fandom.com/wiki/Tag#List_of_tags), requires 1 or more | `block-tag:leaves` |
-| `block-type` | The required type of block that was broken | BLOCK | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `block-type:coal_ore`
+| `block-type` | The required type of block that was broken | BLOCK | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#List_of_tags), requires 1 or more | `block-type:coal_ore`
 | `burning` | Entity must be on fire | ENTITY | None | `burning` |
 | `can-breed` | Animal must be able to breed when fed preferred food | ENTITY | None | `can-breed` |
 | `can-join-raid` | Entity must be a raider and be able to join in a raid | ENTITY | None | `can-join-raid` |
@@ -52,14 +51,13 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `placeholder` | Parsed placeholder must match given value with given operation | ALL | [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) is supported, [Context Placeholders](https://github.com/Rosewood-Development/RoseLoot/wiki/Context-Placeholders) are also supported.  Operation is required and one of the following: `!=`, `<=`, `>=`, `=`, `<`, `>`, `^` (contains) | `placeholder:%player_biome%^hills` |
 | `potion-effect` | Requires the killer to have a certain potion effect level | ALL | [Potion Effect](https://minecraft.fandom.com/wiki/Effect#Effect_list), first value is required and is the potion effect type, second parameter is optional and is the level of potion effect required | `potion-effect:haste,2` |
 | `required-tool` | The tool type and quality required | ALL | First value is required and one of the following: `shovel`, `pickaxe`, `axe`, `hoe`, `sword`, or `shears`. Second value is optional and one of the following: `wood`, `stone`, `gold`, `iron`, `diamond`, or `netherite` | `required-tool:pickaxe,stone` |
-| `required-tool-type` | The tool type must match | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `required-tool-type:bow,apple,golden_pickaxe` |
+| `required-tool-type` | The tool type must match | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#List_of_tags), requires 1 or more | `required-tool-type:bow,apple,golden_pickaxe` |
 | `sitting` | Animal must be sitting, applies to tamed animals | ENTITY | None | `sitting` |
 | `sleeping` | Entity must be sleeping, mainly applies to players, villagers, and foxes | ENTITY | None | `sleeping` |
 | `spawner-type` | The required type of spawner broken | BLOCK | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html), requires 1 or more | `spawner-type:skeleton` |
 | `spawn-reason` | The required spawn reason of the entity | ENTITY | [Spawn Reason](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html), requires 1 or more | `spawn-reason:spawner` |
 | `tamed` | The entity must be tamed by a player | ENTITY | None | `tamed` |
 | `temperature` | Temperature level of the location must be at least this value or higher. You can find info on temperatures [here](https://minecraft.fandom.com/wiki/Biome#Temperature). | ALL | Number, supports decimals | `temperature:0.15` |
-| `tool-tag` | Tool used must have an item tag | ALL | [Tags](https://minecraft.fandom.com/wiki/Tag#Items), requires 1 or more | `tool-tag:cluster_max_harvestables` |
 | `trading` | Merchant must be in the middle of trading with a player | ENTITY | None | `trading` |
 | `vanilla-loot-table` | The vanilla loot table to add loot to | CONTAINER | [Loot Table](https://mcreator.net/wiki/minecraft-vanilla-loot-tables-list#wiki-index-1), requires 1 or more | `vanilla-loot-table:chests/simple_dungeon` |
 | `weather` | The type of weather the world must have | ALL | `clear`, `rain`, or `storm`; requires 1 or more | `weather:clear` |

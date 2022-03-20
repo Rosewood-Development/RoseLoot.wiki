@@ -268,6 +268,7 @@ pools:
 | **All** | `particle` | [Particle](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | The type of particle to display |
 |  | `amount` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | The amount of particles to display |
 |  | `offset-x`, `offset-y`, `offset-z` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | The distance to randomly offset the particles between on each axis |
+|  | `extra` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | An extra value normally used for particle random movement, does not work for all particle types |
 |  | `player-only` | `true` or `false` | If the particles should only be displayed to the player who caused the loot generation |
 |  | `long-distance` | `true` or `false` | If the particles should be visible from any distance.  Only applies if `player-only` is `false` |
 | **DustOptions** | `red`, `green`, `blue` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) value between 0-255 | The display color values of the `REDSTONE` particles |

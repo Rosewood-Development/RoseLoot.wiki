@@ -63,7 +63,21 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `weather` | The type of weather the world must have | ALL | `clear`, `rain`, or `storm`; requires 1 or more | `weather:clear` |
 | `world` | The name of the world the loot must be generated in | ALL | World name, requires 1 or more | `world:world_nether` |
 
-## Plugin Compatibility Values
+## Custom Items Plugin Compatibility
+
+| Plugin | Condition | Example |
+| --- | --- | --- |
+| [CustomItems](https://www.spigotmc.org/resources/77578/)/[ItemBridge](https://www.spigotmc.org/resources/77080/) | `itembridge-type` | `itembridge-type:cui:emeraldHoe` |
+| [ItemsXL](https://www.spigotmc.org/resources/14472/) | `itemsxl-type` | `itemsxl-type:your_item` |
+| [ItemsAdder](https://www.spigotmc.org/resources/73355/) | `itemsadder-type` | `itemsadder-type:ruby_ore` |
+| [MMOItems](https://www.spigotmc.org/resources/39267/) | `mmoitems-type` | `mmoitems-type:BOW:MARKING_BOW` |
+| [Knokko's CustomItems](https://www.spigotmc.org/resources/88182/) | `knokkocustomitems-type` | `knokkocustomitems-type:your_item` |
+| [Oraxen](https://www.spigotmc.org/resources/72448/) | `oraxen-type` | `oraxen-type:bedrock_pickaxe` |
+| [ExecutableItems](https://www.spigotmc.org/resources/63848/) | `executableitems-type` | `executableitems-type:world_teleporter` |
+| [EcoItems](https://www.spigotmc.org/resources/94601/) | `ecoitems-type` | `ecoitems-type:ecoitems:enchanted_ender_eye` |
+| [SlimeFun](https://github.com/Slimefun/Slimefun4) | `slimefun-type` | `slimefun-type:fortune_cookie` |
+
+## Other Plugin Compatibility Values
 | Plugin | Condition | Description | Types | Values | Example |
 | --- | --- | --- | --- | --- | --- |
 | [MythicMobs](https://www.spigotmc.org/resources/5702/) | `mythicmobs-type` | Allows checking for a MythicMob type.  You will need to set `PreventOtherDrops: false` for the MythicMob type to get the RoseLoot drops to appear properly.  You can prevent the drops by setting `overwrite-existing: items` in the loot table. | ENTITY | A MythicMob type | `mythicmobs-type:SkeletonKing` |

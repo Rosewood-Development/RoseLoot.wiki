@@ -16,6 +16,7 @@ Below you can find links to each type of loot item on this page:
 * [Messages](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#messages)
 * [Particles](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#particles)
 * [Fireworks](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#fireworks)
+* [Potion Effects](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#potion-effects)
 
 ## Items
 This is probably the most common type of item that you will be wanting to drop: actual items!  Making basic items is very simple, but you can do way more than that.  Below is the most simple example of how to drop an item.
@@ -320,4 +321,28 @@ pools:
             fade-colors:
               - 'red'
               - '#00FFFF'
+```
+
+## Potion Effects
+Potion effects can be applied to the looter using the same options as the `custom-effects` section of [Potion Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#potion-meta).
+```yaml
+type: ENTITY
+overwrite-existing: none
+conditions:
+  - 'entity-type:spider,cave_spider'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: potion_effect
+            custom-effects:
+              0:
+                effect: poison
+                duration: 100
+                amplifier: 1
+                ambient: false
+                particles: true
+                icon: true
 ```

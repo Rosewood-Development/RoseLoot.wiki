@@ -278,3 +278,30 @@ pools:
 | **Vibration** | `time` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | How long to display the particles for |
 
 </details>
+
+## Fireworks
+Fireworks can be spawned to show that rare or special loot has been dropped.  This follows the same format as [Firework Effect Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#firework-effect-meta) with a couple extra options.  `power` can be set to a value between -1 and 127, with a negative value making the firework explode instantly.  The firework can be set to not deal damage by setting `deal-damage: false`.
+```yaml
+type: ENTITY
+overwrite-existing: none
+conditions:
+  - 'entity-type:wither'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: firework
+            power: 1
+            deal-damage: false
+            flicker: true
+            trail: true
+            type: large_ball
+            colors:
+              - '#FF00FF'
+              - 'orange'
+            fade-colors:
+              - 'red'
+              - '#00FFFF'
+```

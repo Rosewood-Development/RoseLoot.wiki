@@ -12,7 +12,7 @@ If you need any help with our plugins, including any questions to ask, any bugs 
 &nbsp;
 ## Download & Installation
 ### How to Install
-Coming Soon&trade;.  Please use the alternative download instructions below for now. ~~To install the plugin, [visit our Spigot page](#) and hit the big download button.  This will download a jar file.  Make sure your server is turned off first, and then put that jar file into your server's `/plugins` folder.  After it's in the folder, go ahead and start up your server.  After your server is finished starting up, you should be able to find a RoseLoot folder in the `/plugins/RoseLoot` directory, which contains all of the configuration files and data files for RoseLoot.~~
+To install the plugin from Spigot, [visit our Spigot page](https://www.spigotmc.org/resources/101979/) and hit the big download button to download the jar file, this will require you to have purchased the plugin already.  Make sure your server is turned off first, and then put that jar file into your server's `/plugins` folder.  After it's in the folder, go ahead and start up your server.  After your server is finished starting up, you should be able to find a RoseLoot folder in the `/plugins/RoseLoot` directory, which contains all of the configuration files and data files for RoseLoot.
 ### Dependencies
 There are no hard dependencies to use RoseLoot, though there are a couple of plugins that are supported.  PlaceholderAPI is supported for all locale messages.  HeadDatabase is supported for dropping custom heads, but it is still possible to drop custom heads without HeadDatabase installed.
 

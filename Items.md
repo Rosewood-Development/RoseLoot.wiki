@@ -1,6 +1,22 @@
 ## Introduction
 Items determine what things will drop from the loot tables, though it is not limited to only item drops.  Each type of item has its own special kind of syntax and parameters and will be listed below.
 
+### Key
+Below you can find links to each type of loot item on this page:
+* [Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#items)
+* [Custom Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#custom-items)
+* [Item Tags](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#item-tags)
+* [Entity Equipment](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#entity-equipment)
+* [Experience](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#experience)
+* [Commands](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#commands)
+* [Loot Tables](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#loot-tables)
+* [Explosions](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#explosions)
+* [Sounds](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#sounds)
+* [Economy](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#sounds)
+* [Messages](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#messages)
+* [Particles](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#particles)
+* [Fireworks](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#fireworks)
+
 ## Items
 This is probably the most common type of item that you will be wanting to drop: actual items!  Making basic items is very simple, but you can do way more than that.  Below is the most simple example of how to drop an item.
 ```yaml

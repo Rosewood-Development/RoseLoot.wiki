@@ -2,7 +2,7 @@
 Are you using a custom items plugin and want to drop some custom items?  If so, this is the place for you.  Custom items support the same parameters as [Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#items).  If you would like direct support for another custom items plugin, please request it in our Discord server.  You can find examples of how to drop items from these plugins below.
 
 The following custom item plugins are currently supported (Click the name to jump to the wiki section):
-* [CustomItems/ItemBridge](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customitemsitembridge) ([Link](https://www.spigotmc.org/resources/77578/)/[Link](https://www.spigotmc.org/resources/77080/))
+* [CustomItems/ItemBridge](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customitemsitembridge) ([Link](https://www.spigotmc.org/resources/63848/)/[Link](https://www.spigotmc.org/resources/77080/))
 * [ItemEdit](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemedit) ([Link](https://www.spigotmc.org/resources/40993/))
 * [ItemsXL](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsxl) ([Link](https://www.spigotmc.org/resources/14472/))
 * [UberItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#uberitems) ([Link](https://spigotmc.org/resources/64923/))
@@ -10,7 +10,7 @@ The following custom item plugins are currently supported (Click the name to jum
 * [MMOItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#mmoitems) ([Link](https://www.spigotmc.org/resources/39267/))
 * [Knokko's CustomItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#knokkos-customitems) ([Link](https://www.spigotmc.org/resources/88182/))
 * [Oraxen](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#oraxen) ([Link](https://www.spigotmc.org/resources/72448/))
-* [ExecutableItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableitems) ([Link](https://www.spigotmc.org/resources/63848/))
+* [ExecutableItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableitems) ([Link](https://www.spigotmc.org/resources/77578/))
 * [EcoItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#ecoitems) ([Link](https://www.spigotmc.org/resources/94601/))
 * [Slimefun](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#slimefun) ([Link](https://github.com/Slimefun/Slimefun4))
 

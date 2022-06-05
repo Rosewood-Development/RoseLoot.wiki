@@ -83,6 +83,8 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | [RoseStacker](https://www.spigotmc.org/resources/82729/) | `rosestacker-stacked-entity` | Allows checking if an entity is stacked. | `rosestacker-stacked-entity` |
 | [MythicMobs](https://www.spigotmc.org/resources/5702/) | `mythicmobs-type` | Allows checking for a MythicMob type.  You will need to set `PreventOtherDrops: false` for the MythicMob type to get the RoseLoot drops to appear properly.  You can prevent the drops by setting `overwrite-existing: items` in the loot table. | ENTITY | A MythicMob type | `mythicmobs-type:SkeletonKing` |
 | [EcoBosses](https://www.spigotmc.org/resources/86576/) | `ecobosses-type` | Allows checking for an EcoBosses type. | ENTITY | An EcoBosses type | `ecobosses-type:steel_golem` |
+| [RealisticSeasons](https://www.spigotmc.org/resources/93275/) | `realisticseasons-season` | Allows checking if it's a current season in the looted world | ANY | A season type | `realisticseasons-season:winter` |
+|  | `realisticseasons-event` | Allows checking if an event is active in the looted world | ANY | An event type | `realisticseasons-event:easter` |
 
 ## Entity-Specific Values
 

@@ -7,8 +7,9 @@ Let's go over how to use all the different options that loot pools and entries o
 type: ENTITY
 overwrite-existing: items
 conditions:
-  - 'entity-type:villager'
+  - 'entity-type:villager,witch'
   - 'dimension:normal'
+  - 'required-tool:sword,stone||required-tool-type:bow'
 pools:
   0:
     conditions:

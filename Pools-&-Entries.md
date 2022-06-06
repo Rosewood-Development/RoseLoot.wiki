@@ -8,6 +8,7 @@ type: ENTITY
 overwrite-existing: items
 conditions:
   - 'entity-type:villager'
+  - 'dimension:normal'
 pools:
   0:
     conditions:

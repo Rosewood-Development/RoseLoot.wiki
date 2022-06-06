@@ -8,8 +8,7 @@ type: ENTITY
 overwrite-existing: items
 conditions:
   - 'entity-type:villager,witch'
-  - 'dimension:normal'
-  - 'required-tool:sword,stone||required-tool-type:bow'
+  - 'spawn-reason:spawner||dimension:nether'
 pools:
   0:
     conditions:

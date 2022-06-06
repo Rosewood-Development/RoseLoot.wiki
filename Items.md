@@ -48,7 +48,8 @@ It is possible to drop a random item from a specific tag group.  A list of possi
 type: ENTITY
 overwrite-existing: items
 conditions:
-  - 'entity-type:villager'
+  - 'entity-type:creeper'
+  - 'death-cause:lightning'
 pools:
   0:
     conditions: []
@@ -70,6 +71,8 @@ type: ENTITY
 overwrite-existing: items
 conditions:
   - 'entity-type:skeleton'
+  - 'required-tool:sword,stone'
+  - 'enchantment:fire_aspect,2'
 pools:
   0:
     conditions: []
@@ -117,6 +120,7 @@ type: ENTITY
 overwrite-existing: none
 conditions:
   - 'entity-type:villager'
+  - 'dimension:normal'
 pools:
   0:
     conditions: []
@@ -135,7 +139,8 @@ Yes, it is possible to run a loot table within another loot table.  If you're in
 ```yaml
 type: ENTITY
 conditions:
-  - 'entity-type:villager'
+  - 'entity-type:glow_squid'
+  - 'glow-squid-dark'
 pools:
   0:
     conditions: []
@@ -154,7 +159,8 @@ Want to have some fun?  Cause an explosion!  You can configure the explosion pow
 type: ENTITY
 overwrite-existing: none
 conditions:
-  - 'entity-type:villager'
+  - 'entity-type:bee'
+  - 'bee-angry'
 pools:
   0:
     conditions: []
@@ -175,7 +181,9 @@ Notify players of special loot being generated!  This item type is capable of pl
 type: ENTITY
 overwrite-existing: none
 conditions:
-  - 'entity-type:villager'
+  - 'entity-type:axolotl'
+  - 'axolotl-variant:blue'
+  - 'axolotl-playing-dead'
 pools:
   0:
     conditions: []
@@ -197,7 +205,7 @@ Want to reward players with money for killing mobs or mining blocks?  Supported 
 type: ENTITY
 overwrite-existing: none
 conditions:
-  - 'entity-type:villager'
+  - 'entity-type:spider'
 pools:
   0:
     conditions: []

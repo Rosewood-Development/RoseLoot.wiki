@@ -15,6 +15,12 @@ If you would like to check for certain conditions regarding other plugins, you c
 | [EcoItems](https://www.spigotmc.org/resources/94601/) | `ecoitems-type` | `ecoitems-type:ecoitems:enchanted_ender_eye` |
 | [SlimeFun](https://github.com/Slimefun/Slimefun4) | `slimefun-type` | `slimefun-type:fortune_cookie` |
 
+## Custom Biome Plugin Compatibility
+If you are using a custom biomes plugin, the regular `biome` condition will not work.  You can use the special custom biome conditions below instead.
+| Plugin | Condition | Example |
+| --- | --- | --- |
+| [Terra](https://www.spigotmc.org/resources/85151/) | `terra-biome` | `terra-biome:autumnal_forest` |
+
 ## Other Plugin Compatibility Values
 | Plugin | Condition | Description | Types | Values | Example |
 | --- | --- | --- | --- | --- | --- |

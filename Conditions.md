@@ -17,7 +17,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `advancement` | The advancement must have a specific key | ADVANCEMENT | [Advancement](https://minecraft.fandom.com/wiki/Advancement#List_of_advancements) | `advancement:story/upgrade_tools` |
 | `baby` | The entity must be a baby, works for both animals and monsters | ENTITY | None | `baby` |
 | `below-block-type` | The block below must be of a certain type | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `below-block-type:grass_block` |
-| `biome` | The biome the loot must be generated in | ALL | [Biome Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html), requires 1 or more | `biome:flower_forest` |
+| `biome` | The biome the loot must be generated in.  If you are using a custom biomes plugin, see [here](https://github.com/Rosewood-Development/RoseLoot/wiki/Plugin-Compatible-Values#custom-biome-plugin-compatibility). | ALL | [Biome Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html), requires 1 or more | `biome:flower_forest` |
 | `block-data` | Block must have a block data value | BLOCK, CONTAINER | Values can be found in the F3 menu when hovering over a block, requires 1 or more | `block-data:inverted=true` |
 | `block-type` | The required type of block that was broken | BLOCK | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#List_of_tags), requires 1 or more | `block-type:coal_ore`
 | `burning` | Entity must be on fire | ENTITY | None | `burning` |

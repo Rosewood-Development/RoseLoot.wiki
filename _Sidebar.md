@@ -9,6 +9,8 @@
 * **[Number Providers](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers)**
 * **[Pools & Entries](https://github.com/Rosewood-Development/RoseLoot/wiki/Pools-&-Entries)**
 * **[Conditions](https://github.com/Rosewood-Development/RoseLoot/wiki/Conditions)**
+  * **[Entity-Specific Values](https://github.com/Rosewood-Development/RoseLoot/wiki/Entity-Specific-Values)**
+  * **[Plugin Compatible Values](https://github.com/Rosewood-Development/RoseLoot/wiki/Plugin-Compatible-Values)**
 * **[Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items)**
   * **[Item Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta)**
   * **[Custom Item Plugins](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins)**

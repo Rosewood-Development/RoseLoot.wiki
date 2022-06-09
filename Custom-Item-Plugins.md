@@ -11,6 +11,7 @@ The following custom item plugins are currently supported (Click the name to jum
 * [Knokko's CustomItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#knokkos-customitems) ([Link](https://www.spigotmc.org/resources/88182/))
 * [Oraxen](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#oraxen) ([Link](https://www.spigotmc.org/resources/72448/))
 * [ExecutableItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableitems) ([Link](https://www.spigotmc.org/resources/77578/))
+* [ExecutableBlocks](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableblocks) ([Link](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#ecoitems))
 * [EcoItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#ecoitems) ([Link](https://www.spigotmc.org/resources/94601/))
 * [Slimefun](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#slimefun) ([Link](https://github.com/Slimefun/Slimefun4))
 
@@ -211,6 +212,28 @@ pools:
             type: custom_item
             plugin: executableitems
             item: 'world_teleporter'
+            amount: 1
+```
+
+## ExecutableBlocks
+Simply use the block ID as defined in the ExecutableBlocks configs.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: executableblocks
+            item: 'Free_Test'
             amount: 1
 ```
 

@@ -5,11 +5,11 @@ This page contains all of the commands and permissions for RoseLoot.  Scroll pas
 
 | Command | Description | Permission Node |
 | --- | --- | --- |
-| /**loot** | Shows the current plugin version and the plugin author.  The permission for the base command is given by default and can only be revoked. | **roseloot.basecommand** |
-| /**loot help** | Displays a list of the plugin's commands. |  |
-| /**loot reload** | Reloads all of the plugin's files and applies any saved changes made to them. | **roseloot.reload** |
-| /**loot list** | Displays a tree of the loaded loottable folders/files. | **roseloot.list** |
-| /**loot generate** <lootTable> [player] [silent] | Runs a loot table for a player and drops the loot on top of them.  If a player is not provided, will use the player who executed the command.  Silent can be set to true to avoid printing a message to the player given the loot. | **roseloot.generate** |
+| `/loot` | Shows the current plugin version and the plugin author.  The permission for the base command is given by default and can only be revoked. | roseloot.basecommand |
+| `/loot help` | Displays a list of the plugin's commands. |  |
+| `/loot reload` | Reloads all of the plugin's files and applies any saved changes made to them. | roseloot.reload |
+| `/loot list` | Displays a tree of the loaded loottable folders/files. | roseloot.list |
+| `/loot generate <lootTable> [player] [silent]` | Runs a loot table for a player and drops the loot on top of them.  If a player is not provided, will use the player who executed the command.  Silent can be set to true to avoid printing a message to the player given the loot. | roseloot.generate |
 
 &nbsp;
 

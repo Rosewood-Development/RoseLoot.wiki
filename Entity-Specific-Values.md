@@ -5,6 +5,7 @@ You can check for conditions that are specific to certain entities.  These condi
 
 | Entity Type | Condition | Description | Values | Example |
 | --- | --- | --- | --- | --- |
+| **Allay** |  |  |  |  |
 | **Axolotl** | `axolotl-playing-dead` | Axolotl must be playing dead | None | `axolotl-playing-dead` |
 |  | `axolotl-variant` | Axolotl must be a specific variant | [Axolotl Variant](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Axolotl.Variant.html), requires 1 or more | `axolotl-variant:blue` |
 | **Bat** | `bat-sleeping` | Bat must be asleep hanging on a block | None | `bat-sleeping` |
@@ -28,13 +29,16 @@ You can check for conditions that are specific to certain entities.  These condi
 | **Ender Dragon** | `ender-dragon-phase` | Ender Dragon must be in a specific fight phase | [Ender Dragon Phase](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EnderDragon.Phase.html), requires 1 or more | `ender-dragon-phase:land_on_portal` |
 | **Enderman** | `enderman-holding-block` | Enderman must be holding a block or a specific block | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 0 or more. If 0, matches against any material. | `enderman-holding-block:grass_block` |
 | **Endermite** |  |  |  |  |
-| **Evoker** |  |  |  |  | 
+| **Evoker** |  |  |  |  |
 | **Fox** | `fox-type` | Fox must be of a certain type | [Fox Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Fox.Type.html), requires 1 or more | `fox-type:snow` |
+| **Frog** | `frog-variant` | Frog must be of a certain variant | [Frog Variant](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Frog.Variant.html), requires 1 or more | `frog-variant:temperate` |
 |  | `fox-crouching` | Fox must be crouching and getting ready to pounce | None | `fox-crouching` |
 | **Ghast** |  |  |  |  |
 | **Giant** |  |  |  |  |
 | **Glow Squid** | `glow-squid-dark` | Bravo Six going dark, glow squid must be fleeing an attacker | None | `glow-squid-dark` |
 | **Goat** | `goat-screaming` | Goat must be of the angrily screaming variety | None | `goat-screaming` |
+|  | `goat-has-left-horn` | Goat must still have its left horn | None | `goat-has-left-horn` |
+|  | `goat-has-right-horn` | Goat must still have its right horn | None | `goat-has-right-horn` |
 | **Guardian** |  |  |  |  |
 | **Hoglin** | `hoglin-unhuntable` | Hoglin must be unable to be hunted by piglins | None | `hoglin-unhuntable` |
 | **Horse** | `horse-armored` | Horse must have a specific kind of armor | `diamond`, `gold`, `iron`, or `leather`. If no value is provided, will be true if any armor is equipped. | `horse-armored:diamond` |
@@ -77,6 +81,7 @@ You can check for conditions that are specific to certain entities.  These condi
 | **Squid** |  |  |  |  |
 | **Stray** |  |  |  |  |
 | **Strider** | `strider-shivering` | Strider must be outside of lava and shivering | None | `strider-shivering` |
+| **Tadpole** |  |  |  |  |
 | **Trader Llama** | `trader-llama-decor` | Trader Llama must have a specific decor equipped | [Carpet Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), requires 1 or more | `llama-decor:red_carpet` |
 |  | `llama-color` | Trader Llama must be a specific color | [Llama Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Llama.Color.html), requires 1 or more | `llama-color:creamy` |
 | **Tropical Fish** | `tropical-fish-body-color` | Tropical Fish must have a specific body color | [Dye Color](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html), requires 1 or more | `tropical-fish-body-color:red` |
@@ -89,6 +94,7 @@ You can check for conditions that are specific to certain entities.  These condi
 |  | `villager-level` | Villager must have a level greater than or equal to the given value | Positive Number, requires 1 or more | `villager-level:3` |
 | **Vindicator** |  |  |  |  |
 | **Wandering Trader** |  |  |  |  |
+| **Warden** |  |  |  |  |
 | **Witch** |  |  |  |  |
 | **Wither** |  |  |  |  |
 | **Wither Skeleton** |  |  |  |  |

@@ -7,6 +7,7 @@ There are currently 8 different loot table types which can be found in the table
 | --- | --- |
 | `ENTITY` | Used to edit mob drops and do things when mobs die. |
 | `BLOCK` | Used to edit block drops and do things when blocks break. |
+| `HARVEST` | Used to edit items harvested from right clicking certain blocks. |
 | `FISHING` | Used to edit items that can be acquired through fishing. |
 | `CONTAINER` | Used to edit the items that generate from chests generated throughout the world. |
 | `PIGLIN_BARTER` | Used to edit the items that piglins can trade gold for. |

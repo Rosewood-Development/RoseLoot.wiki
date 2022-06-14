@@ -1,5 +1,5 @@
 ## Introduction
-Context placeholders can be used within loot items to display information about a previous loot item, such as the number of items or amount of currency given.  These special placeholders are currently available for use with the `command` loot item type.  More information about that can be found [here](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#commands).
+Context placeholders can be used within loot items to display information about a previous loot item, such as the number of items or amount of currency given.  These special placeholders are currently available for use with the `command` and `message` loot item type.  More information about that can be found [here](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#commands).
 
 ## Available Placeholders
 You can find a list of all context placeholders available below.  Note that PlaceholderAPI placeholders are also supported for use within commands.

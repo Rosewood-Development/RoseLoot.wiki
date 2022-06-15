@@ -4,6 +4,7 @@ This is a continuation of the items section, please read that first if you haven
 ### Key
 Below you can find links to each type of item meta on this page:
 * [Normal Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#normal-meta)
+* [NBT Data](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#nbt-data)
 * [Axolotl Bucket Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#axolotl-bucket-meta)
 * [Banner Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#banner-meta)
 * [Written Book Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#written-book-meta)
@@ -210,6 +211,24 @@ As you can see, you are able to add multiple attribute modifiers.  To add more, 
 `operation` is a bit complicated to understand.  The valid values are `add_number`, `add_scalar`, and `multiply_scalar_1`.  `add_number` will add to the existing value.  `add_scalar` will multiply all other modifiers by the amount.  `multiply_scalar_1` will add the base value multiplied by the amount specified.
 
 `slot` determines when the attribute modifier will be applied.  Valid values can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html).  If no slot is specified, it will apply for all slots.
+
+## NBT Data
+Custom NBT can be written to items by using the `nbt` option with a valid NBT string.  Note: This requires the [NBT API](https://www.spigotmc.org/resources/7939/) plugin to be installed.
+```yaml
+type: ENTITY
+overwrite-existing: none
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: item
+            item: emerald
+            nbt: '{MyCustomNBTValue:"A custom NBT value on an emerald!"}'
+```
 
 ## Axolotl Bucket Meta
 Applicable to `axolotl_bucket` items.  `variant` allows changing what color of axolotl will spawn from the bucket.  Valid values can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Axolotl.Variant.html).  `copy-looted` can be `true` or `false`, if it's `true` and the loot table type is `ENTITY` and the killed entity was an axolotl, the axolotl type will be copied into the bucket. 

@@ -1,6 +1,15 @@
 ## Introduction
 If you would like to check for certain conditions regarding other plugins, you can find examples of those conditions below.  These conditions are used in the same way as other conditions, and you can visit the [Conditions](https://github.com/Rosewood-Development/RoseLoot/wiki/Conditions) page to learn more about them.
 
+## Checking NBT Values
+Requires the [NBT API](https://www.spigotmc.org/resources/7939/) plugin to be installed to use.  These conditions take an NBT path and compare the value at that path with a specified value.  To access an array in an NBT path, put `[n]` at the end of the path value where `n` is the array index.  An example of how to use this to check a player head texture can be seen in the first row of the table below.  Valid operators include one of the following: `!=`, `<=`, `>=`, `=`, `<`, `>`, `^` (contains).
+| Condition | Description | Example |
+| --- | --- | --- |
+| `nbt-block` | Allows checking the NBT of a placed tile entity. | `nbt-block:SkullOwner.Properties.textures[0].Value^mY4ZTFmOTQzZWQ5ZDUxYmUwM2IwNyJ9fX0` | 
+| `nbt-entity` | Allows checking the NBT of a looted entity. | `nbt-entity:LeftHanded=1` |
+| `nbt-item` | Allows checking the NBT of the tool used for looting. | `nbt-item:MyCustomNBTValue>=5` |
+| `nbt-looter` | Allows checking the NBT of the looting entity. | `nbt-looter:XpTotal<100` | 
+
 
 ## Custom Items Plugin Compatibility
 | Plugin | Condition | Example |
@@ -27,5 +36,5 @@ If you are using a custom biomes plugin, the regular `biome` condition will not 
 | [RoseStacker](https://www.spigotmc.org/resources/82729/) | `rosestacker-stacked-entity` | Allows checking if an entity is stacked. | ENTITY | Mob is in a stack | `rosestacker-stacked-entity` |
 | [MythicMobs](https://www.spigotmc.org/resources/5702/) | `mythicmobs-type` | Allows checking for a MythicMob type.  You will need to set `PreventOtherDrops: false` for the MythicMob type to get the RoseLoot drops to appear properly.  You can prevent the drops by setting `overwrite-existing: items` in the loot table. | ENTITY | A MythicMob type | `mythicmobs-type:SkeletonKing` |
 | [EcoBosses](https://www.spigotmc.org/resources/86576/) | `ecobosses-type` | Allows checking for an EcoBosses type. | ENTITY | An EcoBosses type | `ecobosses-type:steel_golem` |
-| [RealisticSeasons](https://www.spigotmc.org/resources/93275/) | `realisticseasons-season` | Allows checking if it's a current season in the looted world | ANY | A season type | `realisticseasons-season:winter` |
-|  | `realisticseasons-event` | Allows checking if an event is active in the looted world | ANY | An event type | `realisticseasons-event:easter` |
+| [RealisticSeasons](https://www.spigotmc.org/resources/93275/) | `realisticseasons-season` | Allows checking if it's a current season in the looted world. | ANY | A season type | `realisticseasons-season:winter` |
+|  | `realisticseasons-event` | Allows checking if an event is active in the looted world. | ANY | An event type | `realisticseasons-event:easter` |

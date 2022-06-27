@@ -375,6 +375,6 @@ pools:
             ignore-unbreaking: false
           1:
             type: item
-            item: bonemeal
+            item: bone_meal
             amount: 1
 ```

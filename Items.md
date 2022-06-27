@@ -357,7 +357,7 @@ pools:
 ```
 
 ## Change Tool Durability
-Allows adding or removing durability from a tool.  `amount` is a number provider, negatives values will damage the tool, positive values will repair it.  Setting `ignore-unbreaking` to `true` will make the tool take damage ignoring the unbreaking enchantment.  The below example damages crops when broken with a hoe and drops a piece of bonemeal with it.
+Allows adding or removing durability from a tool.  `amount` is a number provider, negatives values will damage the tool, positive values will repair it.  Setting `ignore-unbreaking` to `true` will make the tool take damage ignoring the unbreaking enchantment.  The below example damages a hoe when used to break crops and drops a piece of bonemeal with it.
 ```yaml
 type: ENTITY
 overwrite-existing: none

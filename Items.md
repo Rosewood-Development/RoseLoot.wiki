@@ -17,6 +17,7 @@ Below you can find links to each type of loot item on this page:
 * [Particles](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#particles)
 * [Fireworks](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#fireworks)
 * [Potion Effects](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#potion-effects)
+* [Change Tool Durability](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#change-tool-durability)
 
 ## Items
 This is probably the most common type of item that you will be wanting to drop: actual items!  Making basic items is very simple, but you can do way more than that.  Below is the most simple example of how to drop an item.
@@ -353,4 +354,27 @@ pools:
                 ambient: false
                 particles: true
                 icon: true
+```
+
+## Change Tool Durability
+Allows adding or removing durability from a tool.  `amount` is a number provider, negatives values will damage the tool, positive values will repair it.  Setting `ignore-unbreaking` to `true` will make the tool take damage ignoring the unbreaking enchantment.  The below example damages crops when broken with a hoe and drops a piece of bonemeal with it.
+```yaml
+type: ENTITY
+overwrite-existing: none
+conditions:
+  - 'required-tool:hoe'
+  - 'block-type:#crops'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: change_tool_durability
+            amount: -1
+            ignore-unbreaking: false
+          1:
+            type: item
+            item: bonemeal
+            amount: 1
 ```

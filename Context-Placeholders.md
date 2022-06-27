@@ -9,6 +9,7 @@ These placeholders will always be available and do not require any special condi
 | Placeholder | Description |
 | --- | --- |
 | %world% | The world the loot was generated in |
+| %world_time_ticks% | The time of the world in ticks (0-24000) |
 | %x% | The X coordinate the loot was generated at |
 | %y% | The Y coordinate the loot was generated at |
 | %z% | The Z coordinate the loot was generated at |

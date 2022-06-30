@@ -6,8 +6,8 @@ There are currently 9 different loot table types which can be found in the table
 | Loot Table Type | Description |
 | --- | --- |
 | `ENTITY` | Used to edit mob drops and do things when mobs die. |
-| `BLOCK` | Used to edit block drops and do things when blocks break. |
-| `HARVEST` | Used to edit items harvested from right clicking certain blocks. |
+| `BLOCK` | Used to edit block drops and do things when blocks break. Some features may require [Paper](https://papermc.io/) (primarily crops). |
+| `HARVEST` | Used to edit items harvested from right clicking certain blocks. Some features may require [Paper](https://papermc.io/) (primarily shearing pumpkins/bee hives). |
 | `FISHING` | Used to edit items that can be acquired through fishing. |
 | `CONTAINER` | Used to edit the items that generate from chests generated throughout the world. |
 | `PIGLIN_BARTER` | Used to edit the items that piglins can trade gold for. |

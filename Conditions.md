@@ -45,6 +45,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `killed-by` | Entity must be killed by a certain entity type, will detect a projectile's shooter | ENTITY | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#Entity_types) prefixed with #, requires 1 or more | `killed-by:skeleton,stray,wither_skeleton` or `killed-by:#skeletons` |
 | `light-level` | The light level the loot must be generated at must be this value or higher | ALL | Whole number between 0 to 15 | `light-level:7` |
 | `looter-entity-type` | Entity must be killed by a certain entity type, uses the actual entity |  ENTITY | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#Entity_types) prefixed with #, requires 1 or more | `looter-entity-type:spectral_arrow` |
+| `moon-phase` | The moon in the night sky must have a certain phase. Requires [Paper](https://papermc.io/). | ALL | [MoonPhase](https://jd.papermc.io/paper/1.19/io/papermc/paper/world/MoonPhase.html), requires 1 or more | `moon-phase:full_moon` |
 | `open-water` | Fishing bobber must be in a large body of water | FISHING | None | `open-water` |
 | `patrol-leader` | Raider must be a patrol leader, aka has a pillager banner | ENTITY | None | `patrol-leader` |
 | `permission` | Looter must have a permission | ALL | A permission, requires 1 or more | `permission:roseloot.example.permission` |

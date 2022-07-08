@@ -46,6 +46,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `light-level` | The light level the loot must be generated at must be this value or higher | ALL | Whole number between 0 to 15 | `light-level:7` |
 | `looter-entity-type` | Entity must be killed by a certain entity type, uses the actual entity |  ENTITY | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#Entity_types) prefixed with #, requires 1 or more | `looter-entity-type:spectral_arrow` |
 | `moon-phase` | The moon in the night sky must have a certain phase. Requires [Paper](https://papermc.io/). | ALL | [MoonPhase](https://jd.papermc.io/paper/1.19/io/papermc/paper/world/MoonPhase.html), requires 1 or more | `moon-phase:full_moon` |
+| `on-ground` | The killed entity must be on the ground | ENTITY | None | `on-ground` |
 | `open-water` | Fishing bobber must be in a large body of water | FISHING | None | `open-water` |
 | `patrol-leader` | Raider must be a patrol leader, aka has a pillager banner | ENTITY | None | `patrol-leader` |
 | `permission` | Looter must have a permission | ALL | A permission, requires 1 or more | `permission:roseloot.example.permission` |
@@ -58,6 +59,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `spawner-type` | The required type of spawner broken | BLOCK | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html), requires 1 or more | `spawner-type:skeleton` |
 | `spawn-reason` | The required spawn reason of the entity | ENTITY | [Spawn Reason](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html), requires 1 or more | `spawn-reason:spawner` |
 | `tamed` | The entity must be tamed by a player | ENTITY | None | `tamed` |
+| `tamed-pet-owner` | The pet must be killed by its owner | ENTITY | None | `tamed-pet-owner` |
 | `temperature` | Temperature level of the location must be at least this value or higher. You can find info on temperatures [here](https://minecraft.fandom.com/wiki/Biome#Temperature). | ALL | Number, supports decimals | `temperature:0.15` |
 | `trading` | Merchant must be in the middle of trading with a player | ENTITY | None | `trading` |
 | `vanilla-loot-table` | The vanilla loot table to add loot to | CONTAINER | [Loot Table](https://mcreator.net/wiki/minecraft-vanilla-loot-tables-list#wiki-index-1), requires 1 or more | `vanilla-loot-table:chests/simple_dungeon` |

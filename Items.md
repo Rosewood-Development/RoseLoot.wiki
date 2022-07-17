@@ -302,6 +302,8 @@ pools:
 | **DustTransition** | All values from **DustOptions** plus `red-fade`, `green-fade`, and `blue-fade` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | The color values to fade `DUST_COLOR_TRANSITION` particles to |
 | **ItemStack** and **BlockData** | `material` | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) | The item/block to display as the particle texture |
 | **Vibration** | `time` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | How long to display the particles for |
+| **Integer** | `delay` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | How many ticks to wait before the particle animation begins |
+| **Float** | `rotation` | [Number Provider](https://github.com/Rosewood-Development/RoseLoot/wiki/Number-Providers) | A rotation (in radians) for the particle texture |
 
 </details>
 

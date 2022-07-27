@@ -11,8 +11,8 @@ The following custom item plugins are currently supported (Click the name to jum
 * [Knokko's CustomItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#knokkos-customitems) ([Link](https://www.spigotmc.org/resources/88182/))
 * [Oraxen](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#oraxen) ([Link](https://www.spigotmc.org/resources/72448/))
 * [ExecutableItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableitems) ([Link](https://www.spigotmc.org/resources/77578/))
-* [ExecutableBlocks](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableblocks) ([Link](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#ecoitems))
-* [EcoItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#ecoitems) ([Link](https://www.spigotmc.org/resources/94601/))
+* [ExecutableBlocks](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableblocks) ([Link](https://www.spigotmc.org/resources/93406/))
+* [Eco](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#eco) ([Link](https://github.com/Auxilor/eco))
 * [Slimefun](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#slimefun) ([Link](https://github.com/Slimefun/Slimefun4))
 
 ## CustomItems/ItemBridge
@@ -237,8 +237,8 @@ pools:
             amount: 1
 ```
 
-## EcoItems
-The `item` field supports any item ID that EcoItems normally would.  The general format for items created by EcoItems is `ecoitems:item_id`. 
+## Eco
+The `item` field supports any item ID that Eco normally would.  Examples for Eco-supported plugins include `ecoitems:enchanted_ender_eye`, `ecoarmor:shard_angelic`, and `ecobosses:steel_golem_spawn_egg`.
 
 ```yaml
 type: ENTITY
@@ -254,7 +254,7 @@ pools:
         items:
           0:
             type: custom_item
-            plugin: ecoitems
+            plugin: eco
             item: 'ecoitems:enchanted_ender_eye'
             amount: 1
 ```

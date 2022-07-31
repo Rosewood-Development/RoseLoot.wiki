@@ -7,6 +7,7 @@ The following custom item plugins are currently supported (Click the name to jum
 * [ItemsXL](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsxl) ([Link](https://www.spigotmc.org/resources/14472/))
 * [UberItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#uberitems) ([Link](https://spigotmc.org/resources/64923/))
 * [ItemsAdder](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#itemsadder) ([Link](https://www.spigotmc.org/resources/73355/))
+* [MythicMobs](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#mythicmobs) ([Link](https://www.spigotmc.org/resources/5702/))
 * [MMOItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#mmoitems) ([Link](https://www.spigotmc.org/resources/39267/))
 * [Knokko's CustomItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#knokkos-customitems) ([Link](https://www.spigotmc.org/resources/88182/))
 * [Oraxen](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#oraxen) ([Link](https://www.spigotmc.org/resources/72448/))
@@ -122,6 +123,30 @@ pools:
             type: custom_item
             plugin: itemsadder
             item: 'ruby_ore'
+            amount: 1
+```
+
+## MythicMobs
+Simply use the item name as defined in the MythicMob item configs.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    rolls: 1
+    bonus-rolls: 0
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: mythicmobs
+            item: 'SkeletonKingSword'
             amount: 1
 ```
 

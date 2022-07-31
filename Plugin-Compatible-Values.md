@@ -17,6 +17,7 @@ Requires the [NBT API](https://www.spigotmc.org/resources/7939/) plugin to be in
 | [CustomItems](https://www.spigotmc.org/resources/77578/)/[ItemBridge](https://www.spigotmc.org/resources/77080/) | `itembridge-type` | `itembridge-type:cui:emeraldHoe` |
 | [ItemsXL](https://www.spigotmc.org/resources/14472/) | `itemsxl-type` | `itemsxl-type:your_item` |
 | [ItemsAdder](https://www.spigotmc.org/resources/73355/) | `itemsadder-type` | `itemsadder-type:ruby_ore` |
+| [MythicMobs](https://www.spigotmc.org/resources/5702/) | `mythicmobs-item-type` | `mythicmobs-item-type:SkeletonKingSword` |
 | [MMOItems](https://www.spigotmc.org/resources/39267/) | `mmoitems-type` | `mmoitems-type:BOW:MARKING_BOW` |
 | [Knokko's CustomItems](https://www.spigotmc.org/resources/88182/) | `knokkocustomitems-type` | `knokkocustomitems-type:your_item` |
 | [Oraxen](https://www.spigotmc.org/resources/72448/) | `oraxen-type` | `oraxen-type:bedrock_pickaxe` |

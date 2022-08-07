@@ -15,6 +15,7 @@ The following custom item plugins are currently supported (Click the name to jum
 * [ExecutableBlocks](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#executableblocks) ([Link](https://www.spigotmc.org/resources/93406/))
 * [Eco](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#eco) ([Link](https://github.com/Auxilor/eco))
 * [Slimefun](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#slimefun) ([Link](https://github.com/Slimefun/Slimefun4))
+* [CustomCrafting](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customcrafting) ([Link](https://www.spigotmc.org/resources/55883/))
 
 ## CustomItems/ItemBridge
 If you wish to drop items from the CustomItems plugin, you must also have [ItemBridge](https://www.spigotmc.org/resources/77080/) installed.  To drop an item from CustomItems, prefix the item ID with `cui:`.
@@ -303,5 +304,27 @@ pools:
             type: custom_item
             plugin: slimefun
             item: 'fortune_cookie'
+            amount: 1
+```
+
+## CustomCrafting
+Use the namespaced key formatted like `PluginName:folder/itemID`.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: customcrafting
+            item: 'customcrafting:customcrafting/recipe_book'
             amount: 1
 ```

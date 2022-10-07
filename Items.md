@@ -412,7 +412,7 @@ pools:
 ```
 
 ## Discord Webhook
-You can send a message to a Discord channel using a webhook with this item. The `avatar-url` and `username` may be optionally overridden.
+You can send a message to a Discord channel using a webhook with this item. The `avatar-url` and `username` may be optionally overridden. Make sure to change the `url` to the correct channel in your server.
 ```yaml
 type: BLOCK
 overwrite-existing: none

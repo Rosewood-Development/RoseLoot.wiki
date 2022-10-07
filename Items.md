@@ -18,6 +18,9 @@ Below you can find links to each type of loot item on this page:
 * [Fireworks](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#fireworks)
 * [Potion Effects](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#potion-effects)
 * [Change Tool Durability](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#change-tool-durability)
+* [Random Number](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#random-number)
+* [Discord Webhook](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#discord-webhook)
+* [MMOCore Experience](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#mmocore-experience)
 
 ## Items
 This is probably the most common type of item that you will be wanting to drop: actual items!  Making basic items is very simple, but you can do way more than that.  Below is the most simple example of how to drop an item.
@@ -378,5 +381,78 @@ pools:
           1:
             type: item
             item: bone_meal
+            amount: 1
+```
+
+## Random Number
+Allows generating a random number for use with multiple other items. Useful for random numbers in commands and displaying the amount to the player. Placeholders will be generated depending on the `id` of the random number and will be formatted like the following: `%random_number_<id>_int%` for whole numbers and `%random_number_<id>_double%` for fractional values.
+```yaml
+type: BLOCK
+overwrite-existing: none
+conditions:
+  - 'chance:0.5%'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: random_number
+            id: 'coins'
+            number:
+              min: 10
+              max: 30
+          1:
+            type: command
+            value: 'coins give %player% %random_number_coins_int%'
+          2:
+            type: message
+            message-type: chat
+            value: '&6While mining, you find %random_number_coins_int%' coins!'
+```
+
+## Discord Webhook
+You can send a message to a Discord channel using a webhook with this item. The `avatar-url` and `username` may be optionally overridden.
+```yaml
+type: BLOCK
+overwrite-existing: none
+conditions:
+  - 'chance:0.01%'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: discord_webhook
+            url: 'https://discord.com/api/webhooks/1065114614492336844/BNRsvM2637vNmH2uJOnh8rnLBthA2hecHDAaWQjal3DlHuI82VSjbyd9rehsWQljuLx1'
+            content: '**%player%** found a super rare drop!'
+            avatar-url: 'https://avatars.githubusercontent.com/u/54599701?s=200&v=4'
+            username: 'RoseLoot Rare Drops'
+          1:
+            type: item
+            item: nether_star
+            amount: 1
+          2:
+            type: message
+            message-type: chat
+            value: '&6You found a super rare drop!'
+```
+
+## MMOCore Experience
+[MMOCore](https://www.spigotmc.org/resources/70575/) experience can be granted to a player for either a profession's experience or global experience. The `profession` value is optional and will apply globally if not provided.
+```yaml
+type: BLOCK
+overwrite-existing: none
+conditions:
+  - 'block-type:#logs'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: mmocore_experience
+            profession: foraging
             amount: 1
 ```

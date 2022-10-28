@@ -31,8 +31,8 @@ You can check for conditions that are specific to certain entities.  These condi
 | **Endermite** |  |  |  |  |
 | **Evoker** |  |  |  |  |
 | **Fox** | `fox-type` | Fox must be of a certain type | [Fox Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Fox.Type.html), requires 1 or more | `fox-type:snow` |
-| **Frog** | `frog-variant` | Frog must be of a certain variant | [Frog Variant](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Frog.Variant.html), requires 1 or more | `frog-variant:temperate` |
 |  | `fox-crouching` | Fox must be crouching and getting ready to pounce | None | `fox-crouching` |
+| **Frog** | `frog-variant` | Frog must be of a certain variant | [Frog Variant](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Frog.Variant.html), requires 1 or more | `frog-variant:temperate` |
 | **Ghast** |  |  |  |  |
 | **Giant** |  |  |  |  |
 | **Glow Squid** | `glow-squid-dark` | Bravo Six going dark, glow squid must be fleeing an attacker | None | `glow-squid-dark` |

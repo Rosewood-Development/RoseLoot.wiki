@@ -7,8 +7,7 @@ Let's go over how to use all the different options that loot pools and entries o
 type: ENTITY
 overwrite-existing: items
 conditions:
-  - 'entity-type:villager,witch'
-  - 'spawn-reason:spawner||dimension:nether'
+  - 'entity-type:villager'
 pools:
   0:
     conditions:

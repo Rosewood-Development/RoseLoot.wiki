@@ -224,7 +224,7 @@ pools:
 ```
 
 ## Messages
-It is possible to send messages to the player that caused the loot to be generated.  Chat message types include `chat_raw`, `chat`, `hotbar`, `title`, and `subtitle`.  The `title` and `subtitle` types can have 3 optional numerical values (measured in ticks) which all have defaults if not provided.  `fade-in` defaults to 20, `duration` defaults to 60, and `fade-out` defaults to 20.  Examples of all message types can be found below.
+It is possible to send messages to the player that caused the loot to be generated.  Chat message types include `chat_raw`, `chat`, `hotbar`, `title`, and `subtitle`.  The `title` and `subtitle` types can have 3 optional numerical values (measured in ticks) which all have defaults if not provided.  `fade-in` defaults to 20, `duration` defaults to 60, and `fade-out` defaults to 20.  An optional `broadcast` value can be set to `true` to send the message to all players on the server.  Examples of all message types can be found below.
 ```yaml
 type: LOOT_TABLE
 conditions: []

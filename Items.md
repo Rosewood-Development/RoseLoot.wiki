@@ -12,7 +12,7 @@ Below you can find links to each type of loot item on this page:
 * [Loot Tables](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#loot-tables)
 * [Explosions](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#explosions)
 * [Sounds](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#sounds)
-* [Economy](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#sounds)
+* [Economy](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#economy)
 * [Messages](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#messages)
 * [Particles](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#particles)
 * [Fireworks](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#fireworks)

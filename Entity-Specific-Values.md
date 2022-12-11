@@ -15,6 +15,7 @@ You can check for conditions that are specific to certain entities.  These condi
 |  | `bee-has-flower` | Bee must be *bee*-lining towards a flower or actively pollinating it | None | `bee-has-flower` |
 |  | `bee-has-nectar` | Bee must be happily covered in pollen | None | `bee-has-nectar` |
 | **Blaze** |  |  |  |  |
+| **Camel** | `camel-dashing` | Camel must be dashing | None | `camel-dashing` |
 | **Cat** | `cat-type` | Cat must be a certain type | [Cat Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Cat.Type.html), requires 1 or more | `cat-type:siamese` |
 |  | `cat-collar-color` | Cat must have a certain color of collar | [Dye Color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html), requires 1 or more | `cat-collar-color:pink` |
 | **Cave Spider** |  |  |  |  |

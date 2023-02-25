@@ -1,5 +1,5 @@
 ## Number Providers
-RoseLoot currently has three different ways of getting numerical input from a loot table.  You can find each of the three options below.
+RoseLoot currently has three different ways of getting numerical input from a loot table.  You can find each of the three options below.  It is fully supported to put a number provider within another number provider.  See the placeholders section at the bottom for an example of this.
 
 ### Constant Number
 As simple as it gets, a constant number.  This value may or may not allow negative numbers or decimals, the value should specify what the valid numbers are.
@@ -63,4 +63,26 @@ pools:
             amount:
               n: 10
               p: 0.5
+```
+
+### Placeholders
+Want to use a placeholder value as a number instead?  Not a problem!  As long as a placeholder will return a numerical value, it will work here! 
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: item
+            item: emerald
+            amount:
+              min: '%player_health_rounded%'
+              max: '%player_level%'
 ```

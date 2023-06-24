@@ -53,7 +53,7 @@ public class Example extends JavaPlugin {
             this.rlAPI = RoseLootAPI.getInstance();
         }
 
-        // When you want to access the API, check if the instance is null
+        // When you want to access the API, check if the instance is null.
         if (this.rlAPI != null) {
             // Do stuff with the API here.
         }
@@ -62,7 +62,7 @@ public class Example extends JavaPlugin {
 ```
 
 ## Creating Loot Conditions
-In order to use the API to create a custom loot table, You need to create a loot condition class. An example class can be found below
+In order to use the API to create a custom loot table, you need to create a loot condition class. An example class can be found below.
 ```java
 public class WorldCondition extends BaseLootCondition {
 

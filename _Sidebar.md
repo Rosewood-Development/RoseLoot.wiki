@@ -15,5 +15,7 @@
   * **[Item Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta)**
   * **[Custom Item Plugins](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins)**
   * **[Context Placeholders](https://github.com/Rosewood-Development/RoseLoot/wiki/Context-Placeholders)**
+## API Usage
+* **[Getting Started](https://github.com/Rosewood-Development/RoseLoot/wiki/API-Getting-Started)**
 ## Support
 **[Join our Discord Server!](https://discord.gg/MgUsTBK)**

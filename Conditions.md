@@ -60,6 +60,7 @@ Conditions follow the format of `condition-name:value1,value2,value3` and also a
 | `replaced-block-type` | Used for checking if a block broke another block, like water flowing over crops | BLOCK | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#List_of_tags), requires 1 or more | `replaced-block-type:water` |
 | `sitting` | Animal must be sitting, applies to tamed animals | ENTITY | None | `sitting` |
 | `sleeping` | Entity must be sleeping, mainly applies to players, villagers, and foxes | ENTITY | None | `sleeping` |
+| `sneaking` | Player must be sneaking | ALL | None | `sneaking` |
 | `spawner-type` | The required type of spawner broken | BLOCK | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html), requires 1 or more | `spawner-type:skeleton` |
 | `spawn-reason` | The required spawn reason of the entity | ENTITY | [Spawn Reason](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html), requires 1 or more | `spawn-reason:spawner` |
 | `tamed` | The entity must be tamed by a player | ENTITY | None | `tamed` |

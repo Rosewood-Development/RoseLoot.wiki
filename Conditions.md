@@ -20,7 +20,6 @@ The above properties can all be combined with the use of parenthesis `()`.  Here
 
 | Condition | Description | Types | Values | Example |
 | --- | --- | --- | --- | --- |
-| `above-block-type` | The block above must be of a certain type. **Deprecated: use `relative-block-type` instead.** | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#List_of_tags), requires 1 or more | `above-block-type:stone` |
 | `advancement` | The advancement must have a specific key | ADVANCEMENT | [Advancement](https://minecraft.fandom.com/wiki/Advancement#List_of_advancements), requires 1 or more | `advancement:story/upgrade_tools` |
 | `baby` | The entity must be a baby, works for both animals and monsters | ENTITY | None | `baby` |
 | `below-block-type` | The block below must be of a certain type. **Deprecated: use `relative-block-type` instead.** | ALL | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#List_of_tags), requires 1 or more | `below-block-type:grass_block` |

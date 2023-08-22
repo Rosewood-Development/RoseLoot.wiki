@@ -30,6 +30,12 @@ These placeholders will always be available and do not require any special condi
 | `%experience_amount%` | The amount of experience that was generated | The loot generated must contain the type `experience` |
 | `%economy_amount%` | The amount of currency that was generated | The loot generated must contain the type `economy` |
 
+### Plugin Compatibility
+| Plugin | Placeholder | Description | Requirement |
+| --- | --- | --- | --- |
+| [RoseStacker](https://www.spigotmc.org/resources/82729/) | `%rosestacker_entity_stack_size%` | The stack size of the entity, 1 if unstacked | The `rosestacker-stacked-entity` condition must be used first |
+| [MythicMobs](https://www.spigotmc.org/resources/5702/) | `%mythic_mob_level%` | The level of the Mythic Mob | The `mythicmobs-type` or `mythicmobs-entity` condition must be used first |
+
 ## Example
 ```yaml
 type: LOOT_TABLE

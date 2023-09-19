@@ -25,6 +25,12 @@ Requires the [NBT API](https://www.spigotmc.org/resources/7939/) plugin to be in
 | [EcoItems](https://www.spigotmc.org/resources/94601/) | `ecoitems-type` | `ecoitems-type:ecoitems:enchanted_ender_eye` |
 | [SlimeFun](https://github.com/Slimefun/Slimefun4) | `slimefun-type` | `slimefun-type:fortune_cookie` |
 
+## Custom Blocks Plugin Compatibility
+| Plugin | Condition | Example |
+| --- | --- | --- |
+| [ItemsAdder](https://www.spigotmc.org/resources/73355/) | `itemsadder-block` | `itemsadder-block:ruby_ore` |
+| [Oraxen](https://www.spigotmc.org/resources/72448/) | `oraxen-block` | `oraxen-block:autumn_leaves` |
+
 ## Custom Biome Plugin Compatibility
 If you are using a custom biomes plugin, the regular `biome` condition will not work.  You can use the special custom biome conditions below instead.
 | Plugin | Condition | Example |

@@ -3,7 +3,7 @@
 &nbsp;
 
 ## What is RoseLoot?
-RoseLoot is a highly configurable custom loot plugin allowing the loot manipulation of mobs, blocks, fishing, chests, and piglin bartering.
+RoseLoot is a highly configurable custom loot plugin allowing the loot manipulation of mobs, blocks, fishing, chests, piglin bartering, advancements, and archaeology!
 
 &nbsp;
 ## Support

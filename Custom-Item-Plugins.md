@@ -16,6 +16,7 @@ The following custom item plugins are currently supported (Click the name to jum
 * [Eco](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#eco) ([Link](https://github.com/Auxilor/eco))
 * [Slimefun](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#slimefun) ([Link](https://github.com/Slimefun/Slimefun4))
 * [CustomCrafting](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customcrafting) ([Link](https://www.spigotmc.org/resources/55883/))
+* [CustomFishing](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customfishing) ([Link]((https://polymart.org/resource/customfishing.2723)))
 
 ## CustomItems/ItemBridge
 If you wish to drop items from the CustomItems plugin, you must also have [ItemBridge](https://www.spigotmc.org/resources/77080/) installed.  To drop an item from CustomItems, prefix the item ID with `cui:`.
@@ -326,5 +327,27 @@ pools:
             type: custom_item
             plugin: customcrafting
             item: 'customcrafting:customcrafting/recipe_book'
+            amount: 1
+```
+
+## CustomFishing
+The item format goes as follows: `category:name`.  Available categories include `bait`, `hook`, `item`, `rod`, and `util`.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: customfishing
+            item: 'bait:worm_bait'
             amount: 1
 ```

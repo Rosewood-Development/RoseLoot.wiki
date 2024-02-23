@@ -13,6 +13,7 @@ Below you can find links to each type of item meta on this page:
 * [Firework Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#firework-meta)
 * [Knowledge Book Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#knowledge-book-meta)
 * [Leather Armor Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#leather-armor-meta)
+* [Armor Trim Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#armor-trim-meta)
 * [Potion Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#potion-meta)
 * [Player Head Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#player-head-meta)
 * [Suspicious Stew Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#suspicious-stew-meta)
@@ -402,6 +403,27 @@ pools:
             item: leather_chestplate
             amount: 1
             color: '#C0FFEE'
+```
+
+## Armor Trim Meta
+Applicable to any armor item that allows applying trims.  Trim materials must be a [TrimMaterial](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimMaterial.html).  Trim patterns must be a [TrimPattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimPattern.html).
+```yaml
+type: ENTITY
+overwrite-existing: none
+conditions:
+  - 'entity-type:pig'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: item
+            item: netherite_chestplate
+            amount: 1
+            trim:
+              material: amethyst
+              pattern: silence
 ```
 
 ## Potion Meta

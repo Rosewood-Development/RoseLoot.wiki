@@ -33,7 +33,7 @@ These placeholders will always be available and do not require any special condi
 ### Plugin Compatibility
 | Plugin | Placeholder | Description | Requirement |
 | --- | --- | --- | --- |
-| [RoseStacker](https://www.spigotmc.org/resources/82729/) | `%rosestacker_entity_stack_size%` | The stack size of the entity, 1 if unstacked | The `rosestacker-stacked-entity` condition must be used first |
+| [RoseStacker](https://www.spigotmc.org/resources/82729/) | `%rosestacker_entity_stack_size%` | The number of entities killed in the stack | Must have `trigger-death-event-for-entire-stack-kill` disabled in RoseStacker's config.yml |
 | [MythicMobs](https://www.spigotmc.org/resources/5702/) | `%mythic_mob_level%` | The level of the Mythic Mob | The `mythicmobs-type` or `mythicmobs-entity` condition must be used first |
 
 ## Example

@@ -41,6 +41,7 @@ pools:
             amount:
               min: 1
               max: 10
+              decimals: 2
 ```
 
 ### Binomial Distribution

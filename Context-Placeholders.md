@@ -25,7 +25,10 @@ These placeholders will always be available and do not require any special condi
 | `%explosion_type%` | The type of explosion that caused the loot | The loot generation must have been triggered by an explosion |
 | `%item_amount%` | The number of items that were generated | The loot generated must contain items |
 | `%experience_amount%` | The amount of experience that was generated | The loot generated must contain the type `experience` |
-| `%economy_amount%` | The amount of currency that was generated | The loot generated must contain the type `economy` |
+| `%economy_amount%` | The economy amount that was last generated | The loot generated must contain the type `economy` |
+| `%economy_amount_<currency>%` | The economy amount that was last generated, along with the currency that was generated | The loot generated must contain the type `economy` and a currency must be supplied |
+| `%economy_amount_<plugin>%` | The economy amount that was last generated for a specific economy plugin | The loot generated must contain the type `economy` |
+| `%economy_amount_<plugin>_<currency>%` | The economy amount that was last generated for a specific economy plugin and a specific currency | The loot generated must contain the type `economy` and a currency must be supplied |
 
 ### Plugin Compatibility
 | Plugin | Placeholder | Description | Requirement |

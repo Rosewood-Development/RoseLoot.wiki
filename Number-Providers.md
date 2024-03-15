@@ -22,7 +22,7 @@ pools:
 ```
 
 ### Uniform Distribution
-If you want to pick a random number between a range with a uniform distribution, this is the number provider for you.
+If you want to pick a random number between a range with a uniform distribution, this is the number provider for you.  Randomly generated numbers are limited to 2 decimal places by default, this can be changed using the `decimals` property, use 0 for uncapped precision.
 ```yaml
 type: ENTITY
 overwrite-existing: items

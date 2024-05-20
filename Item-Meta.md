@@ -308,7 +308,7 @@ Applicable to `enchanted_book` items.  Functions identically to [applying enchan
 ## Firework Effect Meta
 Applicable to `firework_star` items.  This is not for the actual firework items, just for the star.
 
-`flicker` can be `true` or `false` and determines if the firework will flicker.  `trail` can be `true` or `false` and determines if the firework particles will leave a trail behind them.  `type` determines the shape of the firework; valid types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html).  `colors` is a list of colors that the particles will be, and it can contain color names or hex codes.  `fade-colors` functions the same as `colors`, except it will be the color the particles fade to over their lifetime.  A list of valid firework color names can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Color.html).
+`flicker` can be `true` or `false` and determines if the firework will flicker.  `trail` can be `true` or `false` and determines if the firework particles will leave a trail behind them.  `shape` determines the shape of the firework; valid types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html).  `colors` is a list of colors that the particles will be, and it can contain color names or hex codes.  `fade-colors` functions the same as `colors`, except it will be the color the particles fade to over their lifetime.  A list of valid firework color names can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Color.html).
 ```yaml
 type: ENTITY
 overwrite-existing: none
@@ -325,7 +325,7 @@ pools:
             amount: 1
             flicker: true
             trail: true
-            type: large_ball
+            shape: large_ball
             colors:
               - '#FF00FF'
               - 'orange'

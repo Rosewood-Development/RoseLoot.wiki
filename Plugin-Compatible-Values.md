@@ -25,6 +25,12 @@ Requires the [NBT API](https://www.spigotmc.org/resources/7939/) plugin to be in
 | [EcoItems](https://www.spigotmc.org/resources/94601/) | `ecoitems-type` | `ecoitems-type:ecoitems:enchanted_ender_eye` |
 | [SlimeFun](https://github.com/Slimefun/Slimefun4) | `slimefun-type` | `slimefun-type:fortune_cookie` |
 
+## Natural Block Detection Plugins
+| Plugin | Condition | Description |
+| --- | --- | --- |
+| [BlockTracker](https://modrinth.com/plugin/blocktracker) | `blocktracker-natural-block` | The recommended way of checking for natural blocks |
+| [CoreProtect](https://www.spigotmc.org/resources/8631/) | `coreprotect-natural-block` | Not recommended, can make database queries on the main thread and cause lag spikes |
+
 ## Custom Blocks Plugin Compatibility
 | Plugin | Condition | Example |
 | --- | --- | --- |

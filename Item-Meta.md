@@ -61,9 +61,8 @@ pools:
             enchant-randomly:
               level: 30
               treasure: true
-              uncapped: false
 ```
-The `level` value is the enchantment table equivalent of the enchantments that will be put onto the item.  `treasure` determines if enchantments such as `mending` can be applied to the item.  `uncapped` is a for-fun value that allows the enchantments to exceed the vanilla limits of the enchantment table.
+The `level` value is the enchantment table equivalent of the enchantments that will be put onto the item.  `treasure` determines if enchantments such as `mending` can be applied to the item.
 
 #### Random Enchantment
 This differs from the above section as this only applies a single enchantment with a randomly chosen level.  If you set `random-enchantments: []` it will pick from every applicable enchantment for the item.

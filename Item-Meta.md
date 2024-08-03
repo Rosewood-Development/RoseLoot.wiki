@@ -34,11 +34,12 @@ These values will apply to every item that can be dropped.  All values are optio
 | `repair-cost` | Positive whole number | The cost in levels of the next repair in an anvil.  Mainly only applies to items that can be repaired. |
 | `durability` | A whole number or percentage | The durability of the item.  Mainly only applies to items that have durability.  Should not be included if `min-durability` and `max-durability` are used. |
 | `min-durability` and `max-durability` | A whole number or percentage | Same as `durability`, must include both values.  Should not be included if `durability` is used. |
-| `hide-flags` | List of [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) or `true` | Allows hiding certain text in the item description.  If set to `true`, all item flags will be hidden. |
+| `hide-flags` | List of [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html) or `true` | Allows hiding certain text in the item description.  If set to `true`, all applicable item flags will be hidden. |
 | `copy-block-state` | `true` or `false` | Only applies to loot tables of type `BLOCK`.  Allows copying the tile entity state of the block that was broken into the item. |
 | `copy-block-data` | `true` or `false` | Only applies to loot tables of type `BLOCK`.  Allows copying the block data of the block that was broken into the item. |
 | `copy-block-name` | `true` or `false` | Only applies to loot tables of type `BLOCK`.  Allows copying the name of the block container that was broken onto the item. |
 | `smelt-if-burning` | `true` or `false` | Only applies to loot tables of type `ENTITY`.  Smelts the resulting item if the looted entity is on fire. |
+| `restore-vanilla-attributes` | `true` or `false` | Enabled by default, restores vanilla attributes to items on 1.21+. |
 
 #### Randomly Applied Enchantments
 An item can have random enchantments applied.  The following is an example.

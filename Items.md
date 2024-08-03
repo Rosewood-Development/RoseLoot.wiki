@@ -21,6 +21,7 @@ Below you can find links to each type of loot item on this page:
 * [Random Number](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#random-number)
 * [Discord Webhook](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#discord-webhook)
 * [MMOCore Experience](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#mmocore-experience)
+* [EcoSkills Experience](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#ecoskills-experience)
 
 ## Items
 This is probably the most common type of item that you will be wanting to drop: actual items!  Making basic items is very simple, but you can do way more than that.  Below is the most simple example of how to drop an item.
@@ -454,5 +455,25 @@ pools:
           0:
             type: mmocore_experience
             profession: foraging
+            amount: 1
+```
+
+## EcoSkills Experience
+[EcoSkills](https://www.spigotmc.org/resources/95541/) experience can be granted to a player for a skill.  Experience is given naturally by default, it can be changed to be given directly by setting `give-naturally: false`. 
+```yaml
+type: BLOCK
+overwrite-existing: none
+conditions:
+  - 'block-type:#logs'
+  - 'blocktracker-natural-block'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: ecoskills_experience
+            skill: woodcutting
+            give-naturally: true
             amount: 1
 ```

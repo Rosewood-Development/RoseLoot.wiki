@@ -20,6 +20,7 @@ Below you can find links to each type of loot item on this page:
 * [Change Tool Durability](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#change-tool-durability)
 * [Random Number](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#random-number)
 * [Discord Webhook](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#discord-webhook)
+* [RoseStacker Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#rosestacker-items)
 * [MMOCore Experience](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#mmocore-experience)
 * [EcoSkills Experience](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#ecoskills-experience)
 
@@ -438,6 +439,26 @@ pools:
             type: message
             message-type: chat
             value: '&6You found a super rare drop!'
+```
+
+## RoseStacker Items
+[RoseStacker](https://www.spigotmc.org/resources/82729/) items can be dropped on the ground.  `item` determines which type of stacked item to drop, valid types include `spawner`, `spawn_egg`, and `block`.  `stack-type` is the stack type for the item type being dropped.  For `spawner` and `spawn_egg` this would be a mob type, and for blocks the block type.
+```yaml
+type: ENTITY
+overwrite-existing: none
+conditions:
+  - 'entity-type:zombie'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: rosestacker_stacked_item
+            item: spawner
+            stack-type: 'zombie'
+            stack-size: 1
+            amount: 1
 ```
 
 ## MMOCore Experience

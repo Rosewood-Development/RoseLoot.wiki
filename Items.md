@@ -442,7 +442,7 @@ pools:
 ```
 
 ## RoseStacker Items
-[RoseStacker](https://www.spigotmc.org/resources/82729/) items can be dropped on the ground.  `item` determines which type of stacked item to drop, valid types include `spawner`, `spawn_egg`, and `block`.  `stack-type` is the stack type for the item type being dropped.  For `spawner` and `spawn_egg` this would be a mob type, and for blocks the block type.
+[RoseStacker](https://www.spigotmc.org/resources/82729/) items can be dropped on the ground.  `item` determines which type of stacked item to drop, valid types include `spawner`, `spawn_egg`, and `block`.  `stack-type` is the stack type for the item type being dropped.  For `spawner` and `spawn_egg` this would be a mob type, and for `block` the block type.
 ```yaml
 type: ENTITY
 overwrite-existing: none

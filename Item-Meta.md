@@ -20,6 +20,7 @@ Below you can find links to each type of item meta on this page:
 * [Tropical Fish Bucket Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#tropical-fish-bucket-meta)
 * [Bundle Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#bundle-meta)
 * [Exploration Map Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#exploration-map-meta)
+* [Music Instrument Meta](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#music-instrument-meta)
 * [Food Component](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#food-component)
 * [Tool Component](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#tool-component)
 * [Jukebox Playable Component](https://github.com/Rosewood-Development/RoseLoot/wiki/Item-Meta#jukebox-playable-component)
@@ -598,6 +599,25 @@ pools:
             search-radius: 100
             skip-known-structures: false
             scale: farthest
+            amount: 1
+```
+
+## Music Instrument Meta
+Applicable to `goat_horn` items.  `music-instrument` allows setting the [Music Instrument](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/MusicInstrument.html) of the goat horn.
+```yaml
+type: ENTITY
+overwrite-existing: none
+conditions:
+  - 'entity-type:goat'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: item
+            item: goat_horn
+            music-instrument: dream_goat_horn
             amount: 1
 ```
 

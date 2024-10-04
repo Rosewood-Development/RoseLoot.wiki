@@ -54,6 +54,7 @@ The above properties can all be combined with the use of parenthesis `()`.  Here
 | `looter-entity-type` | Loot event must be triggered by a specific entity type | ALL | [Entity Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#Entity_types) prefixed with #, requires 1 or more | `looter-entity-type:spectral_arrow` |
 | `luck-chance` | Requires a random chance to pass with additional chance based on the player's luck level | ALL | First value is the base percentage, second value is the additional chance per level of luck. | `luck-chance:10%,5%` |
 | `moon-phase` | The moon in the night sky must have a certain phase. Requires [Paper](https://papermc.io/). | ALL | [MoonPhase](https://jd.papermc.io/paper/1.19/io/papermc/paper/world/MoonPhase.html), requires 1 or more | `moon-phase:full_moon` |
+| `ominous` | The Vault or Trial Spawner must be in an ominous state | BLOCK | None | `ominous` |
 | `on-ground` | The killed entity must be on the ground | ENTITY | None | `on-ground` |
 | `open-water` | Fishing bobber must be in a large body of water | FISHING | None | `open-water` |
 | `patrol-leader` | Raider must be a patrol leader, aka has a pillager banner | ENTITY | None | `patrol-leader` |
@@ -73,6 +74,8 @@ The above properties can all be combined with the use of parenthesis `()`.  Here
 | `tamed-pet-owner` | The pet must be killed by its owner | ENTITY | None | `tamed-pet-owner` |
 | `temperature` | Temperature level of the location must be at least this value or higher. You can find info on temperatures [here](https://minecraft.fandom.com/wiki/Biome#Temperature). | ALL | Number, supports decimals | `temperature:0.15` |
 | `trading` | Merchant must be in the middle of trading with a player | ENTITY | None | `trading` |
+| `trial-spawner-state` | The required state of the Trial Spawner | BLOCK | [Trial Spawner State](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/type/TrialSpawner.State.html), requires 1 or more | `trial-spawner-state:ejecting` |
 | `vanilla-loot-table` | The key of the vanilla loot table involved in the loot generation | CONTAINER, ARCHAEOLOGY | [Loot Table](https://mcreator.net/wiki/minecraft-vanilla-loot-tables-list#wiki-index-1), requires 1 or more | `vanilla-loot-table:chests/simple_dungeon` |
+| `vault-state` | The required state of the Vault | BLOCK | [Vault State](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/data/type/Vault.State.html), requires 1 or more | `vault-state:ejecting` |
 | `weather` | The type of weather the world must have | ALL | `clear`, `rain`, or `storm`; requires 1 or more | `weather:clear` |
 | `world` | The name of the world the loot must be generated in | ALL | World name, requires 1 or more | `world:world_nether` |

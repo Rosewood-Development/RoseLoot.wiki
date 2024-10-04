@@ -14,6 +14,7 @@ There are currently 9 different loot table types which can be found in the table
 | `ENTITY_DROP_ITEM` | Used to edit items that entities drop, such as chickens laying eggs or sheep being sheared.  Not to be confused with `ENTITY`.  Runs once per each item dropped. |
 | `ADVANCEMENT` | Used to give loot when a player completes an advancement. |
 | `ARCHAEOLOGY` | Used to edit the item within suspicious sand and gravel. |
+| `VAULT` | Used to edit the loot dispensed from a Vault or Trial Spawner. |
 | `LOOT_TABLE` | An advanced type that allows putting loot tables inside of other loot tables.  Also useful for use with the `/loot generate` command. |
 
 ## Basic Configuration

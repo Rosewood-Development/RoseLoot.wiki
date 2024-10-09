@@ -17,6 +17,7 @@ The following custom item plugins are currently supported (Click the name to jum
 * [Slimefun](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#slimefun) ([Link](https://github.com/Slimefun/Slimefun4))
 * [CustomCrafting](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customcrafting) ([Link](https://www.spigotmc.org/resources/55883/))
 * [CustomFishing](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customfishing) ([Link](https://polymart.org/resource/customfishing.2723))
+* [AdvancedItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#advanceditems) ([Link](https://www.spigotmc.org/resources/110438/))
 
 ## CustomItems/ItemBridge
 If you wish to drop items from the CustomItems plugin, you must also have [ItemBridge](https://www.spigotmc.org/resources/77080/) installed.  To drop an item from CustomItems, prefix the item ID with `cui:`.
@@ -349,5 +350,27 @@ pools:
             type: custom_item
             plugin: customfishing
             item: 'bait:worm_bait'
+            amount: 1
+```
+
+## AdvancedItems
+Use the item ID as defined by the config files.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: advanceditems
+            item: 'emerald_scythe'
             amount: 1
 ```

@@ -1,5 +1,5 @@
 ## Number Providers
-RoseLoot currently has three different ways of getting numerical input from a loot table.  You can find each of the three options below.  It is fully supported to put a number provider within another number provider.  See the placeholders section at the bottom for an example of this.
+RoseLoot currently has four different ways of getting numerical input from a loot table.  You can find each of the three options below.  It is fully supported to put a number provider within another number provider.  See the placeholders section at the bottom for an example of this.
 
 ### Constant Number
 As simple as it gets, a constant number.  This value may or may not allow negative numbers or decimals, the value should specify what the valid numbers are.

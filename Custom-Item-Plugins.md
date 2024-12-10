@@ -18,6 +18,7 @@ The following custom item plugins are currently supported (Click the name to jum
 * [CustomCrafting](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customcrafting) ([Link](https://www.spigotmc.org/resources/55883/))
 * [CustomFishing](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customfishing) ([Link](https://polymart.org/resource/customfishing.2723))
 * [AdvancedItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#advanceditems) ([Link](https://www.spigotmc.org/resources/110438/))
+* [Nexo](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#nexo) ([Link](https://polymart.org/resource/nexo.6901))
 
 ## CustomItems/ItemBridge
 If you wish to drop items from the CustomItems plugin, you must also have [ItemBridge](https://www.spigotmc.org/resources/77080/) installed.  To drop an item from CustomItems, prefix the item ID with `cui:`.
@@ -372,5 +373,27 @@ pools:
             type: custom_item
             plugin: advanceditems
             item: 'emerald_scythe'
+            amount: 1
+```
+
+## Nexo
+The item ID will be the name of the item in the .yml file.
+
+```yaml
+type: ENTITY
+overwrite-existing: items
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: nexo
+            item: 'sapphire_pickaxe'
             amount: 1
 ```

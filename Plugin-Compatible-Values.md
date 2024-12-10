@@ -24,6 +24,7 @@ Requires the [NBT API](https://www.spigotmc.org/resources/7939/) plugin to be in
 | [ExecutableItems](https://www.spigotmc.org/resources/63848/) | `executableitems-type` | `executableitems-type:world_teleporter` |
 | [EcoItems](https://www.spigotmc.org/resources/94601/) | `ecoitems-type` | `ecoitems-type:ecoitems:enchanted_ender_eye` |
 | [SlimeFun](https://github.com/Slimefun/Slimefun4) | `slimefun-type` | `slimefun-type:fortune_cookie` |
+| [Nexo](https://polymart.org/resource/nexo.6901) | `nexo-type` | `nexo-type:sapphire_pickaxe` |
 
 ## Natural Block Detection Plugins
 | Plugin | Condition | Description |

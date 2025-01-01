@@ -23,6 +23,7 @@ Below you can find links to each type of loot item on this page:
 * [RoseStacker Items](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#rosestacker-items)
 * [MMOCore Experience](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#mmocore-experience)
 * [EcoSkills Experience](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#ecoskills-experience)
+* [SCore Variables](https://github.com/Rosewood-Development/RoseLoot/wiki/Items#score-variables)
 
 ## Items
 This is probably the most common type of item that you will be wanting to drop: actual items!  Making basic items is very simple, but you can do way more than that.  Below is the most simple example of how to drop an item.
@@ -497,4 +498,69 @@ pools:
             skill: woodcutting
             give-naturally: true
             amount: 1
+```
+
+## SCore Variables
+You may either offset or set [SCore](https://polymart.org/resource/score.3428) variables using numbers or strings.  When setting or offsetting a number, use `amount`.  When setting a string, use `value`.  To set a number, set `set` to `true`, when `false` the variable will be offset instead, defaults to `false` if not provided.  The `global` property determines if the variable is global, it defaults to `false` if not provided.
+
+#### Offset Variable (Number)
+```yaml
+type: BLOCK
+overwrite-existing: none
+conditions:
+  - 'block-type:wheat'
+  - 'grown-crop'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: score_variable
+            variable: break_wheat
+            global: false
+            amount:
+              min: 1
+              max: 3
+              decimals: 0
+```
+#### Set Variable (Number)
+```yaml
+type: BLOCK
+overwrite-existing: none
+conditions:
+  - 'block-type:wheat'
+  - 'grown-crop'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: score_variable
+            variable: break_wheat
+            global: false
+            set: true
+            amount:
+              min: 1
+              max: 3
+              decimals: 0
+```
+#### Set Variable (String)
+```yaml
+type: BLOCK
+overwrite-existing: none
+conditions:
+  - 'block-type:wheat'
+  - 'grown-crop'
+pools:
+  0:
+    entries:
+      0:
+        items:
+          0:
+            type: score_variable
+            variable: last_broken_wheat
+            global: true
+            value: '%player_name%'
 ```

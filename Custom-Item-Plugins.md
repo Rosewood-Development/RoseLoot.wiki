@@ -18,6 +18,8 @@ The following custom item plugins are currently supported (Click the name to jum
 * [CustomCrafting](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customcrafting) ([Link](https://www.spigotmc.org/resources/55883/))
 * [CustomFishing](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#customfishing) ([Link](https://polymart.org/resource/customfishing.2723))
 * [AdvancedItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#advanceditems) ([Link](https://www.spigotmc.org/resources/110438/))
+* [zEssentials](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#zessentials) ([Link](https://www.spigotmc.org/resources/118014/))
+* [zItems](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#zitems) ([Link](https://www.spigotmc.org/resources/118638/))
 * [Nexo](https://github.com/Rosewood-Development/RoseLoot/wiki/Custom-Item-Plugins#nexo) ([Link](https://polymart.org/resource/nexo.6901))
 
 ## CustomItems/ItemBridge
@@ -373,6 +375,58 @@ pools:
             type: custom_item
             plugin: advanceditems
             item: 'emerald_scythe'
+            amount: 1
+```
+
+## zEssentials
+Use the item ID as defined by the config files.
+
+```yaml
+type: ENTITY
+overwrite-existing: none
+conditions:
+  - 'entity-type:iron_golem'
+  - 'spawn-reason:spawner'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: zessentials
+            item: 'ancient_poppy'
+            amount:
+              min: 1
+              max: 2
+            enchantment-bonus:
+              enchantment: looting
+              bonus-per-level:
+                min: 0
+                max: 1
+```
+
+## zItems
+Use the item ID as defined by the config files.
+
+```yaml
+type: ENTITY
+overwrite-existing: none
+conditions:
+  - 'entity-type:villager'
+pools:
+  0:
+    conditions: []
+    entries:
+      0:
+        conditions: []
+        items:
+          0:
+            type: custom_item
+            plugin: zitems
+            item: 'shiny_emerald'
             amount: 1
 ```
 

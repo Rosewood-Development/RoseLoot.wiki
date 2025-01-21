@@ -78,7 +78,7 @@ public class WorldCondition extends BaseLootCondition {
         return context.get(LootContextParams.ORIGIN)
                 .map(Location::getWorld)
                 .map(World::getName)
-                .filter(s -> s.equalsIgnoreCase("world"))
+                .filter(s -> this.worlds.contains(s))
                 .isPresent();
     }
 

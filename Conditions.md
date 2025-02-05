@@ -22,10 +22,10 @@ The above properties can all be combined with the use of parenthesis `()`.  Here
 | --- | --- | --- | --- | --- |
 | `advancement` | The advancement must have a specific key | ADVANCEMENT | [Advancement](https://minecraft.fandom.com/wiki/Advancement#List_of_advancements), requires 1 or more | `advancement:story/upgrade_tools` |
 | `baby` | The entity must be a baby, works for both animals and monsters | ENTITY | None | `baby` |
-| `biome` | The biome the loot must be generated in.  If you are using a custom biomes plugin, see the `biome-key` condition below instead. | ALL | [Biome Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html), requires 1 or more | `biome:flower_forest` |
+| `biome` | The biome the loot must be generated in.  If you are using a custom biomes plugin, see the `biome-key` condition below instead. | ALL | [Biome Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html), requires 1 or more | `biome:flower_forest`<p>`biome:jungle,sparse_jungle,bamboo_jungle` |
 | `biome-key` | The key of the biome the loot must be generated in. Requires [Paper](https://papermc.io/). | ALL | Biome NamespacedKey, requires 1 or more | `biome-key:plains`<p>`biome-key:terralith:sakura_grove` |
 | `block-data` | Block must have a block data value | BLOCK, CONTAINER | Values can be found in the F3 menu when hovering over a block, requires 1 or more | `block-data:inverted=true` |
-| `block-type` | The required type of block that was broken | BLOCK, HARVEST, ARCHAEOLOGY | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#List_of_tags), requires 1 or more | `block-type:coal_ore`
+| `block-type` | The required type of block that was broken | BLOCK, HARVEST, ARCHAEOLOGY | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or [Tags](https://minecraft.fandom.com/wiki/Tag#List_of_tags), requires 1 or more | `block-type:coal_ore`<p>`block-type:dirt,coarse_dirt,rooted_dirt`
 | `burning` | Entity must be on fire | ENTITY | None | `burning` |
 | `can-breed` | Animal must be able to breed when fed preferred food | ENTITY | None | `can-breed` |
 | `can-join-raid` | Entity must be a raider and be able to join in a raid | ENTITY | None | `can-join-raid` |

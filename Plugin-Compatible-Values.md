@@ -37,6 +37,7 @@ Requires the [NBT API](https://www.spigotmc.org/resources/7939/) plugin to be in
 | --- | --- | --- |
 | [ItemsAdder](https://www.spigotmc.org/resources/73355/) | `itemsadder-block` | `itemsadder-block:ruby_ore` |
 | [Oraxen](https://www.spigotmc.org/resources/72448/) | `oraxen-block` | `oraxen-block:autumn_leaves` |
+| [Nexo](https://polymart.org/resource/6901) | `nexo-block` | `nexo-block:sapphire_ore` |
 
 ## Custom Biome Plugin Compatibility
 If you are using a custom biomes plugin, the regular `biome` condition will not work.  You can use the special custom biome conditions below instead.

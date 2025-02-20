@@ -51,6 +51,7 @@ If you are using a custom biomes plugin, the regular `biome` condition will not 
 | [RoseStacker](https://www.spigotmc.org/resources/82729/) | `rosestacker-stacked-entity` | Allows checking if an entity is stacked. | ENTITY | None | `rosestacker-stacked-entity` |
 |  | `rosestacker-primary-entity` | Allows checking if an entity is the one at the top of a stack. | ENTITY | None | `rosestacker-primary-entity` |
 | [MythicMobs](https://www.spigotmc.org/resources/5702/) | `mythicmobs-type` | Allows checking for a MythicMob type.  You will need to set `PreventOtherDrops: false` for the MythicMob type to get the RoseLoot drops to appear properly.  You can prevent the drops by setting `overwrite-existing: items` in the loot table. | ENTITY | A MythicMob type | `mythicmobs-type:SkeletonKing` |
+|  | `mythicmobs-entity` | Allows checking if an entity is a MythicMobs entity. | ENTITY | None | `mythicmobs-entity` |
 | [EcoMobs](https://www.spigotmc.org/resources/86576/) | `ecomobs-type` | Allows checking for an EcoMobs type. | ENTITY | An EcoMobs type | `ecomobs-type:steel_golem` |
 | [EcoBosses](https://www.spigotmc.org/resources/86576/) | `ecobosses-type` | Allows checking for an EcoBosses type. | ENTITY | An EcoBosses type | `ecobosses-type:steel_golem` |
 | [RealisticSeasons](https://www.spigotmc.org/resources/93275/) | `realisticseasons-season` | Allows checking if it's a current season in the looted world. | ANY | A season type | `realisticseasons-season:winter` |

@@ -121,7 +121,7 @@ pools:
 ```
 
 ## Commands
-You can run commands for those more exotic actions you want to perform from loot tables.
+You can run commands for those more exotic actions you want to perform from loot tables.  Commands may optionally be run as the player by setting `run-as-player: true`, it defaults to `false` which will execute the command as the console.
 ```yaml
 type: ENTITY
 overwrite-existing: none

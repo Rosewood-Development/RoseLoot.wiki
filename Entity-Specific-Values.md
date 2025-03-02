@@ -14,7 +14,9 @@ You can check for conditions that are specific to certain entities.  These condi
 |  | `bee-has-stung` | Bee must be suffering the loss of its stinger | None | `bee-has-stung` |
 |  | `bee-has-flower` | Bee must be *bee*-lining towards a flower or actively pollinating it | None | `bee-has-flower` |
 |  | `bee-has-nectar` | Bee must be happily covered in pollen | None | `bee-has-nectar` |
+| **Bogged** | `bogged-sheared` | Bogged must be sheared | None | `bogged-sheared` |
 | **Blaze** |  |  |  |  |
+| **Breeze** |  |  |  |  |
 | **Camel** | `camel-dashing` | Camel must be dashing | None | `camel-dashing` |
 | **Cat** | `cat-type` | Cat must be a certain type | [Cat Type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Cat.Type.html), requires 1 or more | `cat-type:siamese` |
 |  | `cat-collar-color` | Cat must have a certain color of collar | [Dye Color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html), requires 1 or more | `cat-collar-color:pink` |
@@ -77,6 +79,7 @@ You can check for conditions that are specific to certain entities.  These condi
 | **Skeleton** | `skeleton-converting` | Skeleton must be freezing and converting to a stray | None | `skeleton-converting` |
 | **Skeleton Horse** |  |  |  |  |
 | **Slime** | `slime-size` | Slime must be a specific size | Positive Number, requires 1 or more | `slime-size:3` |
+| **Sniffer** | `sniffer-state` | Sniffer must be in a certain state | [Sniffer State](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Sniffer.State.html), requires 1 or more | `sniffer-state:feeling_happy` |
 | **Snowman** | `snowman-no-pumpkin` | Snowman must not have its pumpkin | None | `snowman-no-pumpkin` |
 | **Spider** |  |  |  |  |
 | **Squid** |  |  |  |  |
@@ -101,6 +104,7 @@ You can check for conditions that are specific to certain entities.  These condi
 | **Wither Skeleton** |  |  |  |  |
 | **Wolf** | `wolf-angry` | Wolf must be angry and attacking a target | None | `wolf-angry` |
 |  | `wolf-color` | Wolf must have a specific collar color | [Dye Color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html), requires 1 or more | `wolf-color:magenta` |
+|  | `wolf-variant` | Wolf must be a certain variant | [Wolf Variant](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Wolf.Variant.html), requires 1 or more | `wolf-variant:spotted` |
 | **Zoglin** |  |  |  |  |
 | **Zombie** | `zombie-converting` | Zombie must be converting to a drowned | None | `zombie-converting` |
 | **Zombie Horse** |  |  |  |  |

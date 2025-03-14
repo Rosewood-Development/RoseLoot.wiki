@@ -15,16 +15,27 @@ Requires the [NBT API](https://www.spigotmc.org/resources/7939/) plugin to be in
 | Plugin | Condition | Example |
 | --- | --- | --- |
 | [CustomItems](https://www.spigotmc.org/resources/77578/)/[ItemBridge](https://www.spigotmc.org/resources/77080/) | `itembridge-type` | `itembridge-type:cui:emeraldHoe` |
+|  | `itembridge-inventory-contains` | `itembridge-inventory-contains:emeraldHoe,1` |
 | [ItemsXL](https://www.spigotmc.org/resources/14472/) | `itemsxl-type` | `itemsxl-type:your_item` |
+|  | `itemsxl-inventory-contains` | `itemsxl-inventory-contains:your_item,3` |
 | [ItemsAdder](https://www.spigotmc.org/resources/73355/) | `itemsadder-type` | `itemsadder-type:ruby_ore` |
+|  | `itemsadder-inventory-contains` | `itemsadder-inventory-contains:ruby_ore,3` |
 | [MythicMobs](https://www.spigotmc.org/resources/5702/) | `mythicmobs-item-type` | `mythicmobs-item-type:SkeletonKingSword` |
+|  | `mythicmobs-inventory-contains` | `mythicmobs-inventory-contains:SkeletonKingSword,1` |
 | [MMOItems](https://www.spigotmc.org/resources/39267/) | `mmoitems-type` | `mmoitems-type:BOW:MARKING_BOW` |
+|  | `mmoitems-inventory-contains` | `mmoitems-inventory-contains:BOW:MARKING_BOW,1` |
 | [Knokko's CustomItems](https://www.spigotmc.org/resources/88182/) | `knokkocustomitems-type` | `knokkocustomitems-type:your_item` |
+|  | `knokkocustomitems-inventory-contains` | `knokkocustomitems-inventory-contains:your_item,3` |
 | [Oraxen](https://www.spigotmc.org/resources/72448/) | `oraxen-type` | `oraxen-type:bedrock_pickaxe` |
+|  | `oraxen-inventory-contains` | `oraxen-inventory-contains:bedrock_pickaxe,1` |
 | [ExecutableItems](https://www.spigotmc.org/resources/63848/) | `executableitems-type` | `executableitems-type:world_teleporter` |
+|  | `executableitems-inventory-contains` | `executablkeitems-inventory-contains:world_teleporter,1` |
 | [EcoItems](https://www.spigotmc.org/resources/94601/) | `ecoitems-type` | `ecoitems-type:ecoitems:enchanted_ender_eye` |
+|  | `ecoitems-inventory-contains` | `ecoitems-inventory-contains:enchanted_ender_eye,3` |
 | [SlimeFun](https://github.com/Slimefun/Slimefun4) | `slimefun-type` | `slimefun-type:fortune_cookie` |
+|  | `slimefun-inventory-contains` | `slimefun-inventory-contains:fortune_cookie,3` |
 | [Nexo](https://polymart.org/resource/nexo.6901) | `nexo-type` | `nexo-type:sapphire_pickaxe` |
+|  | `nexo-inventory-contains` | `nexo-inventory-contains:sapphire_pickaxe,1` |
 
 ## Natural Block Detection Plugins
 | Plugin | Condition | Description |

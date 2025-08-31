@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This wiki is no longer maintained. Please visit https://wiki.rosewooddev.io/RoseLoot/
+
 ## Introduction
 If you would like to check for certain conditions regarding other plugins, you can find examples of those conditions below.  These conditions are used in the same way as other conditions, and you can visit the [Conditions](https://github.com/Rosewood-Development/RoseLoot/wiki/Conditions) page to learn more about them.
 

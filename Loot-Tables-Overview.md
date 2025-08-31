@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This wiki is no longer maintained. Please visit https://wiki.rosewooddev.io/RoseLoot/
+
 ## Introduction
 Custom loot is entirely handled through the use of Loot Tables.  You can find some pre-installed loot tables located in the `/plugins/RoseLoot/loottables/examples` directory.  Any loot tables in this examples directory will not be parsed by the plugin.
 

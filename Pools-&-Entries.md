@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This wiki is no longer maintained. Please visit https://wiki.rosewooddev.io/RoseLoot/
+
 ## Introduction
 `pools` are the first layer within the loot tables, and `entries` are the next layer within pools.  If you haven't read up on how to create basic loot tables yet, please see the [Overview](https://github.com/Rosewood-Development/RoseLoot/wiki/Loot-Tables-Overview). 
 

@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This wiki is no longer maintained. Please visit https://wiki.rosewooddev.io/RoseLoot/
+
 ## Introduction
 There are *several* (100+) conditions for you to choose from to allow extreme fine tuning of loot tables.  Not all conditions are treated equally, some will only apply to specific loot table types.  Conditions that are not used by all loot table types will specify which types they will work with.  All loot tables with a type of LOOT_TABLE may use any conditions, though it will be dependent on what loot table type is using the separate loot table.  Any conditions that are not valid for a loot table type will always evaluate to false and will prevent the loot table from executing.
 

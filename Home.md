@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This wiki is no longer maintained. Please visit https://wiki.rosewooddev.io/RoseLoot/
+
 ![](https://i.imgur.com/YWDZ0pA.png)
 
 &nbsp;

@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This wiki is no longer maintained. Please visit https://wiki.rosewooddev.io/RoseLoot/
+
 ## Introduction
 Context placeholders will be replaced within text the same way that PlaceholderAPI placeholders are.  You can find a list of all context placeholders available below.  Context placeholders are parsed _before_ PlaceholderAPI placeholders.
 

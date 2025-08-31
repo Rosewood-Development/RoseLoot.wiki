@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This wiki is no longer maintained. Please visit https://wiki.rosewooddev.io/RoseLoot/
+
 ## Introduction
 This page contains all of the commands and permissions for RoseLoot.  Scroll past the table below if you want additional information on how to use these.
 

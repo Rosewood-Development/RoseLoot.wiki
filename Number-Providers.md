@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This wiki is no longer maintained. Please visit https://wiki.rosewooddev.io/RoseLoot/
+
 ## Number Providers
 RoseLoot currently has four different ways of getting numerical input from a loot table.  You can find each of the three options below.  It is fully supported to put a number provider within another number provider.  See the placeholders section at the bottom for an example of this.
 

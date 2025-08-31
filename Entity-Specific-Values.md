@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This wiki is no longer maintained. Please visit https://wiki.rosewooddev.io/RoseLoot/
+
 ## Introduction
 You can check for conditions that are specific to certain entities.  These conditions are used in the same way as other conditions, and you can visit the [Conditions](https://github.com/Rosewood-Development/RoseLoot/wiki/Conditions) page to learn more about them.
 

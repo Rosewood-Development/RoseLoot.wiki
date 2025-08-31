@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This wiki is no longer maintained. Please visit https://wiki.rosewooddev.io/RoseLoot/
+
 ## Introduction
 RoseLoot contains an API for creating custom loot table conditions. This API is still in its early stages, if you have any suggestions or find any problems, please create an [issue](https://github.com/Rosewood-Development/RoseLoot/issues/new). 
 
